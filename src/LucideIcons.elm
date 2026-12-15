@@ -1,12 +1,12 @@
-module LucideIcons exposing (aArrowDownIcon, aArrowUpIcon, aLargeSmallIcon, accessibilityIcon, activityIcon, activitySquareIcon, adIcon, airVentIcon, airplayIcon, alarmCheckIcon, alarmClockIcon, alarmClockCheckIcon, alarmClockMinusIcon, alarmClockOffIcon, alarmClockPlusIcon, alarmMinusIcon, alarmPlusIcon, alarmSmokeIcon, albumIcon, alertCircleIcon, alertOctagonIcon, alertTriangleIcon, alignCenterIcon, alignCenterHorizontalIcon, alignCenterVerticalIcon, alignEndHorizontalIcon, alignEndVerticalIcon, alignHorizontalDistributeCenterIcon, alignHorizontalDistributeEndIcon, alignHorizontalDistributeStartIcon, alignHorizontalJustifyCenterIcon, alignHorizontalJustifyEndIcon, alignHorizontalJustifyStartIcon, alignHorizontalSpaceAroundIcon, alignHorizontalSpaceBetweenIcon, alignJustifyIcon, alignLeftIcon, alignRightIcon, alignStartHorizontalIcon, alignStartVerticalIcon, alignVerticalDistributeCenterIcon, alignVerticalDistributeEndIcon, alignVerticalDistributeStartIcon, alignVerticalJustifyCenterIcon, alignVerticalJustifyEndIcon, alignVerticalJustifyStartIcon, alignVerticalSpaceAroundIcon, alignVerticalSpaceBetweenIcon, ambulanceIcon, ampersandIcon, ampersandsIcon, amphoraIcon, anchorIcon, angleIcon, angryIcon, annoyedIcon, antennaIcon, anvilIcon, apertureIcon, appWindowIcon, appWindowMacIcon, appleIcon, archiveIcon, archiveArrowDownIcon, archiveArrowUpIcon, archiveRestoreIcon, archiveXIcon, areaChartIcon, armchairIcon, armenianDramIcon, arrowBigDownIcon, arrowBigDownDashIcon, arrowBigLeftIcon, arrowBigLeftDashIcon, arrowBigRightIcon, arrowBigRightDashIcon, arrowBigUpIcon, arrowBigUpDashIcon, arrowDownIcon, arrowDown01Icon, arrowDown10Icon, arrowDownAZIcon, arrowDownAzIcon, arrowDownCircleIcon, arrowDownFromLineIcon, arrowDownLeftIcon, arrowDownLeftFromCircleIcon, arrowDownLeftFromSquareIcon, arrowDownLeftSquareIcon, arrowDownNarrowWideIcon, arrowDownRightIcon, arrowDownRightFromCircleIcon, arrowDownRightFromSquareIcon, arrowDownRightSquareIcon, arrowDownSquareIcon, arrowDownToDotIcon, arrowDownToLineIcon, arrowDownUpIcon, arrowDownWideNarrowIcon, arrowDownZAIcon, arrowDownZaIcon, arrowLeftIcon, arrowLeftCircleIcon, arrowLeftFromLineIcon, arrowLeftRightIcon, arrowLeftSquareIcon, arrowLeftToLineIcon, arrowRightIcon, arrowRightCircleIcon, arrowRightFromLineIcon, arrowRightLeftIcon, arrowRightSquareIcon, arrowRightToLineIcon, arrowUpIcon, arrowUp01Icon, arrowUp10Icon, arrowUpAZIcon, arrowUpAzIcon, arrowUpCircleIcon, arrowUpDownIcon, arrowUpFromDotIcon, arrowUpFromLineIcon, arrowUpLeftIcon, arrowUpLeftFromCircleIcon, arrowUpLeftFromSquareIcon, arrowUpLeftSquareIcon, arrowUpNarrowWideIcon, arrowUpRightIcon, arrowUpRightFromCircleIcon, arrowUpRightFromSquareIcon, arrowUpRightSquareIcon, arrowUpSquareIcon, arrowUpToLineIcon, arrowUpWideNarrowIcon, arrowUpZAIcon, arrowUpZaIcon, arrowsUpFromLineIcon, asteriskIcon, asteriskSquareIcon, astroidIcon, atSignIcon, atomIcon, audioLinesIcon, audioLinesOffIcon, audioLinesXIcon, audioWaveformIcon, avocadoIcon, awardIcon, axeIcon, axis3DIcon, axis3dIcon, azerbaijaniManatIcon, babyIcon, backpackIcon, baconIcon, badgeIcon, badgeAlertIcon, badgeCentIcon, badgeCheckIcon, badgeDollarSignIcon, badgeEuroIcon, badgeExclamationPointIcon, badgeHelpIcon, badgeIndianRupeeIcon, badgeInfoIcon, badgeJapaneseYenIcon, badgeMinusIcon, badgePercentIcon, badgePlusIcon, badgePoundSterlingIcon, badgeQuestionMarkIcon, badgeRussianRubleIcon, badgeSwissFrancIcon, badgeTurkishLiraIcon, badgeXIcon, baggageClaimIcon, ballWaveIcon, balloonIcon, banIcon, bananaIcon, bandageIcon, bangladeshiTakaIcon, banknoteIcon, banknoteArrowDownIcon, banknoteArrowUpIcon, banknoteCheckIcon, banknoteXIcon, barChartIcon, barChart2Icon, barChart3Icon, barChart4Icon, barChartBigIcon, barChartHorizontalIcon, barChartHorizontalBigIcon, barcodeIcon, barrelIcon, baselineIcon, bathIcon, batteryIcon, batteryChargingIcon, batteryExclamationPointIcon, batteryFullIcon, batteryLowIcon, batteryMediumIcon, batteryPlusIcon, batteryWarningIcon, beakerIcon, beanIcon, beanOffIcon, bedIcon, bedDoubleIcon, bedSingleIcon, beefIcon, beefOffIcon, beerIcon, beerOffIcon, belarusianRubleIcon, bellIcon, bellCheckIcon, bellDotIcon, bellElectricIcon, bellMinusIcon, bellOffIcon, bellPlusIcon, bellRingIcon, betweenHorizonalEndIcon, betweenHorizonalStartIcon, betweenHorizontalEndIcon, betweenHorizontalStartIcon, betweenVerticalEndIcon, betweenVerticalStartIcon, bicepsFlexedIcon, bikeIcon, binaryIcon, binocularsIcon, biohazardIcon, birdIcon, birdhouseIcon, bitcoinIcon, blendIcon, blenderIcon, blindsIcon, blocksIcon, bluetoothIcon, bluetoothConnectedIcon, bluetoothOffIcon, bluetoothSearchingIcon, boldIcon, boltIcon, bombIcon, boneIcon, boneFractureIcon, bookIcon, bookAIcon, bookAlertIcon, bookAudioIcon, bookBookmarkIcon, bookCheckIcon, bookCopyIcon, bookDashedIcon, bookDownIcon, bookExclamationPointIcon, bookHeadphonesIcon, bookHeartIcon, bookImageIcon, bookKeyIcon, bookLockIcon, bookMarkedIcon, bookMinusIcon, bookOpenIcon, bookOpenCheckIcon, bookOpenTextIcon, bookPlusIcon, bookSearchIcon, bookTemplateIcon, bookTextIcon, bookTypeIcon, bookUpIcon, bookUp2Icon, bookUserIcon, bookXIcon, bookmarkIcon, bookmarkCheckIcon, bookmarkMinusIcon, bookmarkOffIcon, bookmarkPlusIcon, bookmarkXIcon, boomBoxIcon, botIcon, botMessageSquareIcon, botOffIcon, bottleWineIcon, bowArrowIcon, boxIcon, boxSelectIcon, boxesIcon, boxesLinkedIcon, bracesIcon, bracketsIcon, brainIcon, brainCircuitIcon, brainCogIcon, brainOffIcon, brickWallIcon, brickWallFireIcon, brickWallShieldIcon, bridgeIcon, briefcaseIcon, briefcaseBusinessIcon, briefcaseConveyorBeltIcon, briefcaseMedicalIcon, briefcasePlusIcon, bringToFrontIcon, broccoliIcon, broomIcon, broomSparklesIcon, brushIcon, brushCleaningIcon, bubblesIcon, bugIcon, bugOffIcon, bugPlayIcon, buildingIcon, building2Icon, buildingComplexIcon, buildingComplexPlusIcon, busIcon, busFrontIcon, cableIcon, cableCarIcon, cakeIcon, cakeSliceIcon, calculatorIcon, calendarIcon, calendar1Icon, calendarArrowDownIcon, calendarArrowLeftIcon, calendarArrowRightIcon, calendarArrowUpIcon, calendarCheckIcon, calendarCheck2Icon, calendarChevronsLeftIcon, calendarChevronsRightIcon, calendarClockIcon, calendarCogIcon, calendarDaysIcon, calendarFoldIcon, calendarHeartIcon, calendarMinusIcon, calendarMinus2Icon, calendarOffIcon, calendarPlusIcon, calendarPlus2Icon, calendarRangeIcon, calendarSearchIcon, calendarSyncIcon, calendarXIcon, calendarX2Icon, calendarsIcon, cameraIcon, cameraOffIcon, canIcon, canSodaIcon, candlestickChartIcon, candyIcon, candyCaneIcon, candyOffIcon, cannabisIcon, cannabisOffIcon, captionsIcon, captionsOffIcon, carIcon, carBatteryIcon, carFrontIcon, carTaxiFrontIcon, caravanIcon, cardSimIcon, carrotIcon, cartonIcon, cartonOffIcon, caseLowerIcon, caseSensitiveIcon, caseUpperIcon, cassetteTapeIcon, castIcon, castleIcon, catIcon, cctvIcon, cctvOffIcon, certificateIcon, chartAreaIcon, chartBarIcon, chartBarBigIcon, chartBarDecreasingIcon, chartBarIncreasingIcon, chartBarStackedIcon, chartBellCurveIcon, chartCandlestickIcon, chartColumnIcon, chartColumnBigIcon, chartColumnDecreasingIcon, chartColumnIncreasingIcon, chartColumnStackedIcon, chartGanttIcon, chartLineIcon, chartNetworkIcon, chartNoAxesColumnIcon, chartNoAxesColumnDecreasingIcon, chartNoAxesColumnIncreasingIcon, chartNoAxesCombinedIcon, chartNoAxesGanttIcon, chartPieIcon, chartQuadrantIcon, chartRadarIcon, chartScatterIcon, chartSplineIcon, checkIcon, checkCheckIcon, checkCircleIcon, checkCircle2Icon, checkLineIcon, checkSquareIcon, checkSquare2Icon, chefHatIcon, cherryIcon, chessBishopIcon, chessKingIcon, chessKnightIcon, chessPawnIcon, chessQueenIcon, chessRookIcon, chevronDownIcon, chevronDownCircleIcon, chevronDownSquareIcon, chevronFirstIcon, chevronLastIcon, chevronLeftIcon, chevronLeftCircleIcon, chevronLeftSquareIcon, chevronRightIcon, chevronRightCircleIcon, chevronRightSquareIcon, chevronUpIcon, chevronUpCircleIcon, chevronUpSquareIcon, chevronsDownIcon, chevronsDownUpIcon, chevronsLeftIcon, chevronsLeftRightIcon, chevronsLeftRightEllipsisIcon, chevronsRightIcon, chevronsRightLeftIcon, chevronsUpIcon, chevronsUpDownIcon, churchIcon, cigaretteIcon, cigaretteOffIcon, circleIcon, circleAlertIcon, circleArrowDownIcon, circleArrowLeftIcon, circleArrowOutDownLeftIcon, circleArrowOutDownRightIcon, circleArrowOutUpLeftIcon, circleArrowOutUpRightIcon, circleArrowRightIcon, circleArrowUpIcon, circleCheckIcon, circleCheckBigIcon, circleChevronDownIcon, circleChevronLeftIcon, circleChevronRightIcon, circleChevronUpIcon, circleChevronsDownIcon, circleChevronsLeftIcon, circleChevronsRightIcon, circleChevronsUpIcon, circleDashedIcon, circleDashedCheckIcon, circleDivideIcon, circleDollarSignIcon, circleDotIcon, circleDotDashedIcon, circleEllipsisIcon, circleEqualIcon, circleEuroIcon, circleExclamationPointIcon, circleFadingArrowUpIcon, circleFadingCheckIcon, circleFadingPlayIcon, circleFadingPlusIcon, circleGaugeIcon, circleHelpIcon, circleLetterAIcon, circleLetterBIcon, circleLetterCIcon, circleLetterDIcon, circleLetterEIcon, circleLetterFIcon, circleLetterGIcon, circleLetterHIcon, circleLetterIIcon, circleLetterJIcon, circleLetterKIcon, circleLetterLIcon, circleLetterMIcon, circleLetterNIcon, circleLetterOIcon, circleLetterPIcon, circleLetterPOffIcon, circleLetterQIcon, circleLetterRIcon, circleLetterSIcon, circleLetterTIcon, circleLetterUIcon, circleLetterVIcon, circleLetterWIcon, circleLetterXIcon, circleLetterYIcon, circleLetterZIcon, circleMinusIcon, circleOffIcon, circleParkingIcon, circleParkingOffIcon, circlePauseIcon, circlePercentIcon, circlePileIcon, circlePlayIcon, circlePlusIcon, circlePoundSterlingIcon, circlePowerIcon, circleQuestionMarkIcon, circleSlashIcon, circleSlash2Icon, circleSlashedIcon, circleSmallIcon, circleStarIcon, circleStopIcon, circleUserIcon, circleUserRoundIcon, circleXIcon, circuitBoardIcon, citrusIcon, clapperboardIcon, clefAltoIcon, clefBassIcon, clefTrebleIcon, clipboardIcon, clipboardCheckIcon, clipboardClockIcon, clipboardCopyIcon, clipboardEditIcon, clipboardListIcon, clipboardMinusIcon, clipboardPasteIcon, clipboardPenIcon, clipboardPenLineIcon, clipboardPlusIcon, clipboardSignatureIcon, clipboardTypeIcon, clipboardXIcon, clockIcon, clock1Icon, clock10Icon, clock11Icon, clock12Icon, clock2Icon, clock3Icon, clock4Icon, clock5Icon, clock6Icon, clock7Icon, clock8Icon, clock9Icon, clockAlertIcon, clockArrowDownIcon, clockArrowLeftIcon, clockArrowRightIcon, clockArrowUpIcon, clockCheckIcon, clockExclamationPointIcon, clockFadingIcon, clockPlusIcon, closedCaptionIcon, cloudIcon, cloudAlertIcon, cloudBackupIcon, cloudCheckIcon, cloudCogIcon, cloudDownloadIcon, cloudDrizzleIcon, cloudExclamationPointIcon, cloudFogIcon, cloudHailIcon, cloudLightningIcon, cloudMoonIcon, cloudMoonRainIcon, cloudOffIcon, cloudRainIcon, cloudRainWindIcon, cloudSnowIcon, cloudSunIcon, cloudSunRainIcon, cloudSyncIcon, cloudUploadIcon, cloudyIcon, cloverIcon, clubIcon, codeIcon, code2Icon, codeSquareIcon, codeXmlIcon, coffeeIcon, cogIcon, coinsIcon, columnsIcon, columns2Icon, columns3Icon, columns3CogIcon, columns4Icon, columnsSettingsIcon, combineIcon, commandIcon, compassIcon, componentIcon, computerIcon, conciergeBellIcon, coneIcon, constructionIcon, contactIcon, contact2Icon, contactRoundIcon, containerIcon, contrastIcon, cookieIcon, cookingPotIcon, copyIcon, copyCheckIcon, copyMinusIcon, copyPlusIcon, copySlashIcon, copyXIcon, copyleftIcon, copyrightIcon, cornerDownLeftIcon, cornerDownRightIcon, cornerLeftDownIcon, cornerLeftUpIcon, cornerRightDownIcon, cornerRightUpIcon, cornerUpLeftIcon, cornerUpRightIcon, cpuIcon, cpuAiIcon, creativeCommonsIcon, creditCardIcon, creditCardCheckIcon, creditCardMinusIcon, creditCardPlusIcon, creditCardReaderIcon, creditCardXIcon, croissantIcon, cropIcon, crossIcon, crosshairIcon, crownIcon, cuboidIcon, cupSodaIcon, cupcakeIcon, curlyBracesIcon, currencyIcon, cylinderIcon, damIcon, databaseIcon, databaseArrowDownIcon, databaseArrowUpIcon, databaseBackupIcon, databaseCheckIcon, databaseCogIcon, databaseMinusIcon, databasePlusIcon, databaseSearchIcon, databaseXIcon, databaseZapIcon, decimalsArrowLeftIcon, decimalsArrowRightIcon, deleteIcon, dessertIcon, diagramFlowHorizontalIcon, diagramFlowVerticalIcon, diameterIcon, diamondIcon, diamondMinusIcon, diamondPercentIcon, diamondPlusIcon, dice1Icon, dice2Icon, dice3Icon, dice4Icon, dice5Icon, dice6Icon, dicesIcon, diffIcon, discIcon, disc2Icon, disc3Icon, discAlbumIcon, divideIcon, divideCircleIcon, divideSquareIcon, dnaIcon, dnaOffIcon, dockIcon, dogIcon, dollarSignIcon, domeIcon, donutIcon, doorClosedIcon, doorClosedCogIcon, doorClosedLockedIcon, doorClosedPackageIcon, doorOpenIcon, doorStairwellIcon, dotIcon, dotSquareIcon, downloadIcon, downloadCloudIcon, draftingCompassIcon, dramaIcon, drillIcon, droneIcon, dropletIcon, dropletOffIcon, dropletsIcon, drumIcon, drumstickIcon, dumbbellIcon, earIcon, earOffIcon, earbudsIcon, earbudsOffIcon, earthIcon, earthLockIcon, eclipseIcon, editIcon, edit2Icon, edit3Icon, eggIcon, eggFriedIcon, eggOffIcon, eighthNoteIcon, eighthNotesIcon, ejectIcon, ellipseIcon, ellipsisIcon, ellipsisVerticalIcon, emiratiDirhamIcon, engineIcon, equalIcon, equalApproximatelyIcon, equalApproximatelyNotIcon, equalNotIcon, equalSquareIcon, eraserIcon, ethernetPortIcon, euroIcon, evChargerIcon, expandIcon, externalLinkIcon, eyeIcon, eyeClosedIcon, eyeDashedIcon, eyeOffIcon, faceAngryIcon, faceExpressionlessIcon, faceGrinningIcon, faceNeutralIcon, faceSlightlyFrowningIcon, faceSlightlySmilingIcon, faceSlightlySmilingPlusIcon, factoryIcon, fanIcon, fastForwardIcon, faucetIcon, featherIcon, fenceIcon, ferrisWheelIcon, fileIcon, fileArchiveIcon, fileAudioIcon, fileAudio2Icon, fileAxis3DIcon, fileAxis3dIcon, fileBadgeIcon, fileBadge2Icon, fileBarChartIcon, fileBarChart2Icon, fileBoxIcon, fileBracesIcon, fileBracesCornerIcon, fileChartColumnIcon, fileChartColumnIncreasingIcon, fileChartLineIcon, fileChartPieIcon, fileCheckIcon, fileCheck2Icon, fileCheckCornerIcon, fileClockIcon, fileCodeIcon, fileCode2Icon, fileCodeCornerIcon, fileCogIcon, fileCog2Icon, fileDatabaseIcon, fileDiffIcon, fileDigitIcon, fileDownIcon, fileEditIcon, fileExclamationPointIcon, fileHeadphoneIcon, fileHeartIcon, fileImageIcon, fileInputIcon, fileJsonIcon, fileJson2Icon, fileKeyIcon, fileKey2Icon, fileLineChartIcon, fileLockIcon, fileLock2Icon, fileMinusIcon, fileMinus2Icon, fileMinusCornerIcon, fileMusicIcon, fileOutputIcon, filePenIcon, filePenLineIcon, filePieChartIcon, filePlayIcon, filePlusIcon, filePlus2Icon, filePlusCornerIcon, fileQuestionIcon, fileQuestionMarkIcon, fileScanIcon, fileSearchIcon, fileSearch2Icon, fileSearchCornerIcon, fileSignalIcon, fileSignatureIcon, fileSlidersIcon, fileSpreadsheetIcon, fileStackIcon, fileSymlinkIcon, fileTerminalIcon, fileTextIcon, fileTypeIcon, fileType2Icon, fileTypeCornerIcon, fileUpIcon, fileUserIcon, fileVideoIcon, fileVideo2Icon, fileVideoCameraIcon, fileVolumeIcon, fileVolume2Icon, fileWarningIcon, fileXIcon, fileX2Icon, fileXCornerIcon, filesIcon, filmIcon, filterIcon, filterXIcon, fingerprintIcon, fingerprintPatternIcon, fireExtinguisherIcon, fishIcon, fishOffIcon, fishSymbolIcon, fishingHookIcon, fishingRodIcon, flagIcon, flagOffIcon, flagTriangleLeftIcon, flagTriangleRightIcon, flameIcon, flameKindlingIcon, flashlightIcon, flashlightOffIcon, flaskConicalIcon, flaskConicalOffIcon, flaskRoundIcon, flipHorizontalIcon, flipHorizontal2Icon, flipVerticalIcon, flipVertical2Icon, flowerIcon, flower2Icon, focusIcon, foldHorizontalIcon, foldVerticalIcon, folderIcon, folderArchiveIcon, folderBookmarkIcon, folderCheckIcon, folderClockIcon, folderClosedIcon, folderCodeIcon, folderCogIcon, folderCog2Icon, folderDotIcon, folderDownIcon, folderEditIcon, folderGitIcon, folderGit2Icon, folderHeartIcon, folderInputIcon, folderKanbanIcon, folderKeyIcon, folderLockIcon, folderMinusIcon, folderOpenIcon, folderOpenDotIcon, folderOutputIcon, folderPenIcon, folderPlusIcon, folderRootIcon, folderSearchIcon, folderSearch2Icon, folderSymlinkIcon, folderSyncIcon, folderTreeIcon, folderUpIcon, folderUserIcon, folderUsersIcon, folderXIcon, foldersIcon, footprintsIcon, forkKnifeIcon, forkKnifeCrossedIcon, forkliftIcon, formIcon, formInputIcon, forwardIcon, frameIcon, frownIcon, fuelIcon, fullscreenIcon, functionSquareIcon, funnelIcon, funnelPlusIcon, funnelXIcon, galaxyIcon, galleryHorizontalIcon, galleryHorizontalEndIcon, galleryThumbnailsIcon, galleryVerticalIcon, galleryVerticalEndIcon, gamepadIcon, gamepad2Icon, gamepadDirectionalIcon, ganttChartIcon, ganttChartSquareIcon, gapHorizontalIcon, gapVerticalIcon, gaugeIcon, gaugeCircleIcon, gavelIcon, gemIcon, georgianLariIcon, germIcon, germOffIcon, ghostIcon, giftIcon, gitBranchIcon, gitBranchMinusIcon, gitBranchPlusIcon, gitCommitIcon, gitCommitHorizontalIcon, gitCommitVerticalIcon, gitCompareIcon, gitCompareArrowsIcon, gitForkIcon, gitGraphIcon, gitMergeIcon, gitMergeConflictIcon, gitPullRequestIcon, gitPullRequestArrowIcon, gitPullRequestClosedIcon, gitPullRequestCreateIcon, gitPullRequestCreateArrowIcon, gitPullRequestDraftIcon, glassWaterIcon, glassesIcon, globeIcon, globe2Icon, globeBanIcon, globeCheckIcon, globeCodeIcon, globeLockIcon, globeOffIcon, globePlusIcon, globeXIcon, goalIcon, gpuIcon, grabIcon, graduationCapIcon, grapeIcon, graphHubIcon, graphStarIcon, gridIcon, grid2X2Icon, grid2X2CheckIcon, grid2X2PlusIcon, grid2X2XIcon, grid2x2Icon, grid2x2CheckIcon, grid2x2PlusIcon, grid2x2XIcon, grid3X3Icon, grid3x2Icon, grid3x3Icon, grid3x3OffIcon, gripIcon, gripHorizontalIcon, gripVerticalIcon, groceriesIcon, groupIcon, guitarIcon, guitarElectricIcon, halfNoteIcon, hamIcon, hamburgerIcon, hammerIcon, handIcon, handCoinsIcon, handFistIcon, handGrabIcon, handHeartIcon, handHelpingIcon, handMetalIcon, handPlatterIcon, handbagIcon, handleBottomRightIcon, handshakeIcon, hardDriveIcon, hardDriveDownloadIcon, hardDriveUploadIcon, hardHatIcon, hashIcon, hatGlassesIcon, hazeIcon, hdIcon, hdmiPortIcon, headingIcon, heading1Icon, heading2Icon, heading3Icon, heading4Icon, heading5Icon, heading6Icon, headphoneOffIcon, headphonesIcon, headsetIcon, heartIcon, heartCrackIcon, heartHandshakeIcon, heartMinusIcon, heartOffIcon, heartPlusIcon, heartPulseIcon, heartXIcon, heaterIcon, helicopterIcon, helpCircleIcon, helpingHandIcon, hexagonIcon, highlighterIcon, hikingStickIcon, historyIcon, hockeyStickIcon, homeIcon, hopIcon, hopOffIcon, hospitalIcon, hotAirBalloonIcon, hotelIcon, hourglassIcon, hourglassCogIcon, houseIcon, houseCogIcon, houseHeartIcon, housePlugIcon, housePlusIcon, houseWifiIcon, housesIcon, iceCreamIcon, iceCream2Icon, iceCreamBowlIcon, iceCreamConeIcon, idCardIcon, idCardLanyardIcon, imageIcon, imageDownIcon, imageMinusIcon, imageOffIcon, imagePlayIcon, imagePlusIcon, imageUpIcon, imageUpscaleIcon, imagesIcon, importIcon, inboxIcon, indentIcon, indentDecreaseIcon, indentIncreaseIcon, indianRupeeIcon, infinityIcon, infoIcon, inspectIcon, inspectionPanelIcon, italicIcon, iterationCcwIcon, iterationCwIcon, ivBagIcon, japaneseYenIcon, joystickIcon, kanbanIcon, kanbanSquareIcon, kanbanSquareDashedIcon, kayakIcon, kazakhTengeIcon, keyIcon, keyRoundIcon, keySquareIcon, keyboardIcon, keyboardMusicIcon, keyboardOffIcon, lambdaIcon, lampIcon, lampCeilingIcon, lampDeskIcon, lampFloorIcon, lampWallDownIcon, lampWallUpIcon, landPlotIcon, landmarkIcon, languagesIcon, laptopIcon, laptop2Icon, laptopMinimalIcon, laptopMinimalCheckIcon, laserIcon, lassoIcon, lassoSelectIcon, laughIcon, layerArrowDownIcon, layerArrowUpIcon, layersIcon, layers2Icon, layers3Icon, layersArrowDownIcon, layersArrowUpIcon, layersMinusIcon, layersPlusIcon, layoutIcon, layoutArrowDownIcon, layoutArrowRightIcon, layoutDashboardIcon, layoutFreeformIcon, layoutGridIcon, layoutGridCirclesIcon, layoutListIcon, layoutPanelLeftIcon, layoutPanelTopIcon, layoutTemplateIcon, leafIcon, leafyGreenIcon, lecternIcon, lensIcon, lensConcaveIcon, lensConvexIcon, letterAIcon, letterBIcon, letterCIcon, letterDIcon, letterEIcon, letterFIcon, letterGIcon, letterHIcon, letterIIcon, letterJIcon, letterKIcon, letterLIcon, letterMIcon, letterNIcon, letterOIcon, letterPIcon, letterQIcon, letterRIcon, letterSIcon, letterSpacingIcon, letterTIcon, letterTextIcon, letterUIcon, letterVIcon, letterWIcon, letterXIcon, letterYIcon, letterZIcon, lettersIcon, libraryIcon, libraryBigIcon, librarySquareIcon, lifeBuoyIcon, ligatureIcon, lightbulbIcon, lightbulbOffIcon, lighthouseIcon, lineChartIcon, lineDotBottomVerticalIcon, lineDotLeftHorizontalIcon, lineDotRightHorizontalIcon, lineDotTopVerticalIcon, lineHeightIcon, lineSquiggleIcon, lineStyleIcon, linkIcon, link2Icon, link2OffIcon, listIcon, listCheckIcon, listChecksIcon, listChevronsDownUpIcon, listChevronsUpDownIcon, listClockIcon, listCollapseIcon, listEndIcon, listFilterIcon, listFilterPlusIcon, listIndentDecreaseIcon, listIndentIncreaseIcon, listMinusIcon, listMusicIcon, listOrderedIcon, listPlusIcon, listRestartIcon, listSortAscendingIcon, listSortDescendingIcon, listStartIcon, listTodoIcon, listTreeIcon, listVideoIcon, listXIcon, loaderIcon, loader2Icon, loaderCircleIcon, loaderPinwheelIcon, locateIcon, locateFixedIcon, locateOffIcon, locationEditIcon, lockIcon, lockKeyholeIcon, lockKeyholeOpenIcon, lockOpenIcon, logInIcon, logOutIcon, logsIcon, lollipopIcon, luggageIcon, mSquareIcon, magnetIcon, mailIcon, mailAlertIcon, mailBadgeIcon, mailCheckIcon, mailClockIcon, mailDotIcon, mailExclamationPointIcon, mailMinusIcon, mailOpenIcon, mailPenIcon, mailPlusIcon, mailQuestionIcon, mailQuestionMarkIcon, mailSearchIcon, mailWarningIcon, mailXIcon, mailboxIcon, mailsIcon, mangoIcon, mapIcon, mapMinusIcon, mapPinIcon, mapPinCheckIcon, mapPinCheckInsideIcon, mapPinHouseIcon, mapPinMinusIcon, mapPinMinusInsideIcon, mapPinOffIcon, mapPinPenIcon, mapPinPlusIcon, mapPinPlusInsideIcon, mapPinSearchIcon, mapPinXIcon, mapPinXInsideIcon, mapPinnedIcon, mapPlusIcon, marginIcon, marginBottomIcon, marginHorizontalIcon, marginLeftIcon, marginRightIcon, marginTopIcon, marginVerticalIcon, marsIcon, marsStrokeIcon, martiniIcon, maximizeIcon, maximize2Icon, medalIcon, megaphoneIcon, megaphoneOffIcon, mehIcon, memoryStickIcon, menuIcon, menuSquareIcon, mergeIcon, messageCircleIcon, messageCircleAlertIcon, messageCircleCheckIcon, messageCircleCodeIcon, messageCircleDashedIcon, messageCircleDashedCheckIcon, messageCircleExclamationPointIcon, messageCircleHeartIcon, messageCircleMoreIcon, messageCircleOffIcon, messageCirclePlusIcon, messageCircleQuestionIcon, messageCircleQuestionMarkIcon, messageCircleReplyIcon, messageCircleTextIcon, messageCircleWarningIcon, messageCircleXIcon, messageSquareIcon, messageSquareAlertIcon, messageSquareCheckIcon, messageSquareCodeIcon, messageSquareDashedIcon, messageSquareDiffIcon, messageSquareDotIcon, messageSquareExclamationPointIcon, messageSquareHeartIcon, messageSquareLockIcon, messageSquareMoreIcon, messageSquareOffIcon, messageSquarePlusIcon, messageSquareQuoteIcon, messageSquareReplyIcon, messageSquareShareIcon, messageSquareTextIcon, messageSquareWarningIcon, messageSquareXIcon, messagesCircleIcon, messagesSquareIcon, metronomeIcon, micIcon, mic2Icon, micAudioLinesIcon, micOffIcon, micSignalIcon, micVocalIcon, microchipIcon, microscopeIcon, microwaveIcon, midiPortIcon, milestoneIcon, milkIcon, milkOffIcon, minimizeIcon, minimize2Icon, minusIcon, minusCircleIcon, minusSquareIcon, mirrorRectangularIcon, mirrorRoundIcon, monitorIcon, monitorActivityIcon, monitorCheckIcon, monitorCloudIcon, monitorCogIcon, monitorDotIcon, monitorDownIcon, monitorOffIcon, monitorPauseIcon, monitorPcIcon, monitorPlayIcon, monitorSmartphoneIcon, monitorSpeakerIcon, monitorStopIcon, monitorUpIcon, monitorXIcon, moonIcon, moonStarIcon, mopIcon, mopSparklesIcon, mopedIcon, moreHorizontalIcon, moreVerticalIcon, mosqueIcon, motorbikeIcon, mountainIcon, mountainSnowIcon, mouseIcon, mouseLeftIcon, mouseOffIcon, mousePointerIcon, mousePointer2Icon, mousePointer2OffIcon, mousePointerBanIcon, mousePointerClickIcon, mousePointerSquareDashedIcon, mouseRightIcon, mouthIcon, mouthOffIcon, moveIcon, move3DIcon, move3dIcon, moveDiagonalIcon, moveDiagonal2Icon, moveDownIcon, moveDownLeftIcon, moveDownRightIcon, moveHorizontalIcon, moveLeftIcon, moveRightIcon, moveUpIcon, moveUpLeftIcon, moveUpRightIcon, moveVerticalIcon, musicIcon, music2Icon, music3Icon, music4Icon, navigationIcon, navigation2Icon, navigation2OffIcon, navigationOffIcon, nepaliRupeeIcon, networkIcon, newspaperIcon, nfcIcon, nonBinaryIcon, notebookIcon, notebookDotIcon, notebookPenIcon, notebookTabsIcon, notebookTextIcon, notepadTextIcon, notepadTextDashedIcon, numbersIcon, nutIcon, nutOffIcon, octagonIcon, octagonAlertIcon, octagonExclamationPointIcon, octagonMinusIcon, octagonPauseIcon, octagonXIcon, omegaIcon, opacityIcon, optionIcon, orbitIcon, origamiIcon, outdentIcon, packageIcon, package2Icon, packageCheckIcon, packageMinusIcon, packageOpenIcon, packagePenIcon, packagePlusIcon, packageQuestionMarkIcon, packageSearchIcon, packageXIcon, paintBucketIcon, paintRollerIcon, paintbrushIcon, paintbrush2Icon, paintbrushVerticalIcon, paletteIcon, palmtreeIcon, pandaIcon, panelBottomIcon, panelBottomCloseIcon, panelBottomDashedIcon, panelBottomInactiveIcon, panelBottomOpenIcon, panelLeftIcon, panelLeftCloseIcon, panelLeftDashedIcon, panelLeftInactiveIcon, panelLeftOpenIcon, panelLeftRightDashedIcon, panelRightIcon, panelRightCloseIcon, panelRightDashedIcon, panelRightInactiveIcon, panelRightOpenIcon, panelTopIcon, panelTopBottomDashedIcon, panelTopCloseIcon, panelTopDashedIcon, panelTopInactiveIcon, panelTopOpenIcon, panelsLeftBottomIcon, panelsLeftRightIcon, panelsRightBottomIcon, panelsTopBottomIcon, panelsTopLeftIcon, paperBagIcon, paperclipIcon, parasolIcon, parenthesesIcon, parkIcon, parkingCircleIcon, parkingCircleOffIcon, parkingMeterIcon, parkingSquareIcon, parkingSquareOffIcon, partyPopperIcon, pauseIcon, pauseCircleIcon, pauseOctagonIcon, pawPrintIcon, pcCaseIcon, penIcon, penBoxIcon, penLineIcon, penOffIcon, penSquareIcon, penToolIcon, pencilIcon, pencilLineIcon, pencilOffIcon, pencilRulerIcon, pencilSparklesIcon, pentagonIcon, percentIcon, percentCircleIcon, percentDiamondIcon, percentSquareIcon, perfumeBottleIcon, personStandingIcon, phiIcon, philippinePesoIcon, phoneIcon, phoneCallIcon, phoneForwardedIcon, phoneIncomingIcon, phoneLogIcon, phoneMissedIcon, phoneOffIcon, phoneOutgoingIcon, piIcon, piSquareIcon, pianoIcon, pickaxeIcon, pictureInPictureIcon, pictureInPicture2Icon, pieChartIcon, piggyBankIcon, pilcrowIcon, pilcrowLeftIcon, pilcrowRightIcon, pilcrowSquareIcon, pillIcon, pillBottleIcon, pinIcon, pinOffIcon, pipetteIcon, pizzaIcon, planeIcon, planeLandingIcon, planeTakeoffIcon, plantPotIcon, playIcon, playCircleIcon, playOffIcon, playSquareIcon, playingCardIcon, playingCardsIcon, playingCardsFanIcon, plugIcon, plug2Icon, plugZapIcon, plugZap2Icon, plusIcon, plusCircleIcon, plusSquareIcon, pocketKnifeIcon, podcastIcon, podiumIcon, pointerIcon, pointerOffIcon, popcornIcon, popsicleIcon, poundSterlingIcon, powerIcon, powerCircleIcon, powerOffIcon, powerSquareIcon, presentationIcon, printerIcon, printer3dIcon, printerCheckIcon, printerXIcon, projectorIcon, proportionsIcon, puzzleIcon, pyramidIcon, qrCodeIcon, quoteIcon, rabbitIcon, radarIcon, radiationIcon, radicalIcon, radioIcon, radioOffIcon, radioReceiverIcon, radioTowerIcon, radiusIcon, rainbowIcon, ratIcon, ratioIcon, receiptIcon, receiptCentIcon, receiptEuroIcon, receiptIndianRupeeIcon, receiptJapaneseYenIcon, receiptPoundSterlingIcon, receiptRussianRubleIcon, receiptSwissFrancIcon, receiptTextIcon, receiptTurkishLiraIcon, rectangleCircleIcon, rectangleEllipsisIcon, rectangleGogglesIcon, rectangleHorizontalIcon, rectangleVerticalIcon, recycleIcon, redoIcon, redo2Icon, redoDotIcon, refreshCcwIcon, refreshCcwDotIcon, refreshCwIcon, refreshCwOffIcon, refrigeratorIcon, regexIcon, removeFormattingIcon, repeatIcon, repeat1Icon, repeat2Icon, repeatOffIcon, replaceIcon, replaceAllIcon, replyIcon, replyAllIcon, rewindIcon, ribbonIcon, roadIcon, robotArmIcon, robotVacuumIcon, rocketIcon, rockingChairIcon, rollerCoasterIcon, roseIcon, rotate3DIcon, rotate3dIcon, rotateCcwIcon, rotateCcwClockIcon, rotateCcwKeyIcon, rotateCcwSquareIcon, rotateCwIcon, rotateCwClockIcon, rotateCwFadingClockIcon, rotateCwSquareIcon, routeIcon, routeOffIcon, routerIcon, rowsIcon, rows2Icon, rows3Icon, rows4Icon, rssIcon, rugbyBallIcon, rulerIcon, rulerDimensionLineIcon, russianRubleIcon, sailboatIcon, saladIcon, sandwichIcon, satelliteIcon, satelliteDishIcon, saudiRiyalIcon, saveIcon, saveAllIcon, saveCheckIcon, saveOffIcon, savePenIcon, savePlusIcon, scaleIcon, scale3DIcon, scale3dIcon, scalingIcon, scanIcon, scanBarcodeIcon, scanBoxIcon, scanEyeIcon, scanFaceIcon, scanHeartIcon, scanLineIcon, scanQrCodeIcon, scanSearchIcon, scanSquareIcon, scanTextIcon, scatterChartIcon, schoolIcon, school2Icon, scissorsIcon, scissorsLineDashedIcon, scissorsSquareIcon, scissorsSquareDashedBottomIcon, scooterIcon, scratchBlocksIcon, screenShareIcon, screenShareOffIcon, screwIcon, scrollIcon, scrollTextIcon, searchIcon, searchAlertIcon, searchCheckIcon, searchCodeIcon, searchExclamationPointIcon, searchSlashIcon, searchXIcon, sectionIcon, sendIcon, sendHorizonalIcon, sendHorizontalIcon, sendToBackIcon, separatorHorizontalIcon, separatorVerticalIcon, serverIcon, serverCogIcon, serverCrashIcon, serverNasIcon, serverOffIcon, serverPlusIcon, settingsIcon, settings2Icon, shapesIcon, shareIcon, share2Icon, sheetIcon, shellIcon, shelvingUnitIcon, shieldIcon, shieldAlertIcon, shieldBanIcon, shieldCheckIcon, shieldCloseIcon, shieldCogIcon, shieldCogCornerIcon, shieldEllipsisIcon, shieldExclamationPointIcon, shieldHalfIcon, shieldHouseIcon, shieldKeyholeIcon, shieldLockIcon, shieldMinusIcon, shieldOffIcon, shieldPlusIcon, shieldQuestionIcon, shieldQuestionMarkIcon, shieldUserIcon, shieldXIcon, shipIcon, shipCargoIcon, shipWheelIcon, shirtIcon, shoppingBagIcon, shoppingBasketIcon, shoppingCartIcon, shoppingCartMinusIcon, shoppingCartPlusIcon, shovelIcon, showerHeadIcon, shredderIcon, shrimpIcon, shrimpOffIcon, shrinkIcon, shrubIcon, shuffleIcon, sidebarIcon, sidebarCloseIcon, sidebarOpenIcon, sigmaIcon, sigmaSquareIcon, signalIcon, signalHighIcon, signalLowIcon, signalMediumIcon, signalZeroIcon, signatureIcon, signpostIcon, signpostBigIcon, sirenIcon, sirenOffIcon, sixteenthNotesIcon, skipBackIcon, skipForwardIcon, skullIcon, slashIcon, slashSquareIcon, sliceIcon, slidersIcon, slidersHorizontalIcon, slidersVerticalIcon, smartphoneIcon, smartphoneChargingIcon, smartphoneNfcIcon, smartphoneUserRoundIcon, smileIcon, smilePlusIcon, snailIcon, snowflakeIcon, soapDispenserDropletIcon, sofaIcon, solarPanelIcon, sortAscIcon, sortDescIcon, soupIcon, spaceIcon, spadeIcon, sparkleIcon, sparklesIcon, speakerIcon, speechIcon, spellCheckIcon, spellCheck2Icon, splineIcon, splinePointerIcon, splitIcon, splitSquareHorizontalIcon, splitSquareVerticalIcon, spoolIcon, sportShoeIcon, spotlightIcon, sprayCanIcon, sproutIcon, squareIcon, squareActivityIcon, squareArrowDownIcon, squareArrowDownLeftIcon, squareArrowDownRightIcon, squareArrowLeftIcon, squareArrowOutDownLeftIcon, squareArrowOutDownRightIcon, squareArrowOutUpLeftIcon, squareArrowOutUpRightIcon, squareArrowRightIcon, squareArrowRightEnterIcon, squareArrowRightExitIcon, squareArrowUpIcon, squareArrowUpLeftIcon, squareArrowUpRightIcon, squareAsteriskIcon, squareBookmarkIcon, squareBottomDashedScissorsIcon, squareCenterlineDashedHorizontalIcon, squareCenterlineDashedVerticalIcon, squareChartGanttIcon, squareCheckIcon, squareCheckBigIcon, squareChevronDownIcon, squareChevronLeftIcon, squareChevronRightIcon, squareChevronUpIcon, squareChevronsDownIcon, squareChevronsLeftIcon, squareChevronsRightIcon, squareChevronsUpIcon, squareCodeIcon, squareDashedIcon, squareDashedBottomIcon, squareDashedBottomCodeIcon, squareDashedKanbanIcon, squareDashedMousePointerIcon, squareDashedPlusIcon, squareDashedSearchIcon, squareDashedTextIcon, squareDashedTopSolidIcon, squareDashedXIcon, squareDashedXCornerIcon, squareDimensionsIcon, squareDivideIcon, squareDotIcon, squareEqualIcon, squareExclamationPointIcon, squareFunctionIcon, squareGanttChartIcon, squareKanbanIcon, squareKanbanPlusIcon, squareLetterAIcon, squareLetterBIcon, squareLetterCIcon, squareLetterDIcon, squareLetterEIcon, squareLetterFIcon, squareLetterGIcon, squareLetterHIcon, squareLetterIIcon, squareLetterJIcon, squareLetterKIcon, squareLetterLIcon, squareLetterMIcon, squareLetterNIcon, squareLetterOIcon, squareLetterPIcon, squareLetterPOffIcon, squareLetterQIcon, squareLetterRIcon, squareLetterSIcon, squareLetterTIcon, squareLetterUIcon, squareLetterVIcon, squareLetterWIcon, squareLetterXIcon, squareLetterYIcon, squareLetterZIcon, squareLibraryIcon, squareMIcon, squareMenuIcon, squareMinusIcon, squareMousePointerIcon, squareOffIcon, squarePaddingIcon, squarePaddingBottomIcon, squarePaddingHorizontalIcon, squarePaddingLeftIcon, squarePaddingRightIcon, squarePaddingTopIcon, squarePaddingVerticalIcon, squareParkingIcon, squareParkingOffIcon, squarePauseIcon, squarePenIcon, squarePercentIcon, squarePiIcon, squarePilcrowIcon, squarePlayIcon, squarePlusIcon, squarePowerIcon, squareRadicalIcon, squareRoundCornerIcon, squareScissorsIcon, squareSigmaIcon, squareSlashIcon, squareSparklesIcon, squareSplitHorizontalIcon, squareSplitVerticalIcon, squareSquareIcon, squareStackIcon, squareStarIcon, squareStopIcon, squareTerminalIcon, squareTextIcon, squareUserIcon, squareUserRoundIcon, squareXIcon, squaresExcludeIcon, squaresIntersectIcon, squaresSubtractIcon, squaresUniteIcon, squircleIcon, squircleDashedIcon, squirrelIcon, stampIcon, starIcon, starCheckIcon, starHalfIcon, starMinusIcon, starOffIcon, starPlusIcon, starXIcon, starsIcon, stepBackIcon, stepForwardIcon, stethoscopeIcon, stickerIcon, stickyNoteIcon, stickyNoteCheckIcon, stickyNoteMinusIcon, stickyNoteOffIcon, stickyNotePlusIcon, stickyNoteXIcon, stickyNotesIcon, stoneIcon, stopCircleIcon, storeIcon, stretchHorizontalIcon, stretchVerticalIcon, strikethroughIcon, subscriptIcon, subtitlesIcon, summaryIcon, sunIcon, sunDimIcon, sunMediumIcon, sunMoonIcon, sunSnowIcon, sunriseIcon, sunsetIcon, superscriptIcon, swatchBookIcon, swissFrancIcon, switchCameraIcon, swordIcon, swordsIcon, syringeIcon, tableIcon, table2Icon, tableCellsMergeIcon, tableCellsSplitIcon, tableColumnsSplitIcon, tableConfigIcon, tableOfContentsIcon, tablePropertiesIcon, tableRowsSplitIcon, tabletIcon, tabletSmartphoneIcon, tabletsIcon, tagIcon, tagPlusIcon, tagXIcon, tagsIcon, tally1Icon, tally2Icon, tally3Icon, tally4Icon, tally5Icon, tangentIcon, targetIcon, telescopeIcon, tentIcon, tentTreeIcon, terminalIcon, terminalSquareIcon, testTubeIcon, testTube2Icon, testTubeDiagonalIcon, testTubesIcon, textIcon, textAlignCenterIcon, textAlignEndIcon, textAlignJustifyIcon, textAlignJustifyCenterIcon, textAlignJustifyEndIcon, textAlignJustifyStartIcon, textAlignStartIcon, textCursorIcon, textCursorInputIcon, textInitialIcon, textQuoteIcon, textSearchIcon, textSelectIcon, textSelectionIcon, textWrapIcon, theaterIcon, thermometerIcon, thermometerSnowflakeIcon, thermometerSunIcon, thumbsDownIcon, thumbsUpIcon, ticTacToeIcon, ticketIcon, ticketCheckIcon, ticketMinusIcon, ticketPercentIcon, ticketPlusIcon, ticketSlashIcon, ticketXIcon, ticketsIcon, ticketsPlaneIcon, timelineIcon, timerIcon, timerOffIcon, timerResetIcon, toggleLeftIcon, toggleRightIcon, toiletIcon, tombstoneIcon, toolCaseIcon, toolboxIcon, toothbrushIcon, toothbrushSparklesIcon, tornadoIcon, torusIcon, touchpadIcon, touchpadOffIcon, towelRackIcon, towerControlIcon, toyBrickIcon, tractorIcon, trafficConeIcon, trailerIcon, trainIcon, trainFrontIcon, trainFrontTunnelIcon, trainTrackIcon, tramFrontIcon, transgenderIcon, trashIcon, trash2Icon, trashOffIcon, treeDeciduousIcon, treePalmIcon, treePineIcon, treesIcon, trendingDownIcon, trendingUpIcon, trendingUpDownIcon, triangleIcon, triangleAlertIcon, triangleDashedIcon, triangleExclamationPointIcon, triangleRightIcon, trianglesCenterlineDashedHorizontalIcon, trianglesCenterlineDashedVerticalIcon, trophyIcon, truckIcon, truckElectricIcon, tubeLotionIcon, turkishLiraIcon, turntableIcon, turtleIcon, tvIcon, tv2Icon, tvMinimalIcon, tvMinimalPlayIcon, typeIcon, typeOutlineIcon, umbrellaIcon, umbrellaOffIcon, underlineIcon, undoIcon, undo2Icon, undoDotIcon, unfoldHorizontalIcon, unfoldVerticalIcon, ungroupIcon, universityIcon, unlinkIcon, unlink2Icon, unlockIcon, unlockKeyholeIcon, unplugIcon, uploadIcon, uploadCloudIcon, usbIcon, usbCPortIcon, userIcon, user2Icon, userCheckIcon, userCheck2Icon, userCircleIcon, userCircle2Icon, userCogIcon, userCog2Icon, userExclamationPointIcon, userGroupIcon, userKeyIcon, userLockIcon, userMinusIcon, userMinus2Icon, userPenIcon, userPlusIcon, userPlus2Icon, userRoundIcon, userRoundArrowLeftIcon, userRoundCheckIcon, userRoundCogIcon, userRoundExclamationPointIcon, userRoundGroupIcon, userRoundKeyIcon, userRoundMinusIcon, userRoundPenIcon, userRoundPlusIcon, userRoundSearchIcon, userRoundShieldIcon, userRoundStarIcon, userRoundXIcon, userSearchIcon, userShieldIcon, userSquareIcon, userSquare2Icon, userStarIcon, userXIcon, userX2Icon, usersIcon, users2Icon, usersCollaborationIcon, usersRoundIcon, usersRoundCollaborationIcon, utensilsIcon, utensilsCrossedIcon, utilityPoleIcon, vanIcon, variableIcon, vaultIcon, vectorPolygonIcon, vectorSquareIcon, veganIcon, venetianMaskIcon, venusIcon, venusAndMarsIcon, verifiedIcon, vibrateIcon, vibrateOffIcon, videoIcon, videoOffIcon, videotapeIcon, viewIcon, virusIcon, virusOffIcon, voicemailIcon, volleyballIcon, volumeIcon, volume1Icon, volume2Icon, volumeOffIcon, volumeXIcon, voteIcon, walletIcon, wallet2Icon, walletCardsIcon, walletMinimalIcon, wallpaperIcon, wandIcon, wand2Icon, wandSparklesIcon, warehouseIcon, washingMachineIcon, watchIcon, wavesIcon, wavesArrowDownIcon, wavesArrowUpIcon, wavesHorizontalIcon, wavesLadderIcon, wavesVerticalIcon, waypointsIcon, webcamIcon, webcamOffIcon, webhookIcon, webhookOffIcon, weightIcon, weightTildeIcon, wheatIcon, wheatOffIcon, whistleIcon, wholeWordIcon, wifiIcon, wifiCogIcon, wifiHighIcon, wifiLockIcon, wifiLowIcon, wifiOffIcon, wifiPenIcon, wifiSyncIcon, wifiZeroIcon, windIcon, windArrowDownIcon, windArrowUpIcon, wineIcon, wineOffIcon, workflowIcon, wormIcon, wrapTextIcon, wrenchIcon, wrenchOffIcon, xIcon, xCircleIcon, xLineTopIcon, xOctagonIcon, xSquareIcon, zapIcon, zapOffIcon, zodiacAquariusIcon, zodiacAriesIcon, zodiacCancerIcon, zodiacCapricornIcon, zodiacGeminiIcon, zodiacLeoIcon, zodiacLibraIcon, zodiacOphiuchusIcon, zodiacPiscesIcon, zodiacSagittariusIcon, zodiacScorpioIcon, zodiacTaurusIcon, zodiacVirgoIcon, zoomInIcon, zoomOutIcon)
+module LucideIcons exposing (aArrowDownIcon, aArrowUpIcon, aLargeSmallIcon, accessibilityIcon, activityIcon, activitySquareIcon, adIcon, airVentIcon, airplayIcon, alarmCheckIcon, alarmClockIcon, alarmClockCheckIcon, alarmClockMinusIcon, alarmClockOffIcon, alarmClockPlusIcon, alarmMinusIcon, alarmPlusIcon, alarmSmokeIcon, albumIcon, alertCircleIcon, alertOctagonIcon, alertTriangleIcon, alignCenterIcon, alignCenterHorizontalIcon, alignCenterVerticalIcon, alignEndHorizontalIcon, alignEndVerticalIcon, alignHorizontalDistributeCenterIcon, alignHorizontalDistributeEndIcon, alignHorizontalDistributeStartIcon, alignHorizontalJustifyCenterIcon, alignHorizontalJustifyEndIcon, alignHorizontalJustifyStartIcon, alignHorizontalSpaceAroundIcon, alignHorizontalSpaceBetweenIcon, alignJustifyIcon, alignLeftIcon, alignRightIcon, alignStartHorizontalIcon, alignStartVerticalIcon, alignVerticalDistributeCenterIcon, alignVerticalDistributeEndIcon, alignVerticalDistributeStartIcon, alignVerticalJustifyCenterIcon, alignVerticalJustifyEndIcon, alignVerticalJustifyStartIcon, alignVerticalSpaceAroundIcon, alignVerticalSpaceBetweenIcon, ambulanceIcon, ampersandIcon, ampersandsIcon, amphoraIcon, anchorIcon, angleIcon, angryIcon, annoyedIcon, antennaIcon, anvilIcon, apertureIcon, appWindowIcon, appWindowMacIcon, appWindowMacMinusIcon, appWindowMacPlusIcon, appWindowMacXIcon, appWindowMinusIcon, appWindowPlusIcon, appWindowXIcon, appleIcon, archiveIcon, archiveArrowDownIcon, archiveArrowUpIcon, archiveRestoreIcon, archiveXIcon, areaChartIcon, armchairIcon, armenianDramIcon, arrowBigDownIcon, arrowBigDownDashIcon, arrowBigLeftIcon, arrowBigLeftDashIcon, arrowBigRightIcon, arrowBigRightDashIcon, arrowBigUpIcon, arrowBigUpDashIcon, arrowDownIcon, arrowDown01Icon, arrowDown10Icon, arrowDownAZIcon, arrowDownAzIcon, arrowDownCircleIcon, arrowDownFromLineIcon, arrowDownLeftIcon, arrowDownLeftFromCircleIcon, arrowDownLeftFromSquareIcon, arrowDownLeftSquareIcon, arrowDownNarrowWideIcon, arrowDownRightIcon, arrowDownRightFromCircleIcon, arrowDownRightFromSquareIcon, arrowDownRightSquareIcon, arrowDownSquareIcon, arrowDownToDotIcon, arrowDownToLineIcon, arrowDownUpIcon, arrowDownWideNarrowIcon, arrowDownZAIcon, arrowDownZaIcon, arrowLeftIcon, arrowLeftCircleIcon, arrowLeftFromLineIcon, arrowLeftRightIcon, arrowLeftSquareIcon, arrowLeftToLineIcon, arrowRightIcon, arrowRightCircleIcon, arrowRightFromLineIcon, arrowRightLeftIcon, arrowRightSquareIcon, arrowRightToLineIcon, arrowUpIcon, arrowUp01Icon, arrowUp10Icon, arrowUpAZIcon, arrowUpAzIcon, arrowUpCircleIcon, arrowUpDownIcon, arrowUpFromDotIcon, arrowUpFromLineIcon, arrowUpLeftIcon, arrowUpLeftFromCircleIcon, arrowUpLeftFromSquareIcon, arrowUpLeftSquareIcon, arrowUpNarrowWideIcon, arrowUpRightIcon, arrowUpRightFromCircleIcon, arrowUpRightFromSquareIcon, arrowUpRightSquareIcon, arrowUpSquareIcon, arrowUpToLineIcon, arrowUpWideNarrowIcon, arrowUpZAIcon, arrowUpZaIcon, arrowsFromAxisDashedHorizontalIcon, arrowsFromAxisDashedVerticalIcon, arrowsFromAxisHorizontalIcon, arrowsFromAxisVerticalIcon, arrowsToAxisDashedHorizontalIcon, arrowsToAxisDashedVerticalIcon, arrowsToAxisHorizontalIcon, arrowsToAxisVerticalIcon, arrowsUpFromLineIcon, asteriskIcon, asteriskSquareIcon, asterismIcon, astroidIcon, atSignIcon, atomIcon, audioLinesIcon, audioLinesOffIcon, audioLinesXIcon, audioWaveformIcon, avocadoIcon, awardIcon, axeIcon, axis3DIcon, axis3dIcon, azerbaijaniManatIcon, babyIcon, backpackIcon, baconIcon, badgeIcon, badgeAlertIcon, badgeCentIcon, badgeCheckIcon, badgeDollarSignIcon, badgeEuroIcon, badgeExclamationPointIcon, badgeHelpIcon, badgeIndianRupeeIcon, badgeInfoIcon, badgeJapaneseYenIcon, badgeMinusIcon, badgePercentIcon, badgePlusIcon, badgePoundSterlingIcon, badgeQuestionMarkIcon, badgeRussianRubleIcon, badgeSwissFrancIcon, badgeTurkishLiraIcon, badgeXIcon, baggageClaimIcon, balconyIcon, ballWaveIcon, balloonIcon, banIcon, bananaIcon, bandageIcon, bangladeshiTakaIcon, banknoteIcon, banknoteArrowDownIcon, banknoteArrowUpIcon, banknoteCheckIcon, banknoteXIcon, barChartIcon, barChart2Icon, barChart3Icon, barChart4Icon, barChartBigIcon, barChartHorizontalIcon, barChartHorizontalBigIcon, barcodeIcon, barrelIcon, baseballIcon, baselineIcon, basketballIcon, bathIcon, batteryIcon, batteryChargingIcon, batteryExclamationPointIcon, batteryFullIcon, batteryLowIcon, batteryMediumIcon, batteryPlusIcon, batteryWarningIcon, beachBallIcon, beakerIcon, beanIcon, beanOffIcon, bedIcon, bedDoubleIcon, bedSingleIcon, beefIcon, beefOffIcon, beerIcon, beerOffIcon, belarusianRubleIcon, bellIcon, bellCheckIcon, bellDotIcon, bellElectricIcon, bellMinusIcon, bellOffIcon, bellPlusIcon, bellRingIcon, betweenHorizonalEndIcon, betweenHorizonalStartIcon, betweenHorizontalEndIcon, betweenHorizontalStartIcon, betweenVerticalEndIcon, betweenVerticalStartIcon, bicepsFlexedIcon, bigWaveIcon, bikeIcon, binaryIcon, binocularsIcon, biohazardIcon, birdIcon, birdhouseIcon, bitcoinIcon, blendIcon, blenderIcon, blindsIcon, blocksIcon, bluetoothIcon, bluetoothConnectedIcon, bluetoothOffIcon, bluetoothSearchingIcon, boldIcon, boltIcon, bombIcon, boneIcon, boneFractureIcon, bookIcon, bookAIcon, bookAlertIcon, bookAudioIcon, bookBookmarkIcon, bookCheckIcon, bookCopyIcon, bookDashedIcon, bookDownIcon, bookExclamationPointIcon, bookHeadphonesIcon, bookHeartIcon, bookImageIcon, bookKeyIcon, bookLockIcon, bookMarkedIcon, bookMinusIcon, bookOpenIcon, bookOpenCheckIcon, bookOpenTextIcon, bookPlusIcon, bookSearchIcon, bookTemplateIcon, bookTextIcon, bookTypeIcon, bookUpIcon, bookUp2Icon, bookUserIcon, bookXIcon, bookmarkIcon, bookmarkCheckIcon, bookmarkMinusIcon, bookmarkOffIcon, bookmarkPlusIcon, bookmarkXIcon, boomBoxIcon, botIcon, botCheckIcon, botMessageSquareIcon, botMinusIcon, botOffIcon, botPlusIcon, botXIcon, bottleWineIcon, bowArrowIcon, bowlChopsticksIcon, bowlingIcon, boxIcon, boxDashedIcon, boxSelectIcon, boxesIcon, boxesLinkedIcon, boxingGloveIcon, bracesIcon, bracesSigmaIcon, bracketsIcon, brainIcon, brainCircuitIcon, brainCogIcon, brainOffIcon, brickWallIcon, brickWallFireIcon, brickWallShieldIcon, bridgeIcon, briefcaseIcon, briefcaseBusinessIcon, briefcaseConveyorBeltIcon, briefcaseMedicalIcon, briefcasePlusIcon, bringToFrontIcon, broccoliIcon, broomIcon, broomSparklesIcon, brushIcon, brushCleaningIcon, bubblesIcon, bugIcon, bugOffIcon, bugPlayIcon, bugStopIcon, bugXIcon, buildingIcon, building2Icon, buildingComplexIcon, buildingComplexPlusIcon, busIcon, busFrontIcon, cableIcon, cableCarIcon, cakeIcon, cakeSliceIcon, calculatorIcon, calendarIcon, calendar1Icon, calendarArrowDownIcon, calendarArrowLeftIcon, calendarArrowRightIcon, calendarArrowUpIcon, calendarCheckIcon, calendarCheck2Icon, calendarChevronsLeftIcon, calendarChevronsRightIcon, calendarClockIcon, calendarCogIcon, calendarDaysIcon, calendarFoldIcon, calendarHeartIcon, calendarMinusIcon, calendarMinus2Icon, calendarOffIcon, calendarPlusIcon, calendarPlus2Icon, calendarRangeIcon, calendarRssIcon, calendarSearchIcon, calendarSyncIcon, calendarXIcon, calendarX2Icon, calendarsIcon, camcorderIcon, camcorderOffIcon, cameraIcon, cameraOffIcon, canIcon, canSodaIcon, candlestickChartIcon, candyIcon, candyCaneIcon, candyOffIcon, cannabisIcon, cannabisOffIcon, capIcon, captionsIcon, captionsOffIcon, carIcon, carBatteryIcon, carFrontIcon, carTaxiFrontIcon, caravanIcon, cardSimIcon, caretsFromAxisDashedHorizontalIcon, caretsFromAxisDashedVerticalIcon, caretsFromAxisHorizontalIcon, caretsFromAxisVerticalIcon, caretsToAxisDashedHorizontalIcon, caretsToAxisDashedVerticalIcon, caretsToAxisHorizontalIcon, caretsToAxisVerticalIcon, carrotIcon, cartonIcon, cartonOffIcon, caseLowerIcon, caseSensitiveIcon, caseUpperIcon, cassetteTapeIcon, castIcon, castleIcon, catIcon, cctvIcon, cctvOffIcon, certificateIcon, chartAreaIcon, chartBarIcon, chartBarBigIcon, chartBarDecreasingIcon, chartBarIncreasingIcon, chartBarStackedIcon, chartBellCurveIcon, chartCandlestickIcon, chartColumnIcon, chartColumnBigIcon, chartColumnDecreasingIcon, chartColumnIncreasingIcon, chartColumnStackedIcon, chartGanttIcon, chartLineIcon, chartNetworkIcon, chartNoAxesColumnIcon, chartNoAxesColumnDecreasingIcon, chartNoAxesColumnIncreasingIcon, chartNoAxesCombinedIcon, chartNoAxesGanttIcon, chartPieIcon, chartQuadrantIcon, chartRadarIcon, chartScatterIcon, chartSplineIcon, checkIcon, checkCheckIcon, checkCircleIcon, checkCircle2Icon, checkLineIcon, checkSquareIcon, checkSquare2Icon, cheeseIcon, chefHatIcon, cherryIcon, chessBishopIcon, chessKingIcon, chessKnightIcon, chessPawnIcon, chessQueenIcon, chessRookIcon, chevronDownIcon, chevronDownCircleIcon, chevronDownSquareIcon, chevronFirstIcon, chevronLastIcon, chevronLeftIcon, chevronLeftCircleIcon, chevronLeftSquareIcon, chevronRightIcon, chevronRightCircleIcon, chevronRightSquareIcon, chevronUpIcon, chevronUpCircleIcon, chevronUpSquareIcon, chevronsDownIcon, chevronsDownUpIcon, chevronsDownUpOffsetIcon, chevronsFromAxisDashedHorizontalIcon, chevronsFromAxisDashedVerticalIcon, chevronsFromAxisHorizontalIcon, chevronsFromAxisVerticalIcon, chevronsLeftIcon, chevronsLeftRightIcon, chevronsLeftRightEllipsisIcon, chevronsRightIcon, chevronsRightLeftIcon, chevronsRightLeftOffsetIcon, chevronsToAxisDashedHorizontalIcon, chevronsToAxisDashedVerticalIcon, chevronsToAxisHorizontalIcon, chevronsToAxisVerticalIcon, chevronsUpIcon, chevronsUpDownIcon, chocolateBarIcon, churchIcon, cigaretteIcon, cigaretteOffIcon, cinemaIcon, circleIcon, circleAlertIcon, circleArrowDownIcon, circleArrowDownLeftExitIcon, circleArrowDownRightExitIcon, circleArrowLeftIcon, circleArrowOutDownLeftIcon, circleArrowOutDownRightIcon, circleArrowOutUpLeftIcon, circleArrowOutUpRightIcon, circleArrowRightIcon, circleArrowUpIcon, circleArrowUpLeftExitIcon, circleArrowUpRightExitIcon, circleBounceIcon, circleCheckIcon, circleCheckBigIcon, circleChevronDownIcon, circleChevronLeftIcon, circleChevronRightIcon, circleChevronUpIcon, circleChevronsDownIcon, circleChevronsLeftIcon, circleChevronsRightIcon, circleChevronsUpIcon, circleDashedIcon, circleDashedCheckIcon, circleDivideIcon, circleDollarSignIcon, circleDollarSignOffIcon, circleDotIcon, circleDotDashedIcon, circleEllipsisIcon, circleEqualIcon, circleEuroIcon, circleExclamationPointIcon, circleFadingArrowUpIcon, circleFadingCheckIcon, circleFadingPlayIcon, circleFadingPlusIcon, circleGaugeIcon, circleHelpIcon, circleLetterAIcon, circleLetterBIcon, circleLetterCIcon, circleLetterDIcon, circleLetterEIcon, circleLetterFIcon, circleLetterGIcon, circleLetterHIcon, circleLetterIIcon, circleLetterJIcon, circleLetterKIcon, circleLetterLIcon, circleLetterMIcon, circleLetterNIcon, circleLetterOIcon, circleLetterPIcon, circleLetterPOffIcon, circleLetterQIcon, circleLetterRIcon, circleLetterSIcon, circleLetterTIcon, circleLetterUIcon, circleLetterVIcon, circleLetterWIcon, circleLetterXIcon, circleLetterYIcon, circleLetterZIcon, circleListIcon, circleMinusIcon, circleOffIcon, circleParkingIcon, circleParkingOffIcon, circlePauseIcon, circlePercentIcon, circlePersonArmsSpreadIcon, circlePileIcon, circlePlayIcon, circlePlusIcon, circlePoundSterlingIcon, circlePowerIcon, circleQuestionMarkIcon, circleSlashIcon, circleSlash2Icon, circleSlashedIcon, circleSmallIcon, circleSmallOffIcon, circleSpeedLinesIcon, circleStarIcon, circleStopIcon, circleUserIcon, circleUserRoundIcon, circleXIcon, circlesSmallIcon, circuitBoardIcon, citrusIcon, clapperboardIcon, clefAltoIcon, clefBassIcon, clefTrebleIcon, clipboardIcon, clipboardCheckIcon, clipboardClockIcon, clipboardCopyIcon, clipboardEditIcon, clipboardListIcon, clipboardMinusIcon, clipboardPasteIcon, clipboardPenIcon, clipboardPenLineIcon, clipboardPlusIcon, clipboardSignatureIcon, clipboardTypeIcon, clipboardXIcon, clockIcon, clock1Icon, clock10Icon, clock11Icon, clock12Icon, clock2Icon, clock3Icon, clock4Icon, clock5Icon, clock6Icon, clock7Icon, clock8Icon, clock9Icon, clockAlertIcon, clockArrowDownIcon, clockArrowLeftIcon, clockArrowRightIcon, clockArrowUpIcon, clockCheckIcon, clockExclamationPointIcon, clockFadingIcon, clockPlusIcon, clockXIcon, closedCaptionIcon, cloudIcon, cloudAlertIcon, cloudBackupIcon, cloudCheckIcon, cloudCogIcon, cloudDownloadIcon, cloudDrizzleIcon, cloudExclamationPointIcon, cloudFogIcon, cloudHailIcon, cloudLightningIcon, cloudMoonIcon, cloudMoonRainIcon, cloudOffIcon, cloudRainIcon, cloudRainWindIcon, cloudSnowIcon, cloudSunIcon, cloudSunRainIcon, cloudSyncIcon, cloudUploadIcon, cloudyIcon, cloverIcon, clubIcon, codeIcon, code2Icon, codeSquareIcon, codeXmlIcon, coffeeIcon, cogIcon, coinsIcon, columnsIcon, columns2Icon, columns2PlusLeftIcon, columns2PlusRightIcon, columns3Icon, columns3CogIcon, columns4Icon, columnsSettingsIcon, combineIcon, commandIcon, compassIcon, componentIcon, computerIcon, conciergeBellIcon, coneIcon, constructionIcon, contactIcon, contact2Icon, contactRoundIcon, containerIcon, contrastIcon, cookieIcon, cookingPotIcon, copyIcon, copyCheckIcon, copyMinusIcon, copyPlusIcon, copySlashIcon, copyXIcon, copyleftIcon, copyrightIcon, cornerDownLeftIcon, cornerDownRightIcon, cornerLeftDownIcon, cornerLeftUpIcon, cornerRightDownIcon, cornerRightUpIcon, cornerUpLeftIcon, cornerUpRightIcon, cpuIcon, cpuAiIcon, creativeCommonsIcon, creditCardIcon, creditCardCheckIcon, creditCardMinusIcon, creditCardPlusIcon, creditCardReaderIcon, creditCardXIcon, croissantIcon, cropIcon, crossIcon, crosshairIcon, crownIcon, cuboidIcon, cupSodaIcon, cupcakeIcon, curlyBracesIcon, currencyIcon, cylinderIcon, damIcon, databaseIcon, databaseArrowDownIcon, databaseArrowUpIcon, databaseBackupIcon, databaseCheckIcon, databaseCogIcon, databaseMinusIcon, databasePlusIcon, databaseSearchIcon, databaseXIcon, databaseZapIcon, decimalsArrowLeftIcon, decimalsArrowRightIcon, deleteIcon, dessertIcon, diagramFlowHorizontalIcon, diagramFlowVerticalIcon, diagramSankeyIcon, diameterIcon, diamondIcon, diamondMinusIcon, diamondPercentIcon, diamondPlusIcon, dice1Icon, dice2Icon, dice3Icon, dice4Icon, dice5Icon, dice6Icon, dicesIcon, diffIcon, discIcon, disc2Icon, disc3Icon, discAlbumIcon, displayPortIcon, divideIcon, divideCircleIcon, divideSquareIcon, dnaIcon, dnaOffIcon, dockIcon, dogIcon, doghouseIcon, dollarSignIcon, domeIcon, donutIcon, doorClosedIcon, doorClosedCogIcon, doorClosedLockedIcon, doorClosedPackageIcon, doorOpenIcon, doorStairwellIcon, dotIcon, dotSquareIcon, downloadIcon, downloadCloudIcon, draftingCompassIcon, dramaIcon, drillIcon, droneIcon, dropletIcon, dropletOffIcon, dropletsIcon, drumIcon, drumstickIcon, duckIcon, dumbbellIcon, earIcon, earOffIcon, earbudsIcon, earbudsOffIcon, earthIcon, earthLockIcon, eclipseIcon, editIcon, edit2Icon, edit3Icon, eggIcon, eggFriedIcon, eggOffIcon, eighthNoteIcon, eighthNotesIcon, ejectIcon, elevatorIcon, ellipseIcon, ellipsisIcon, ellipsisVerticalIcon, emiratiDirhamIcon, engineIcon, equalIcon, equalApproximatelyIcon, equalApproximatelyNotIcon, equalNotIcon, equalSquareIcon, eraserIcon, ethernetPortIcon, euroIcon, evChargerIcon, exclamationMarkIcon, expandIcon, externalLinkIcon, eyeIcon, eyeClosedIcon, eyeDashedIcon, eyeOffIcon, faceAngryIcon, faceExpressionlessIcon, faceGrinningIcon, faceNeutralIcon, faceSlightlyFrowningIcon, faceSlightlySmilingIcon, faceSlightlySmilingPlusIcon, factoryIcon, fanIcon, fastForwardIcon, faucetIcon, featherIcon, fenceIcon, ferrisWheelIcon, fileIcon, fileArchiveIcon, fileAudioIcon, fileAudio2Icon, fileAxis3DIcon, fileAxis3dIcon, fileBadgeIcon, fileBadge2Icon, fileBarChartIcon, fileBarChart2Icon, fileBoxIcon, fileBracesIcon, fileBracesCornerIcon, fileChartColumnIcon, fileChartColumnIncreasingIcon, fileChartLineIcon, fileChartPieIcon, fileCheckIcon, fileCheck2Icon, fileCheckCornerIcon, fileClockIcon, fileCodeIcon, fileCode2Icon, fileCodeCornerIcon, fileCogIcon, fileCog2Icon, fileDatabaseIcon, fileDiffIcon, fileDigitIcon, fileDownIcon, fileEditIcon, fileExclamationPointIcon, fileHeadphoneIcon, fileHeartIcon, fileImageIcon, fileInputIcon, fileJsonIcon, fileJson2Icon, fileKeyIcon, fileKey2Icon, fileLineChartIcon, fileLockIcon, fileLock2Icon, fileMinusIcon, fileMinus2Icon, fileMinusCornerIcon, fileMusicIcon, fileOutputIcon, filePenIcon, filePenLineIcon, filePieChartIcon, filePlayIcon, filePlusIcon, filePlus2Icon, filePlusCornerIcon, fileQuestionIcon, fileQuestionMarkIcon, fileScanIcon, fileSearchIcon, fileSearch2Icon, fileSearchCornerIcon, fileSignalIcon, fileSignatureIcon, fileSlidersIcon, fileSpreadsheetIcon, fileStackIcon, fileSymlinkIcon, fileTerminalIcon, fileTextIcon, fileTextSparklesIcon, fileTypeIcon, fileType2Icon, fileTypeCornerIcon, fileUpIcon, fileUserIcon, fileVideoIcon, fileVideo2Icon, fileVideoCameraIcon, fileVolumeIcon, fileVolume2Icon, fileWarningIcon, fileXIcon, fileX2Icon, fileXCornerIcon, filesIcon, filmIcon, filterIcon, filterXIcon, fingerprintIcon, fingerprintPatternIcon, fireExtinguisherIcon, fishIcon, fishOffIcon, fishSymbolIcon, fishingHookIcon, fishingRodIcon, flagIcon, flagOffIcon, flagTriangleLeftIcon, flagTriangleRightIcon, flameIcon, flameKindlingIcon, flashlightIcon, flashlightOffIcon, flaskConicalIcon, flaskConicalOffIcon, flaskRoundIcon, flipHorizontalIcon, flipHorizontal2Icon, flipVerticalIcon, flipVertical2Icon, flowerIcon, flower2Icon, focusIcon, foldHorizontalIcon, foldVerticalIcon, folderIcon, folderArchiveIcon, folderBookmarkIcon, folderBoxIcon, folderCheckIcon, folderClockIcon, folderClosedIcon, folderCodeIcon, folderCogIcon, folderCog2Icon, folderDotIcon, folderDownIcon, folderEditIcon, folderGitIcon, folderGit2Icon, folderHeartIcon, folderInputIcon, folderKanbanIcon, folderKeyIcon, folderLockIcon, folderMinusIcon, folderNetworkIcon, folderOpenIcon, folderOpenDotIcon, folderOutputIcon, folderPenIcon, folderPlusIcon, folderPlusCornerIcon, folderRootIcon, folderSearchIcon, folderSearch2Icon, folderSymlinkIcon, folderSyncIcon, folderTreeIcon, folderUpIcon, folderUserIcon, folderUsersIcon, folderXIcon, foldersIcon, footballIcon, footballHelmetIcon, footprintsIcon, forkKnifeIcon, forkKnifeCrossedIcon, forkliftIcon, formIcon, formInputIcon, forwardIcon, frameIcon, frownIcon, fuelIcon, fullscreenIcon, functionSquareIcon, funnelIcon, funnelPlusIcon, funnelXIcon, galaxyIcon, galleryHorizontalIcon, galleryHorizontalEndIcon, galleryThumbnailsIcon, galleryVerticalIcon, galleryVerticalEndIcon, gamepadIcon, gamepad2Icon, gamepadDirectionalIcon, ganttChartIcon, ganttChartSquareIcon, gapHorizontalIcon, gapVerticalIcon, gaugeIcon, gaugeCircleIcon, gavelIcon, gemIcon, georgianLariIcon, germIcon, germOffIcon, ghostIcon, giftIcon, gitBranchIcon, gitBranchMinusIcon, gitBranchPlusIcon, gitCommitIcon, gitCommitHorizontalIcon, gitCommitVerticalIcon, gitCompareIcon, gitCompareArrowsIcon, gitForkIcon, gitGraphIcon, gitMergeIcon, gitMergeConflictIcon, gitPullRequestIcon, gitPullRequestArrowIcon, gitPullRequestClosedIcon, gitPullRequestCreateIcon, gitPullRequestCreateArrowIcon, gitPullRequestDraftIcon, glassWaterIcon, glassesIcon, globeIcon, globe2Icon, globeBanIcon, globeCheckIcon, globeClockIcon, globeCodeIcon, globeLockIcon, globeOffIcon, globePlusIcon, globeXIcon, goalIcon, golfBallIcon, gpuIcon, grabIcon, graduationCapIcon, grapeIcon, graphHubIcon, graphPathIcon, graphRingIcon, graphStarIcon, gridIcon, grid2X2Icon, grid2X2CheckIcon, grid2X2PlusIcon, grid2X2XIcon, grid2x2Icon, grid2x2CheckIcon, grid2x2PlusIcon, grid2x2XIcon, grid3X2Icon, grid3X3Icon, grid3X3OffIcon, grid3x2Icon, grid3x3Icon, grid3x3OffIcon, gridLinesIcon, gridLinesHorizontalIcon, gridLinesVerticalIcon, gripIcon, gripHorizontalIcon, gripVerticalIcon, groceriesIcon, groupIcon, guitarIcon, guitarElectricIcon, halfNoteIcon, hamIcon, hamburgerIcon, hammerIcon, hammerBallPeenIcon, handIcon, handCoinsIcon, handFistIcon, handGrabIcon, handHeartIcon, handHelpingIcon, handMetalIcon, handPlatterIcon, handTruckIcon, handbagIcon, handleBottomRightIcon, handsFoldedIcon, handshakeIcon, hardDriveIcon, hardDriveDownloadIcon, hardDriveUploadIcon, hardHatIcon, hashIcon, hatGlassesIcon, hazeIcon, hdIcon, hdmiPortIcon, headingIcon, heading1Icon, heading2Icon, heading3Icon, heading4Icon, heading5Icon, heading6Icon, headphoneOffIcon, headphonesIcon, headsetIcon, heartIcon, heartCrackIcon, heartHandshakeIcon, heartMinusIcon, heartOffIcon, heartPlusIcon, heartPulseIcon, heartXIcon, heaterIcon, helicopterIcon, helpCircleIcon, helpingHandIcon, hexagonIcon, highlighterIcon, hikingStickIcon, historyIcon, hockeyStickIcon, holeIcon, homeIcon, hopIcon, hopOffIcon, hospitalIcon, hotAirBalloonIcon, hotelIcon, hourglassIcon, hourglassCogIcon, houseIcon, houseArrowLeftIcon, houseArrowRightIcon, houseCogIcon, houseCrackGroundIcon, houseHeartIcon, housePlugIcon, housePlusIcon, housePlusCenterIcon, houseWifiIcon, housesIcon, iceCreamIcon, iceCream2Icon, iceCreamBowlIcon, iceCreamConeIcon, iceHockeyIcon, iceSkateIcon, idCardIcon, idCardLanyardIcon, imageIcon, imageDownIcon, imageExclamationPointIcon, imageMinusIcon, imageOffIcon, imagePlayIcon, imagePlusIcon, imageSparklesIcon, imageUpIcon, imageUpscaleIcon, imagesIcon, importIcon, inboxIcon, indentIcon, indentDecreaseIcon, indentIncreaseIcon, indianRupeeIcon, infinityIcon, infoIcon, inspectIcon, inspectionPanelIcon, italicIcon, iterationCcwIcon, iterationCwIcon, ivBagIcon, jacketIcon, japaneseYenIcon, joystickIcon, kanbanIcon, kanbanSquareIcon, kanbanSquareDashedIcon, kayakIcon, kazakhTengeIcon, keyIcon, keyRoundIcon, keySquareIcon, keyboardIcon, keyboardMusicIcon, keyboardOffIcon, lambdaIcon, lampIcon, lampCeilingIcon, lampDeskIcon, lampFloorIcon, lampWallDownIcon, lampWallUpIcon, landPlotIcon, landmarkIcon, languagesIcon, laptopIcon, laptop2Icon, laptopMinimalIcon, laptopMinimalCheckIcon, laserIcon, lassoIcon, lassoSelectIcon, laughIcon, layerArrowDownIcon, layerArrowUpIcon, layersIcon, layers2Icon, layers3Icon, layersArrowDownIcon, layersArrowUpIcon, layersMinusIcon, layersPlusIcon, layoutIcon, layoutArrowDownIcon, layoutArrowRightIcon, layoutDashboardIcon, layoutFreeformIcon, layoutGridIcon, layoutGridCirclesIcon, layoutGridPlusIcon, layoutListIcon, layoutPanelLeftIcon, layoutPanelTopIcon, layoutTemplateIcon, leafIcon, leafyGreenIcon, lecternIcon, lensIcon, lensConcaveIcon, lensConvexIcon, letterAIcon, letterBIcon, letterCIcon, letterDIcon, letterEIcon, letterFIcon, letterGIcon, letterHIcon, letterIIcon, letterJIcon, letterKIcon, letterLIcon, letterMIcon, letterNIcon, letterOIcon, letterPIcon, letterQIcon, letterRIcon, letterSIcon, letterSpacingIcon, letterTIcon, letterTextIcon, letterUIcon, letterVIcon, letterWIcon, letterXIcon, letterYIcon, letterZIcon, lettersIcon, libraryIcon, libraryBigIcon, librarySquareIcon, lifeBuoyIcon, ligatureIcon, lightbulbIcon, lightbulbOffIcon, lighthouseIcon, lineChartIcon, lineDotBottomVerticalIcon, lineDotLeftHorizontalIcon, lineDotRightHorizontalIcon, lineDotTopVerticalIcon, lineHeightIcon, lineSquiggleIcon, lineStyleIcon, linkIcon, link2Icon, link2OffIcon, linkBrokenIcon, linkHorizontalIcon, linkHorizontalBrokenIcon, linkHorizontalOffIcon, linkInterlockedIcon, linkOffIcon, listIcon, listCheckIcon, listChecksIcon, listChevronsDownUpIcon, listChevronsUpDownIcon, listClockIcon, listCollapseIcon, listEndIcon, listFilterIcon, listFilterPlusIcon, listIndentDecreaseIcon, listIndentIncreaseIcon, listMinusIcon, listMusicIcon, listOrderedIcon, listPlusIcon, listRestartIcon, listSortAscendingIcon, listSortDescendingIcon, listStartIcon, listTodoIcon, listTreeIcon, listVideoIcon, listXIcon, listXCornerIcon, loaderIcon, loader2Icon, loaderCircleIcon, loaderPinwheelIcon, locateIcon, locateFixedIcon, locateOffIcon, locationEditIcon, lockIcon, lockKeyholeIcon, lockKeyholeOpenIcon, lockOpenIcon, logInIcon, logOutIcon, logsIcon, lollipopIcon, luggageIcon, mSquareIcon, magnetIcon, mailIcon, mailAlertIcon, mailBadgeIcon, mailCheckIcon, mailClockIcon, mailDotIcon, mailExclamationPointIcon, mailMinusIcon, mailOpenIcon, mailPenIcon, mailPlusIcon, mailQuestionIcon, mailQuestionMarkIcon, mailSearchIcon, mailSendIcon, mailWarningIcon, mailXIcon, mailboxIcon, mailsIcon, mangoIcon, mapIcon, mapMinusIcon, mapPinIcon, mapPinCheckIcon, mapPinCheckInsideIcon, mapPinHouseIcon, mapPinMinusIcon, mapPinMinusInsideIcon, mapPinOffIcon, mapPinPenIcon, mapPinPlusIcon, mapPinPlusInsideIcon, mapPinSearchIcon, mapPinXIcon, mapPinXInsideIcon, mapPinnedIcon, mapPlusIcon, marginIcon, marginBottomIcon, marginHorizontalIcon, marginLeftIcon, marginRightIcon, marginTopIcon, marginVerticalIcon, marsIcon, marsStrokeIcon, martiniIcon, maximizeIcon, maximize2Icon, medalIcon, megaphoneIcon, megaphoneOffIcon, mehIcon, memoryStickIcon, menuIcon, menuSquareIcon, mergeIcon, messageCircleIcon, messageCircleAlertIcon, messageCircleCheckIcon, messageCircleCodeIcon, messageCircleDashedIcon, messageCircleDashedCheckIcon, messageCircleExclamationPointIcon, messageCircleHeartIcon, messageCircleMoreIcon, messageCircleOffIcon, messageCirclePlusIcon, messageCircleQuestionIcon, messageCircleQuestionMarkIcon, messageCircleReplyIcon, messageCircleTextIcon, messageCircleWarningIcon, messageCircleXIcon, messageSquareIcon, messageSquareAlertIcon, messageSquareCheckIcon, messageSquareCodeIcon, messageSquareDashedIcon, messageSquareDiffIcon, messageSquareDotIcon, messageSquareExclamationPointIcon, messageSquareHeartIcon, messageSquareLockIcon, messageSquareMoreIcon, messageSquareOffIcon, messageSquarePlusIcon, messageSquareQuoteIcon, messageSquareReplyIcon, messageSquareShareIcon, messageSquareTextIcon, messageSquareWarningIcon, messageSquareXIcon, messagesCircleIcon, messagesSquareIcon, metronomeIcon, micIcon, mic2Icon, micAudioLinesIcon, micOffIcon, micSignalIcon, micVocalIcon, microchipIcon, microscopeIcon, microwaveIcon, midiPortIcon, milestoneIcon, milkIcon, milkOffIcon, minimizeIcon, minimize2Icon, minusIcon, minusCircleIcon, minusSquareIcon, mirrorRectangularIcon, mirrorRoundIcon, monitorIcon, monitorActivityIcon, monitorCheckIcon, monitorCloudIcon, monitorCogIcon, monitorDotIcon, monitorDownIcon, monitorOffIcon, monitorPauseIcon, monitorPcIcon, monitorPlayIcon, monitorSmartphoneIcon, monitorSpeakerIcon, monitorStopIcon, monitorUpIcon, monitorXIcon, moonIcon, moonStarIcon, mopIcon, mopSparklesIcon, mopedIcon, moreHorizontalIcon, moreVerticalIcon, mosqueIcon, motorbikeIcon, moundShovelIcon, mountainIcon, mountainSnowIcon, mouseIcon, mouseLeftIcon, mouseOffIcon, mousePointerIcon, mousePointer2Icon, mousePointer2OffIcon, mousePointerBanIcon, mousePointerClickIcon, mousePointerSquareDashedIcon, mouseRightIcon, mouthIcon, mouthOffIcon, moveIcon, move3DIcon, move3dIcon, moveDiagonalIcon, moveDiagonal2Icon, moveDownIcon, moveDownLeftIcon, moveDownRightIcon, moveHorizontalIcon, moveLeftIcon, moveRightIcon, moveUpIcon, moveUpLeftIcon, moveUpRightIcon, moveVerticalIcon, musicIcon, music2Icon, music3Icon, music4Icon, navigationIcon, navigation2Icon, navigation2OffIcon, navigationOffIcon, navigationVerticalIcon, navigationVerticalOffIcon, nepaliRupeeIcon, networkIcon, newspaperIcon, nfcIcon, nigerianNairaIcon, nonBinaryIcon, notebookIcon, notebookDotIcon, notebookPenIcon, notebookTabsIcon, notebookTextIcon, notepadTextIcon, notepadTextDashedIcon, numbersIcon, nutIcon, nutOffIcon, octagonIcon, octagonAlertIcon, octagonExclamationPointIcon, octagonMinusIcon, octagonPauseIcon, octagonXIcon, omegaIcon, opacityIcon, optionIcon, orbitIcon, origamiIcon, outdentIcon, packageIcon, package2Icon, packageArrowBendUpLeftIcon, packageCheckIcon, packageMinusIcon, packageOpenIcon, packagePenIcon, packagePlusIcon, packageQuestionMarkIcon, packageSearchIcon, packageXIcon, paintBucketIcon, paintGunIcon, paintRollerIcon, paintbrushIcon, paintbrush2Icon, paintbrushVerticalIcon, paletteIcon, palmtreeIcon, pandaIcon, panelBottomIcon, panelBottomCloseIcon, panelBottomDashedIcon, panelBottomInactiveIcon, panelBottomOpenIcon, panelLeftIcon, panelLeftCloseIcon, panelLeftDashedIcon, panelLeftInactiveIcon, panelLeftOpenIcon, panelLeftRightDashedIcon, panelRightIcon, panelRightCloseIcon, panelRightDashedIcon, panelRightInactiveIcon, panelRightOpenIcon, panelTopIcon, panelTopBottomDashedIcon, panelTopCloseIcon, panelTopDashedIcon, panelTopInactiveIcon, panelTopOpenIcon, panelsLeftBottomIcon, panelsLeftRightIcon, panelsRightBottomIcon, panelsTopBottomIcon, panelsTopLeftIcon, paperBagIcon, paperclipIcon, parasolIcon, parenthesesIcon, parkIcon, parkingCircleIcon, parkingCircleOffIcon, parkingMeterIcon, parkingSquareIcon, parkingSquareOffIcon, partyPopperIcon, pauseIcon, pauseCircleIcon, pauseOctagonIcon, pawPrintIcon, pcCaseIcon, penIcon, penBoxIcon, penLineIcon, penOffIcon, penSquareIcon, penToolIcon, pencilIcon, pencilLineIcon, pencilOffIcon, pencilRulerIcon, pencilSparklesIcon, pentagonIcon, percentIcon, percentCircleIcon, percentDiamondIcon, percentSquareIcon, perfumeBottleIcon, personIcon, personArmsSpreadIcon, personCyclingIcon, personEllipseIcon, personHeightIcon, personRunningIcon, personSittingIcon, personStandingIcon, personSwimmingIcon, personWalkingIcon, personWalkingCaneIcon, personWalkingStickIcon, personWheelchairIcon, personWheelchairMobilityIcon, personsHoldingHandsIcon, phiIcon, philippinePesoIcon, phoneIcon, phoneCallIcon, phoneForwardedIcon, phoneIncomingIcon, phoneLogIcon, phoneMissedIcon, phoneOffIcon, phoneOutgoingIcon, piIcon, piSquareIcon, pianoIcon, pickaxeIcon, pictureInPictureIcon, pictureInPicture2Icon, pieChartIcon, piggyBankIcon, pilcrowIcon, pilcrowLeftIcon, pilcrowRightIcon, pilcrowSquareIcon, pillIcon, pillBottleIcon, pinIcon, pinOffIcon, pipetteIcon, pizzaIcon, planeIcon, planeLandingIcon, planeOffIcon, planeTakeoffIcon, plantPotIcon, playIcon, playCircleIcon, playOffIcon, playSquareIcon, playingCardIcon, playingCardsIcon, playingCardsFanIcon, plugIcon, plug2Icon, plugZapIcon, plugZap2Icon, plusIcon, plusCircleIcon, plusSquareIcon, pocketKnifeIcon, podcastIcon, podiumIcon, pointerIcon, pointerOffIcon, popcornIcon, popsicleIcon, poundSterlingIcon, powerIcon, powerCircleIcon, powerOffIcon, powerSquareIcon, presentationIcon, printerIcon, printer3DIcon, printer3dIcon, printerCheckIcon, printerXIcon, projectorIcon, proportionsIcon, puzzleIcon, pyramidIcon, qrCodeIcon, questionMarkIcon, quoteIcon, rabbitIcon, radarIcon, radiationIcon, radicalIcon, radioIcon, radioOffIcon, radioReceiverIcon, radioTowerIcon, radiusIcon, rainbowIcon, ratIcon, ratioIcon, receiptIcon, receiptCentIcon, receiptEuroIcon, receiptIndianRupeeIcon, receiptJapaneseYenIcon, receiptPoundSterlingIcon, receiptRussianRubleIcon, receiptSwissFrancIcon, receiptTextIcon, receiptTurkishLiraIcon, rectangleCircleIcon, rectangleEllipsisIcon, rectangleGogglesIcon, rectangleHorizontalIcon, rectangleHorizontalPlayIcon, rectangleHorizontalPlusIcon, rectangleLandscapePlayIcon, rectangleVerticalIcon, rectangleVerticalArrowDownIcon, recycleIcon, redoIcon, redo2Icon, redoDotIcon, refreshCcwIcon, refreshCcwDotIcon, refreshCwIcon, refreshCwOffIcon, refrigeratorIcon, regexIcon, removeFormattingIcon, repeatIcon, repeat1Icon, repeat2Icon, repeatOffIcon, replaceIcon, replaceAllIcon, replyIcon, replyAllIcon, rewindIcon, ribbonIcon, roadIcon, robotArmIcon, robotVacuumIcon, rocketIcon, rockingChairIcon, rollerCoasterIcon, roseIcon, rotate3DIcon, rotate3dIcon, rotateCcwIcon, rotateCcwClockIcon, rotateCcwKeyIcon, rotateCcwSquareIcon, rotateCwIcon, rotateCwClockIcon, rotateCwFadingClockIcon, rotateCwSquareIcon, routeIcon, routeArrowRightIcon, routeOffIcon, routerIcon, rowsIcon, rows2Icon, rows2PlusBottomIcon, rows2PlusTopIcon, rows3Icon, rows4Icon, rssIcon, rugbyBallIcon, rulerIcon, rulerDimensionLineIcon, russianRubleIcon, sailboatIcon, saladIcon, sandwichIcon, satelliteIcon, satelliteDishIcon, saudiRiyalIcon, saveIcon, saveAllIcon, saveCheckIcon, saveOffIcon, savePenIcon, savePlusIcon, scaleIcon, scale3DIcon, scale3dIcon, scalingIcon, scanIcon, scanBarcodeIcon, scanBoxIcon, scanEyeIcon, scanFaceIcon, scanHeartIcon, scanLineIcon, scanQrCodeIcon, scanSearchIcon, scanSquareIcon, scanTextIcon, scatterChartIcon, schoolIcon, school2Icon, scissorsIcon, scissorsLineDashedIcon, scissorsSquareIcon, scissorsSquareDashedBottomIcon, scooterIcon, scratchBlocksIcon, screenShareIcon, screenShareOffIcon, screwIcon, screwdriverIcon, scrollIcon, scrollTextIcon, searchIcon, searchAlertIcon, searchCheckIcon, searchCodeIcon, searchExclamationPointIcon, searchSlashIcon, searchSparklesIcon, searchXIcon, sectionIcon, sendIcon, sendHorizonalIcon, sendHorizontalIcon, sendToBackIcon, separatorHorizontalIcon, separatorVerticalIcon, serverIcon, serverCogIcon, serverCrashIcon, serverNasIcon, serverOffIcon, serverPlusIcon, settingsIcon, settings2Icon, shapesIcon, shareIcon, share2Icon, sheetIcon, shellIcon, shelvingUnitIcon, shieldIcon, shieldAlertIcon, shieldArrowRightEnterIcon, shieldBanIcon, shieldCheckIcon, shieldCloseIcon, shieldCogIcon, shieldCogCornerIcon, shieldEllipsisIcon, shieldExclamationPointIcon, shieldHalfIcon, shieldHouseIcon, shieldKeyholeIcon, shieldLockIcon, shieldMinusIcon, shieldOffIcon, shieldPlusIcon, shieldQuestionIcon, shieldQuestionMarkIcon, shieldUserIcon, shieldXIcon, shipIcon, shipCargoIcon, shipWheelIcon, shirtIcon, shoppingBagIcon, shoppingBasketIcon, shoppingCartIcon, shoppingCartMinusIcon, shoppingCartPlusIcon, shovelIcon, showerHeadIcon, shredderIcon, shrimpIcon, shrimpOffIcon, shrinkIcon, shrubIcon, shuffleIcon, shuttlecockIcon, sidebarIcon, sidebarCloseIcon, sidebarOpenIcon, sigmaIcon, sigmaSquareIcon, signalIcon, signalHighIcon, signalLowIcon, signalMediumIcon, signalZeroIcon, signatureIcon, signpostIcon, signpostBigIcon, sirenIcon, sirenOffIcon, sixteenthNotesIcon, skipBackIcon, skipForwardIcon, skullIcon, slashIcon, slashSquareIcon, sliceIcon, slidersIcon, slidersHorizontalIcon, slidersVerticalIcon, smartphoneIcon, smartphoneChargingIcon, smartphoneNfcIcon, smartphoneUserRoundIcon, smileIcon, smilePlusIcon, snailIcon, snowflakeIcon, soapDispenserDropletIcon, sofaIcon, solarPanelIcon, sortAscIcon, sortDescIcon, soupIcon, spaceIcon, spadeIcon, sparkleIcon, sparklesIcon, speakerIcon, speechIcon, spellCheckIcon, spellCheck2Icon, splineIcon, splinePointerIcon, splitIcon, splitSquareHorizontalIcon, splitSquareVerticalIcon, spoolIcon, sportShoeIcon, spotlightIcon, sprayCanIcon, sproutIcon, squareIcon, squareActivityIcon, squareArrowDownIcon, squareArrowDownEnterIcon, squareArrowDownExitIcon, squareArrowDownLeftIcon, squareArrowDownLeftEnterIcon, squareArrowDownLeftExitIcon, squareArrowDownRightIcon, squareArrowDownRightEnterIcon, squareArrowDownRightExitIcon, squareArrowLeftIcon, squareArrowLeftEnterIcon, squareArrowLeftExitIcon, squareArrowOutDownLeftIcon, squareArrowOutDownRightIcon, squareArrowOutUpLeftIcon, squareArrowOutUpRightIcon, squareArrowRightIcon, squareArrowRightEnterIcon, squareArrowRightExitIcon, squareArrowUpIcon, squareArrowUpEnterIcon, squareArrowUpExitIcon, squareArrowUpLeftIcon, squareArrowUpLeftEnterIcon, squareArrowUpLeftExitIcon, squareArrowUpRightIcon, squareArrowUpRightEnterIcon, squareArrowUpRightExitIcon, squareAsteriskIcon, squareAxisDashedHorizontalIcon, squareAxisDashedVerticalIcon, squareAxisHorizontalIcon, squareAxisVerticalIcon, squareBookmarkIcon, squareBottomDashedScissorsIcon, squareCenterlineDashedHorizontalIcon, squareCenterlineDashedVerticalIcon, squareChartGanttIcon, squareCheckIcon, squareCheckBigIcon, squareChevronDownIcon, squareChevronLeftIcon, squareChevronRightIcon, squareChevronUpIcon, squareChevronsDownIcon, squareChevronsLeftIcon, squareChevronsRightIcon, squareChevronsUpIcon, squareCodeIcon, squareDashedIcon, squareDashedBottomIcon, squareDashedBottomCodeIcon, squareDashedKanbanIcon, squareDashedMousePointerIcon, squareDashedPlusIcon, squareDashedSearchIcon, squareDashedTextIcon, squareDashedTopSolidIcon, squareDashedXIcon, squareDashedXCornerIcon, squareDimensionsIcon, squareDivideIcon, squareDotIcon, squareEqualIcon, squareExclamationPointIcon, squareFunctionIcon, squareGanttChartIcon, squareKanbanIcon, squareKanbanPlusIcon, squareLetterAIcon, squareLetterBIcon, squareLetterCIcon, squareLetterDIcon, squareLetterEIcon, squareLetterFIcon, squareLetterGIcon, squareLetterHIcon, squareLetterIIcon, squareLetterJIcon, squareLetterKIcon, squareLetterLIcon, squareLetterMIcon, squareLetterNIcon, squareLetterOIcon, squareLetterPIcon, squareLetterPOffIcon, squareLetterQIcon, squareLetterRIcon, squareLetterSIcon, squareLetterTIcon, squareLetterUIcon, squareLetterVIcon, squareLetterWIcon, squareLetterXIcon, squareLetterYIcon, squareLetterZIcon, squareLibraryIcon, squareListIcon, squareMIcon, squareMenuIcon, squareMinusIcon, squareMousePointerIcon, squareOffIcon, squarePaddingIcon, squarePaddingBottomIcon, squarePaddingHorizontalIcon, squarePaddingLeftIcon, squarePaddingRightIcon, squarePaddingTopIcon, squarePaddingVerticalIcon, squareParkingIcon, squareParkingOffIcon, squarePauseIcon, squarePenIcon, squarePercentIcon, squarePiIcon, squarePilcrowIcon, squarePlayIcon, squarePlusIcon, squarePlusCornerIcon, squarePowerIcon, squareRadicalIcon, squareRoundCornerIcon, squareScissorsIcon, squareSigmaIcon, squareSlashIcon, squareSparklesIcon, squareSplitHorizontalIcon, squareSplitVerticalIcon, squareSquareIcon, squareStackIcon, squareStarIcon, squareStopIcon, squareTerminalIcon, squareTextIcon, squareTextAlignBottomCenterIcon, squareTextAlignBottomLeftIcon, squareTextAlignBottomRightIcon, squareTextAlignMiddleCenterIcon, squareTextAlignMiddleLeftIcon, squareTextAlignMiddleRightIcon, squareTextAlignTopCenterIcon, squareTextAlignTopLeftIcon, squareTextAlignTopRightIcon, squareUserIcon, squareUserRoundIcon, squareXIcon, squaresExcludeIcon, squaresIntersectIcon, squaresSubtractIcon, squaresUniteIcon, squircleIcon, squircleDashedIcon, squirrelIcon, stairsArrowDownLeftIcon, stairsArrowUpRightIcon, stampIcon, starIcon, starCheckIcon, starHalfIcon, starMinusIcon, starOffIcon, starPlusIcon, starXIcon, starsIcon, steeringWheelIcon, stepBackIcon, stepForwardIcon, stethoscopeIcon, stickerIcon, stickyNoteIcon, stickyNoteCheckIcon, stickyNoteMinusIcon, stickyNoteOffIcon, stickyNotePlusIcon, stickyNoteXIcon, stickyNotesIcon, stoneIcon, stopCircleIcon, storeIcon, stretchHorizontalIcon, stretchVerticalIcon, strikethroughIcon, strokeLineCapButtIcon, strokeLineCapRoundIcon, strokeLineCapSquareIcon, strokeLineJoinBevelIcon, strokeLineJoinMiterIcon, strokeLineJoinRoundIcon, strokeWidthIcon, subscriptIcon, subtitlesIcon, summaryIcon, sunIcon, sunDimIcon, sunMediumIcon, sunMoonIcon, sunSnowIcon, sunriseIcon, sunsetIcon, superscriptIcon, swatchBookIcon, swissFrancIcon, switchCameraIcon, swordIcon, swordsIcon, syringeIcon, tableIcon, table2Icon, tableCellsMergeIcon, tableCellsSplitIcon, tableColumnsSplitIcon, tableConfigIcon, tableDictionaryIcon, tableOfContentsIcon, tablePropertiesIcon, tableRowsSplitIcon, tableTennisIcon, tabletIcon, tabletSmartphoneIcon, tabletsIcon, tagIcon, tagPlusIcon, tagXIcon, tagsIcon, tally1Icon, tally2Icon, tally3Icon, tally4Icon, tally5Icon, tangentIcon, targetIcon, telescopeIcon, tennisBallIcon, tentIcon, tentTreeIcon, terminalIcon, terminalSquareIcon, testTubeIcon, testTube2Icon, testTubeDiagonalIcon, testTubesIcon, textIcon, textAlignCenterIcon, textAlignEndIcon, textAlignJustifyIcon, textAlignJustifyCenterIcon, textAlignJustifyEndIcon, textAlignJustifyStartIcon, textAlignStartIcon, textCursorIcon, textCursorInputIcon, textInitialIcon, textPenIcon, textQuoteIcon, textSearchIcon, textSelectIcon, textSelectionIcon, textWrapIcon, theaterIcon, thermometerIcon, thermometerSnowflakeIcon, thermometerSunIcon, thumbsDownIcon, thumbsUpIcon, ticTacToeIcon, ticketIcon, ticketCheckIcon, ticketMinusIcon, ticketPercentIcon, ticketPlusIcon, ticketSlashIcon, ticketXIcon, ticketsIcon, ticketsPlaneIcon, timelineIcon, timerIcon, timerOffIcon, timerResetIcon, toggleLeftIcon, toggleRightIcon, toiletIcon, tombstoneIcon, toolCaseIcon, toolboxIcon, toothbrushIcon, toothbrushSparklesIcon, tornadoIcon, torusIcon, touchpadIcon, touchpadOffIcon, towelRackIcon, towerControlIcon, toyBrickIcon, tractorIcon, trafficConeIcon, trailerIcon, trainIcon, trainFrontIcon, trainFrontTunnelIcon, trainHighSpeedIcon, trainTrackIcon, tramFrontIcon, transgenderIcon, trashIcon, trash2Icon, trashLeafIcon, trashOffIcon, treeDeciduousIcon, treePalmIcon, treePineIcon, treesIcon, trendingDownIcon, trendingUpIcon, trendingUpDownIcon, triangleIcon, triangleAlertIcon, triangleDashedIcon, triangleExclamationPointIcon, triangleRightIcon, trianglesCenterlineDashedHorizontalIcon, trianglesCenterlineDashedVerticalIcon, trophyIcon, trowelIcon, truckIcon, truckElectricIcon, tubeLotionIcon, turkishLiraIcon, turntableIcon, turtleIcon, tvIcon, tv2Icon, tvMinimalIcon, tvMinimalPlayIcon, typeIcon, typeOutlineIcon, umbrellaIcon, umbrellaOffIcon, underlineIcon, undoIcon, undo2Icon, undoDotIcon, unfoldHorizontalIcon, unfoldVerticalIcon, ungroupIcon, universityIcon, unlinkIcon, unlink2Icon, unlockIcon, unlockKeyholeIcon, unplugIcon, uploadIcon, uploadCloudIcon, usbIcon, usbCPortIcon, userIcon, user2Icon, userCheckIcon, userCheck2Icon, userCircleIcon, userCircle2Icon, userCogIcon, userCog2Icon, userExclamationPointIcon, userGroupIcon, userKeyIcon, userLockIcon, userMinusIcon, userMinus2Icon, userPenIcon, userPlusIcon, userPlus2Icon, userQuestionMarkIcon, userRoundIcon, userRoundArrowLeftIcon, userRoundCheckIcon, userRoundClockIcon, userRoundCogIcon, userRoundExclamationPointIcon, userRoundGroupIcon, userRoundKeyIcon, userRoundMinusIcon, userRoundPenIcon, userRoundPlusIcon, userRoundQuestionMarkIcon, userRoundSearchIcon, userRoundShieldIcon, userRoundStarIcon, userRoundStethoscopeIcon, userRoundXIcon, userSearchIcon, userShieldIcon, userSquareIcon, userSquare2Icon, userStarIcon, userXIcon, userX2Icon, usersIcon, users2Icon, usersCollaborationIcon, usersRoundIcon, usersRoundCollaborationIcon, utensilsIcon, utensilsCrossedIcon, utilityPoleIcon, vanIcon, variableIcon, vaultIcon, vectorPolygonIcon, vectorSquareIcon, veganIcon, venetianMaskIcon, venusIcon, venusAndMarsIcon, verifiedIcon, vibrateIcon, vibrateOffIcon, videoIcon, videoOffIcon, videotapeIcon, viewIcon, virusIcon, virusOffIcon, voicemailIcon, volcanoIcon, volleyballIcon, volumeIcon, volume1Icon, volume2Icon, volumeOffIcon, volumeXIcon, voteIcon, walletIcon, wallet2Icon, walletCardsIcon, walletMinimalIcon, wallpaperIcon, wandIcon, wand2Icon, wandSparklesIcon, wardrobeIcon, warehouseIcon, warehouseWavesIcon, washingMachineIcon, watchIcon, wavesIcon, wavesArrowDownIcon, wavesArrowUpIcon, wavesHorizontalIcon, wavesLadderIcon, wavesVerticalIcon, waypointsIcon, webcamIcon, webcamOffIcon, webhookIcon, webhookOffIcon, weightIcon, weightTildeIcon, wheatIcon, wheatOffIcon, whistleIcon, wholeWordIcon, wifiIcon, wifiCogIcon, wifiHighIcon, wifiLockIcon, wifiLowIcon, wifiOffIcon, wifiPenIcon, wifiSyncIcon, wifiZeroIcon, windIcon, windArrowDownIcon, windArrowUpIcon, wineIcon, wineOffIcon, workflowIcon, wormIcon, wrapTextIcon, wrenchIcon, wrenchOffIcon, xIcon, xCircleIcon, xLineTopIcon, xOctagonIcon, xSquareIcon, zapIcon, zapOffIcon, zodiacAquariusIcon, zodiacAriesIcon, zodiacCancerIcon, zodiacCapricornIcon, zodiacGeminiIcon, zodiacLeoIcon, zodiacLibraIcon, zodiacOphiuchusIcon, zodiacPiscesIcon, zodiacSagittariusIcon, zodiacScorpioIcon, zodiacTaurusIcon, zodiacVirgoIcon, zoomInIcon, zoomOutIcon)
 
 {-| Lucide icons in Elm.
 
 Checkout the [readme](https://github.com/chandru89new/elm-lucide) for usage instructions.
 
-This version has icons from Lucide v1.70.0.
+This version has icons from Lucide v1.92.0.
 
-@docs aArrowDownIcon, aArrowUpIcon, aLargeSmallIcon, accessibilityIcon, activityIcon, activitySquareIcon, adIcon, airVentIcon, airplayIcon, alarmCheckIcon, alarmClockIcon, alarmClockCheckIcon, alarmClockMinusIcon, alarmClockOffIcon, alarmClockPlusIcon, alarmMinusIcon, alarmPlusIcon, alarmSmokeIcon, albumIcon, alertCircleIcon, alertOctagonIcon, alertTriangleIcon, alignCenterIcon, alignCenterHorizontalIcon, alignCenterVerticalIcon, alignEndHorizontalIcon, alignEndVerticalIcon, alignHorizontalDistributeCenterIcon, alignHorizontalDistributeEndIcon, alignHorizontalDistributeStartIcon, alignHorizontalJustifyCenterIcon, alignHorizontalJustifyEndIcon, alignHorizontalJustifyStartIcon, alignHorizontalSpaceAroundIcon, alignHorizontalSpaceBetweenIcon, alignJustifyIcon, alignLeftIcon, alignRightIcon, alignStartHorizontalIcon, alignStartVerticalIcon, alignVerticalDistributeCenterIcon, alignVerticalDistributeEndIcon, alignVerticalDistributeStartIcon, alignVerticalJustifyCenterIcon, alignVerticalJustifyEndIcon, alignVerticalJustifyStartIcon, alignVerticalSpaceAroundIcon, alignVerticalSpaceBetweenIcon, ambulanceIcon, ampersandIcon, ampersandsIcon, amphoraIcon, anchorIcon, angleIcon, angryIcon, annoyedIcon, antennaIcon, anvilIcon, apertureIcon, appWindowIcon, appWindowMacIcon, appleIcon, archiveIcon, archiveArrowDownIcon, archiveArrowUpIcon, archiveRestoreIcon, archiveXIcon, areaChartIcon, armchairIcon, armenianDramIcon, arrowBigDownIcon, arrowBigDownDashIcon, arrowBigLeftIcon, arrowBigLeftDashIcon, arrowBigRightIcon, arrowBigRightDashIcon, arrowBigUpIcon, arrowBigUpDashIcon, arrowDownIcon, arrowDown01Icon, arrowDown10Icon, arrowDownAZIcon, arrowDownAzIcon, arrowDownCircleIcon, arrowDownFromLineIcon, arrowDownLeftIcon, arrowDownLeftFromCircleIcon, arrowDownLeftFromSquareIcon, arrowDownLeftSquareIcon, arrowDownNarrowWideIcon, arrowDownRightIcon, arrowDownRightFromCircleIcon, arrowDownRightFromSquareIcon, arrowDownRightSquareIcon, arrowDownSquareIcon, arrowDownToDotIcon, arrowDownToLineIcon, arrowDownUpIcon, arrowDownWideNarrowIcon, arrowDownZAIcon, arrowDownZaIcon, arrowLeftIcon, arrowLeftCircleIcon, arrowLeftFromLineIcon, arrowLeftRightIcon, arrowLeftSquareIcon, arrowLeftToLineIcon, arrowRightIcon, arrowRightCircleIcon, arrowRightFromLineIcon, arrowRightLeftIcon, arrowRightSquareIcon, arrowRightToLineIcon, arrowUpIcon, arrowUp01Icon, arrowUp10Icon, arrowUpAZIcon, arrowUpAzIcon, arrowUpCircleIcon, arrowUpDownIcon, arrowUpFromDotIcon, arrowUpFromLineIcon, arrowUpLeftIcon, arrowUpLeftFromCircleIcon, arrowUpLeftFromSquareIcon, arrowUpLeftSquareIcon, arrowUpNarrowWideIcon, arrowUpRightIcon, arrowUpRightFromCircleIcon, arrowUpRightFromSquareIcon, arrowUpRightSquareIcon, arrowUpSquareIcon, arrowUpToLineIcon, arrowUpWideNarrowIcon, arrowUpZAIcon, arrowUpZaIcon, arrowsUpFromLineIcon, asteriskIcon, asteriskSquareIcon, astroidIcon, atSignIcon, atomIcon, audioLinesIcon, audioLinesOffIcon, audioLinesXIcon, audioWaveformIcon, avocadoIcon, awardIcon, axeIcon, axis3DIcon, axis3dIcon, azerbaijaniManatIcon, babyIcon, backpackIcon, baconIcon, badgeIcon, badgeAlertIcon, badgeCentIcon, badgeCheckIcon, badgeDollarSignIcon, badgeEuroIcon, badgeExclamationPointIcon, badgeHelpIcon, badgeIndianRupeeIcon, badgeInfoIcon, badgeJapaneseYenIcon, badgeMinusIcon, badgePercentIcon, badgePlusIcon, badgePoundSterlingIcon, badgeQuestionMarkIcon, badgeRussianRubleIcon, badgeSwissFrancIcon, badgeTurkishLiraIcon, badgeXIcon, baggageClaimIcon, ballWaveIcon, balloonIcon, banIcon, bananaIcon, bandageIcon, bangladeshiTakaIcon, banknoteIcon, banknoteArrowDownIcon, banknoteArrowUpIcon, banknoteCheckIcon, banknoteXIcon, barChartIcon, barChart2Icon, barChart3Icon, barChart4Icon, barChartBigIcon, barChartHorizontalIcon, barChartHorizontalBigIcon, barcodeIcon, barrelIcon, baselineIcon, bathIcon, batteryIcon, batteryChargingIcon, batteryExclamationPointIcon, batteryFullIcon, batteryLowIcon, batteryMediumIcon, batteryPlusIcon, batteryWarningIcon, beakerIcon, beanIcon, beanOffIcon, bedIcon, bedDoubleIcon, bedSingleIcon, beefIcon, beefOffIcon, beerIcon, beerOffIcon, belarusianRubleIcon, bellIcon, bellCheckIcon, bellDotIcon, bellElectricIcon, bellMinusIcon, bellOffIcon, bellPlusIcon, bellRingIcon, betweenHorizonalEndIcon, betweenHorizonalStartIcon, betweenHorizontalEndIcon, betweenHorizontalStartIcon, betweenVerticalEndIcon, betweenVerticalStartIcon, bicepsFlexedIcon, bikeIcon, binaryIcon, binocularsIcon, biohazardIcon, birdIcon, birdhouseIcon, bitcoinIcon, blendIcon, blenderIcon, blindsIcon, blocksIcon, bluetoothIcon, bluetoothConnectedIcon, bluetoothOffIcon, bluetoothSearchingIcon, boldIcon, boltIcon, bombIcon, boneIcon, boneFractureIcon, bookIcon, bookAIcon, bookAlertIcon, bookAudioIcon, bookBookmarkIcon, bookCheckIcon, bookCopyIcon, bookDashedIcon, bookDownIcon, bookExclamationPointIcon, bookHeadphonesIcon, bookHeartIcon, bookImageIcon, bookKeyIcon, bookLockIcon, bookMarkedIcon, bookMinusIcon, bookOpenIcon, bookOpenCheckIcon, bookOpenTextIcon, bookPlusIcon, bookSearchIcon, bookTemplateIcon, bookTextIcon, bookTypeIcon, bookUpIcon, bookUp2Icon, bookUserIcon, bookXIcon, bookmarkIcon, bookmarkCheckIcon, bookmarkMinusIcon, bookmarkOffIcon, bookmarkPlusIcon, bookmarkXIcon, boomBoxIcon, botIcon, botMessageSquareIcon, botOffIcon, bottleWineIcon, bowArrowIcon, boxIcon, boxSelectIcon, boxesIcon, boxesLinkedIcon, bracesIcon, bracketsIcon, brainIcon, brainCircuitIcon, brainCogIcon, brainOffIcon, brickWallIcon, brickWallFireIcon, brickWallShieldIcon, bridgeIcon, briefcaseIcon, briefcaseBusinessIcon, briefcaseConveyorBeltIcon, briefcaseMedicalIcon, briefcasePlusIcon, bringToFrontIcon, broccoliIcon, broomIcon, broomSparklesIcon, brushIcon, brushCleaningIcon, bubblesIcon, bugIcon, bugOffIcon, bugPlayIcon, buildingIcon, building2Icon, buildingComplexIcon, buildingComplexPlusIcon, busIcon, busFrontIcon, cableIcon, cableCarIcon, cakeIcon, cakeSliceIcon, calculatorIcon, calendarIcon, calendar1Icon, calendarArrowDownIcon, calendarArrowLeftIcon, calendarArrowRightIcon, calendarArrowUpIcon, calendarCheckIcon, calendarCheck2Icon, calendarChevronsLeftIcon, calendarChevronsRightIcon, calendarClockIcon, calendarCogIcon, calendarDaysIcon, calendarFoldIcon, calendarHeartIcon, calendarMinusIcon, calendarMinus2Icon, calendarOffIcon, calendarPlusIcon, calendarPlus2Icon, calendarRangeIcon, calendarSearchIcon, calendarSyncIcon, calendarXIcon, calendarX2Icon, calendarsIcon, cameraIcon, cameraOffIcon, canIcon, canSodaIcon, candlestickChartIcon, candyIcon, candyCaneIcon, candyOffIcon, cannabisIcon, cannabisOffIcon, captionsIcon, captionsOffIcon, carIcon, carBatteryIcon, carFrontIcon, carTaxiFrontIcon, caravanIcon, cardSimIcon, carrotIcon, cartonIcon, cartonOffIcon, caseLowerIcon, caseSensitiveIcon, caseUpperIcon, cassetteTapeIcon, castIcon, castleIcon, catIcon, cctvIcon, cctvOffIcon, certificateIcon, chartAreaIcon, chartBarIcon, chartBarBigIcon, chartBarDecreasingIcon, chartBarIncreasingIcon, chartBarStackedIcon, chartBellCurveIcon, chartCandlestickIcon, chartColumnIcon, chartColumnBigIcon, chartColumnDecreasingIcon, chartColumnIncreasingIcon, chartColumnStackedIcon, chartGanttIcon, chartLineIcon, chartNetworkIcon, chartNoAxesColumnIcon, chartNoAxesColumnDecreasingIcon, chartNoAxesColumnIncreasingIcon, chartNoAxesCombinedIcon, chartNoAxesGanttIcon, chartPieIcon, chartQuadrantIcon, chartRadarIcon, chartScatterIcon, chartSplineIcon, checkIcon, checkCheckIcon, checkCircleIcon, checkCircle2Icon, checkLineIcon, checkSquareIcon, checkSquare2Icon, chefHatIcon, cherryIcon, chessBishopIcon, chessKingIcon, chessKnightIcon, chessPawnIcon, chessQueenIcon, chessRookIcon, chevronDownIcon, chevronDownCircleIcon, chevronDownSquareIcon, chevronFirstIcon, chevronLastIcon, chevronLeftIcon, chevronLeftCircleIcon, chevronLeftSquareIcon, chevronRightIcon, chevronRightCircleIcon, chevronRightSquareIcon, chevronUpIcon, chevronUpCircleIcon, chevronUpSquareIcon, chevronsDownIcon, chevronsDownUpIcon, chevronsLeftIcon, chevronsLeftRightIcon, chevronsLeftRightEllipsisIcon, chevronsRightIcon, chevronsRightLeftIcon, chevronsUpIcon, chevronsUpDownIcon, churchIcon, cigaretteIcon, cigaretteOffIcon, circleIcon, circleAlertIcon, circleArrowDownIcon, circleArrowLeftIcon, circleArrowOutDownLeftIcon, circleArrowOutDownRightIcon, circleArrowOutUpLeftIcon, circleArrowOutUpRightIcon, circleArrowRightIcon, circleArrowUpIcon, circleCheckIcon, circleCheckBigIcon, circleChevronDownIcon, circleChevronLeftIcon, circleChevronRightIcon, circleChevronUpIcon, circleChevronsDownIcon, circleChevronsLeftIcon, circleChevronsRightIcon, circleChevronsUpIcon, circleDashedIcon, circleDashedCheckIcon, circleDivideIcon, circleDollarSignIcon, circleDotIcon, circleDotDashedIcon, circleEllipsisIcon, circleEqualIcon, circleEuroIcon, circleExclamationPointIcon, circleFadingArrowUpIcon, circleFadingCheckIcon, circleFadingPlayIcon, circleFadingPlusIcon, circleGaugeIcon, circleHelpIcon, circleLetterAIcon, circleLetterBIcon, circleLetterCIcon, circleLetterDIcon, circleLetterEIcon, circleLetterFIcon, circleLetterGIcon, circleLetterHIcon, circleLetterIIcon, circleLetterJIcon, circleLetterKIcon, circleLetterLIcon, circleLetterMIcon, circleLetterNIcon, circleLetterOIcon, circleLetterPIcon, circleLetterPOffIcon, circleLetterQIcon, circleLetterRIcon, circleLetterSIcon, circleLetterTIcon, circleLetterUIcon, circleLetterVIcon, circleLetterWIcon, circleLetterXIcon, circleLetterYIcon, circleLetterZIcon, circleMinusIcon, circleOffIcon, circleParkingIcon, circleParkingOffIcon, circlePauseIcon, circlePercentIcon, circlePileIcon, circlePlayIcon, circlePlusIcon, circlePoundSterlingIcon, circlePowerIcon, circleQuestionMarkIcon, circleSlashIcon, circleSlash2Icon, circleSlashedIcon, circleSmallIcon, circleStarIcon, circleStopIcon, circleUserIcon, circleUserRoundIcon, circleXIcon, circuitBoardIcon, citrusIcon, clapperboardIcon, clefAltoIcon, clefBassIcon, clefTrebleIcon, clipboardIcon, clipboardCheckIcon, clipboardClockIcon, clipboardCopyIcon, clipboardEditIcon, clipboardListIcon, clipboardMinusIcon, clipboardPasteIcon, clipboardPenIcon, clipboardPenLineIcon, clipboardPlusIcon, clipboardSignatureIcon, clipboardTypeIcon, clipboardXIcon, clockIcon, clock1Icon, clock10Icon, clock11Icon, clock12Icon, clock2Icon, clock3Icon, clock4Icon, clock5Icon, clock6Icon, clock7Icon, clock8Icon, clock9Icon, clockAlertIcon, clockArrowDownIcon, clockArrowLeftIcon, clockArrowRightIcon, clockArrowUpIcon, clockCheckIcon, clockExclamationPointIcon, clockFadingIcon, clockPlusIcon, closedCaptionIcon, cloudIcon, cloudAlertIcon, cloudBackupIcon, cloudCheckIcon, cloudCogIcon, cloudDownloadIcon, cloudDrizzleIcon, cloudExclamationPointIcon, cloudFogIcon, cloudHailIcon, cloudLightningIcon, cloudMoonIcon, cloudMoonRainIcon, cloudOffIcon, cloudRainIcon, cloudRainWindIcon, cloudSnowIcon, cloudSunIcon, cloudSunRainIcon, cloudSyncIcon, cloudUploadIcon, cloudyIcon, cloverIcon, clubIcon, codeIcon, code2Icon, codeSquareIcon, codeXmlIcon, coffeeIcon, cogIcon, coinsIcon, columnsIcon, columns2Icon, columns3Icon, columns3CogIcon, columns4Icon, columnsSettingsIcon, combineIcon, commandIcon, compassIcon, componentIcon, computerIcon, conciergeBellIcon, coneIcon, constructionIcon, contactIcon, contact2Icon, contactRoundIcon, containerIcon, contrastIcon, cookieIcon, cookingPotIcon, copyIcon, copyCheckIcon, copyMinusIcon, copyPlusIcon, copySlashIcon, copyXIcon, copyleftIcon, copyrightIcon, cornerDownLeftIcon, cornerDownRightIcon, cornerLeftDownIcon, cornerLeftUpIcon, cornerRightDownIcon, cornerRightUpIcon, cornerUpLeftIcon, cornerUpRightIcon, cpuIcon, cpuAiIcon, creativeCommonsIcon, creditCardIcon, creditCardCheckIcon, creditCardMinusIcon, creditCardPlusIcon, creditCardReaderIcon, creditCardXIcon, croissantIcon, cropIcon, crossIcon, crosshairIcon, crownIcon, cuboidIcon, cupSodaIcon, cupcakeIcon, curlyBracesIcon, currencyIcon, cylinderIcon, damIcon, databaseIcon, databaseArrowDownIcon, databaseArrowUpIcon, databaseBackupIcon, databaseCheckIcon, databaseCogIcon, databaseMinusIcon, databasePlusIcon, databaseSearchIcon, databaseXIcon, databaseZapIcon, decimalsArrowLeftIcon, decimalsArrowRightIcon, deleteIcon, dessertIcon, diagramFlowHorizontalIcon, diagramFlowVerticalIcon, diameterIcon, diamondIcon, diamondMinusIcon, diamondPercentIcon, diamondPlusIcon, dice1Icon, dice2Icon, dice3Icon, dice4Icon, dice5Icon, dice6Icon, dicesIcon, diffIcon, discIcon, disc2Icon, disc3Icon, discAlbumIcon, divideIcon, divideCircleIcon, divideSquareIcon, dnaIcon, dnaOffIcon, dockIcon, dogIcon, dollarSignIcon, domeIcon, donutIcon, doorClosedIcon, doorClosedCogIcon, doorClosedLockedIcon, doorClosedPackageIcon, doorOpenIcon, doorStairwellIcon, dotIcon, dotSquareIcon, downloadIcon, downloadCloudIcon, draftingCompassIcon, dramaIcon, drillIcon, droneIcon, dropletIcon, dropletOffIcon, dropletsIcon, drumIcon, drumstickIcon, dumbbellIcon, earIcon, earOffIcon, earbudsIcon, earbudsOffIcon, earthIcon, earthLockIcon, eclipseIcon, editIcon, edit2Icon, edit3Icon, eggIcon, eggFriedIcon, eggOffIcon, eighthNoteIcon, eighthNotesIcon, ejectIcon, ellipseIcon, ellipsisIcon, ellipsisVerticalIcon, emiratiDirhamIcon, engineIcon, equalIcon, equalApproximatelyIcon, equalApproximatelyNotIcon, equalNotIcon, equalSquareIcon, eraserIcon, ethernetPortIcon, euroIcon, evChargerIcon, expandIcon, externalLinkIcon, eyeIcon, eyeClosedIcon, eyeDashedIcon, eyeOffIcon, faceAngryIcon, faceExpressionlessIcon, faceGrinningIcon, faceNeutralIcon, faceSlightlyFrowningIcon, faceSlightlySmilingIcon, faceSlightlySmilingPlusIcon, factoryIcon, fanIcon, fastForwardIcon, faucetIcon, featherIcon, fenceIcon, ferrisWheelIcon, fileIcon, fileArchiveIcon, fileAudioIcon, fileAudio2Icon, fileAxis3DIcon, fileAxis3dIcon, fileBadgeIcon, fileBadge2Icon, fileBarChartIcon, fileBarChart2Icon, fileBoxIcon, fileBracesIcon, fileBracesCornerIcon, fileChartColumnIcon, fileChartColumnIncreasingIcon, fileChartLineIcon, fileChartPieIcon, fileCheckIcon, fileCheck2Icon, fileCheckCornerIcon, fileClockIcon, fileCodeIcon, fileCode2Icon, fileCodeCornerIcon, fileCogIcon, fileCog2Icon, fileDatabaseIcon, fileDiffIcon, fileDigitIcon, fileDownIcon, fileEditIcon, fileExclamationPointIcon, fileHeadphoneIcon, fileHeartIcon, fileImageIcon, fileInputIcon, fileJsonIcon, fileJson2Icon, fileKeyIcon, fileKey2Icon, fileLineChartIcon, fileLockIcon, fileLock2Icon, fileMinusIcon, fileMinus2Icon, fileMinusCornerIcon, fileMusicIcon, fileOutputIcon, filePenIcon, filePenLineIcon, filePieChartIcon, filePlayIcon, filePlusIcon, filePlus2Icon, filePlusCornerIcon, fileQuestionIcon, fileQuestionMarkIcon, fileScanIcon, fileSearchIcon, fileSearch2Icon, fileSearchCornerIcon, fileSignalIcon, fileSignatureIcon, fileSlidersIcon, fileSpreadsheetIcon, fileStackIcon, fileSymlinkIcon, fileTerminalIcon, fileTextIcon, fileTypeIcon, fileType2Icon, fileTypeCornerIcon, fileUpIcon, fileUserIcon, fileVideoIcon, fileVideo2Icon, fileVideoCameraIcon, fileVolumeIcon, fileVolume2Icon, fileWarningIcon, fileXIcon, fileX2Icon, fileXCornerIcon, filesIcon, filmIcon, filterIcon, filterXIcon, fingerprintIcon, fingerprintPatternIcon, fireExtinguisherIcon, fishIcon, fishOffIcon, fishSymbolIcon, fishingHookIcon, fishingRodIcon, flagIcon, flagOffIcon, flagTriangleLeftIcon, flagTriangleRightIcon, flameIcon, flameKindlingIcon, flashlightIcon, flashlightOffIcon, flaskConicalIcon, flaskConicalOffIcon, flaskRoundIcon, flipHorizontalIcon, flipHorizontal2Icon, flipVerticalIcon, flipVertical2Icon, flowerIcon, flower2Icon, focusIcon, foldHorizontalIcon, foldVerticalIcon, folderIcon, folderArchiveIcon, folderBookmarkIcon, folderCheckIcon, folderClockIcon, folderClosedIcon, folderCodeIcon, folderCogIcon, folderCog2Icon, folderDotIcon, folderDownIcon, folderEditIcon, folderGitIcon, folderGit2Icon, folderHeartIcon, folderInputIcon, folderKanbanIcon, folderKeyIcon, folderLockIcon, folderMinusIcon, folderOpenIcon, folderOpenDotIcon, folderOutputIcon, folderPenIcon, folderPlusIcon, folderRootIcon, folderSearchIcon, folderSearch2Icon, folderSymlinkIcon, folderSyncIcon, folderTreeIcon, folderUpIcon, folderUserIcon, folderUsersIcon, folderXIcon, foldersIcon, footprintsIcon, forkKnifeIcon, forkKnifeCrossedIcon, forkliftIcon, formIcon, formInputIcon, forwardIcon, frameIcon, frownIcon, fuelIcon, fullscreenIcon, functionSquareIcon, funnelIcon, funnelPlusIcon, funnelXIcon, galaxyIcon, galleryHorizontalIcon, galleryHorizontalEndIcon, galleryThumbnailsIcon, galleryVerticalIcon, galleryVerticalEndIcon, gamepadIcon, gamepad2Icon, gamepadDirectionalIcon, ganttChartIcon, ganttChartSquareIcon, gapHorizontalIcon, gapVerticalIcon, gaugeIcon, gaugeCircleIcon, gavelIcon, gemIcon, georgianLariIcon, germIcon, germOffIcon, ghostIcon, giftIcon, gitBranchIcon, gitBranchMinusIcon, gitBranchPlusIcon, gitCommitIcon, gitCommitHorizontalIcon, gitCommitVerticalIcon, gitCompareIcon, gitCompareArrowsIcon, gitForkIcon, gitGraphIcon, gitMergeIcon, gitMergeConflictIcon, gitPullRequestIcon, gitPullRequestArrowIcon, gitPullRequestClosedIcon, gitPullRequestCreateIcon, gitPullRequestCreateArrowIcon, gitPullRequestDraftIcon, glassWaterIcon, glassesIcon, globeIcon, globe2Icon, globeBanIcon, globeCheckIcon, globeCodeIcon, globeLockIcon, globeOffIcon, globePlusIcon, globeXIcon, goalIcon, gpuIcon, grabIcon, graduationCapIcon, grapeIcon, graphHubIcon, graphStarIcon, gridIcon, grid2X2Icon, grid2X2CheckIcon, grid2X2PlusIcon, grid2X2XIcon, grid2x2Icon, grid2x2CheckIcon, grid2x2PlusIcon, grid2x2XIcon, grid3X3Icon, grid3x2Icon, grid3x3Icon, grid3x3OffIcon, gripIcon, gripHorizontalIcon, gripVerticalIcon, groceriesIcon, groupIcon, guitarIcon, guitarElectricIcon, halfNoteIcon, hamIcon, hamburgerIcon, hammerIcon, handIcon, handCoinsIcon, handFistIcon, handGrabIcon, handHeartIcon, handHelpingIcon, handMetalIcon, handPlatterIcon, handbagIcon, handleBottomRightIcon, handshakeIcon, hardDriveIcon, hardDriveDownloadIcon, hardDriveUploadIcon, hardHatIcon, hashIcon, hatGlassesIcon, hazeIcon, hdIcon, hdmiPortIcon, headingIcon, heading1Icon, heading2Icon, heading3Icon, heading4Icon, heading5Icon, heading6Icon, headphoneOffIcon, headphonesIcon, headsetIcon, heartIcon, heartCrackIcon, heartHandshakeIcon, heartMinusIcon, heartOffIcon, heartPlusIcon, heartPulseIcon, heartXIcon, heaterIcon, helicopterIcon, helpCircleIcon, helpingHandIcon, hexagonIcon, highlighterIcon, hikingStickIcon, historyIcon, hockeyStickIcon, homeIcon, hopIcon, hopOffIcon, hospitalIcon, hotAirBalloonIcon, hotelIcon, hourglassIcon, hourglassCogIcon, houseIcon, houseCogIcon, houseHeartIcon, housePlugIcon, housePlusIcon, houseWifiIcon, housesIcon, iceCreamIcon, iceCream2Icon, iceCreamBowlIcon, iceCreamConeIcon, idCardIcon, idCardLanyardIcon, imageIcon, imageDownIcon, imageMinusIcon, imageOffIcon, imagePlayIcon, imagePlusIcon, imageUpIcon, imageUpscaleIcon, imagesIcon, importIcon, inboxIcon, indentIcon, indentDecreaseIcon, indentIncreaseIcon, indianRupeeIcon, infinityIcon, infoIcon, inspectIcon, inspectionPanelIcon, italicIcon, iterationCcwIcon, iterationCwIcon, ivBagIcon, japaneseYenIcon, joystickIcon, kanbanIcon, kanbanSquareIcon, kanbanSquareDashedIcon, kayakIcon, kazakhTengeIcon, keyIcon, keyRoundIcon, keySquareIcon, keyboardIcon, keyboardMusicIcon, keyboardOffIcon, lambdaIcon, lampIcon, lampCeilingIcon, lampDeskIcon, lampFloorIcon, lampWallDownIcon, lampWallUpIcon, landPlotIcon, landmarkIcon, languagesIcon, laptopIcon, laptop2Icon, laptopMinimalIcon, laptopMinimalCheckIcon, laserIcon, lassoIcon, lassoSelectIcon, laughIcon, layerArrowDownIcon, layerArrowUpIcon, layersIcon, layers2Icon, layers3Icon, layersArrowDownIcon, layersArrowUpIcon, layersMinusIcon, layersPlusIcon, layoutIcon, layoutArrowDownIcon, layoutArrowRightIcon, layoutDashboardIcon, layoutFreeformIcon, layoutGridIcon, layoutGridCirclesIcon, layoutListIcon, layoutPanelLeftIcon, layoutPanelTopIcon, layoutTemplateIcon, leafIcon, leafyGreenIcon, lecternIcon, lensIcon, lensConcaveIcon, lensConvexIcon, letterAIcon, letterBIcon, letterCIcon, letterDIcon, letterEIcon, letterFIcon, letterGIcon, letterHIcon, letterIIcon, letterJIcon, letterKIcon, letterLIcon, letterMIcon, letterNIcon, letterOIcon, letterPIcon, letterQIcon, letterRIcon, letterSIcon, letterSpacingIcon, letterTIcon, letterTextIcon, letterUIcon, letterVIcon, letterWIcon, letterXIcon, letterYIcon, letterZIcon, lettersIcon, libraryIcon, libraryBigIcon, librarySquareIcon, lifeBuoyIcon, ligatureIcon, lightbulbIcon, lightbulbOffIcon, lighthouseIcon, lineChartIcon, lineDotBottomVerticalIcon, lineDotLeftHorizontalIcon, lineDotRightHorizontalIcon, lineDotTopVerticalIcon, lineHeightIcon, lineSquiggleIcon, lineStyleIcon, linkIcon, link2Icon, link2OffIcon, listIcon, listCheckIcon, listChecksIcon, listChevronsDownUpIcon, listChevronsUpDownIcon, listClockIcon, listCollapseIcon, listEndIcon, listFilterIcon, listFilterPlusIcon, listIndentDecreaseIcon, listIndentIncreaseIcon, listMinusIcon, listMusicIcon, listOrderedIcon, listPlusIcon, listRestartIcon, listSortAscendingIcon, listSortDescendingIcon, listStartIcon, listTodoIcon, listTreeIcon, listVideoIcon, listXIcon, loaderIcon, loader2Icon, loaderCircleIcon, loaderPinwheelIcon, locateIcon, locateFixedIcon, locateOffIcon, locationEditIcon, lockIcon, lockKeyholeIcon, lockKeyholeOpenIcon, lockOpenIcon, logInIcon, logOutIcon, logsIcon, lollipopIcon, luggageIcon, mSquareIcon, magnetIcon, mailIcon, mailAlertIcon, mailBadgeIcon, mailCheckIcon, mailClockIcon, mailDotIcon, mailExclamationPointIcon, mailMinusIcon, mailOpenIcon, mailPenIcon, mailPlusIcon, mailQuestionIcon, mailQuestionMarkIcon, mailSearchIcon, mailWarningIcon, mailXIcon, mailboxIcon, mailsIcon, mangoIcon, mapIcon, mapMinusIcon, mapPinIcon, mapPinCheckIcon, mapPinCheckInsideIcon, mapPinHouseIcon, mapPinMinusIcon, mapPinMinusInsideIcon, mapPinOffIcon, mapPinPenIcon, mapPinPlusIcon, mapPinPlusInsideIcon, mapPinSearchIcon, mapPinXIcon, mapPinXInsideIcon, mapPinnedIcon, mapPlusIcon, marginIcon, marginBottomIcon, marginHorizontalIcon, marginLeftIcon, marginRightIcon, marginTopIcon, marginVerticalIcon, marsIcon, marsStrokeIcon, martiniIcon, maximizeIcon, maximize2Icon, medalIcon, megaphoneIcon, megaphoneOffIcon, mehIcon, memoryStickIcon, menuIcon, menuSquareIcon, mergeIcon, messageCircleIcon, messageCircleAlertIcon, messageCircleCheckIcon, messageCircleCodeIcon, messageCircleDashedIcon, messageCircleDashedCheckIcon, messageCircleExclamationPointIcon, messageCircleHeartIcon, messageCircleMoreIcon, messageCircleOffIcon, messageCirclePlusIcon, messageCircleQuestionIcon, messageCircleQuestionMarkIcon, messageCircleReplyIcon, messageCircleTextIcon, messageCircleWarningIcon, messageCircleXIcon, messageSquareIcon, messageSquareAlertIcon, messageSquareCheckIcon, messageSquareCodeIcon, messageSquareDashedIcon, messageSquareDiffIcon, messageSquareDotIcon, messageSquareExclamationPointIcon, messageSquareHeartIcon, messageSquareLockIcon, messageSquareMoreIcon, messageSquareOffIcon, messageSquarePlusIcon, messageSquareQuoteIcon, messageSquareReplyIcon, messageSquareShareIcon, messageSquareTextIcon, messageSquareWarningIcon, messageSquareXIcon, messagesCircleIcon, messagesSquareIcon, metronomeIcon, micIcon, mic2Icon, micAudioLinesIcon, micOffIcon, micSignalIcon, micVocalIcon, microchipIcon, microscopeIcon, microwaveIcon, midiPortIcon, milestoneIcon, milkIcon, milkOffIcon, minimizeIcon, minimize2Icon, minusIcon, minusCircleIcon, minusSquareIcon, mirrorRectangularIcon, mirrorRoundIcon, monitorIcon, monitorActivityIcon, monitorCheckIcon, monitorCloudIcon, monitorCogIcon, monitorDotIcon, monitorDownIcon, monitorOffIcon, monitorPauseIcon, monitorPcIcon, monitorPlayIcon, monitorSmartphoneIcon, monitorSpeakerIcon, monitorStopIcon, monitorUpIcon, monitorXIcon, moonIcon, moonStarIcon, mopIcon, mopSparklesIcon, mopedIcon, moreHorizontalIcon, moreVerticalIcon, mosqueIcon, motorbikeIcon, mountainIcon, mountainSnowIcon, mouseIcon, mouseLeftIcon, mouseOffIcon, mousePointerIcon, mousePointer2Icon, mousePointer2OffIcon, mousePointerBanIcon, mousePointerClickIcon, mousePointerSquareDashedIcon, mouseRightIcon, mouthIcon, mouthOffIcon, moveIcon, move3DIcon, move3dIcon, moveDiagonalIcon, moveDiagonal2Icon, moveDownIcon, moveDownLeftIcon, moveDownRightIcon, moveHorizontalIcon, moveLeftIcon, moveRightIcon, moveUpIcon, moveUpLeftIcon, moveUpRightIcon, moveVerticalIcon, musicIcon, music2Icon, music3Icon, music4Icon, navigationIcon, navigation2Icon, navigation2OffIcon, navigationOffIcon, nepaliRupeeIcon, networkIcon, newspaperIcon, nfcIcon, nonBinaryIcon, notebookIcon, notebookDotIcon, notebookPenIcon, notebookTabsIcon, notebookTextIcon, notepadTextIcon, notepadTextDashedIcon, numbersIcon, nutIcon, nutOffIcon, octagonIcon, octagonAlertIcon, octagonExclamationPointIcon, octagonMinusIcon, octagonPauseIcon, octagonXIcon, omegaIcon, opacityIcon, optionIcon, orbitIcon, origamiIcon, outdentIcon, packageIcon, package2Icon, packageCheckIcon, packageMinusIcon, packageOpenIcon, packagePenIcon, packagePlusIcon, packageQuestionMarkIcon, packageSearchIcon, packageXIcon, paintBucketIcon, paintRollerIcon, paintbrushIcon, paintbrush2Icon, paintbrushVerticalIcon, paletteIcon, palmtreeIcon, pandaIcon, panelBottomIcon, panelBottomCloseIcon, panelBottomDashedIcon, panelBottomInactiveIcon, panelBottomOpenIcon, panelLeftIcon, panelLeftCloseIcon, panelLeftDashedIcon, panelLeftInactiveIcon, panelLeftOpenIcon, panelLeftRightDashedIcon, panelRightIcon, panelRightCloseIcon, panelRightDashedIcon, panelRightInactiveIcon, panelRightOpenIcon, panelTopIcon, panelTopBottomDashedIcon, panelTopCloseIcon, panelTopDashedIcon, panelTopInactiveIcon, panelTopOpenIcon, panelsLeftBottomIcon, panelsLeftRightIcon, panelsRightBottomIcon, panelsTopBottomIcon, panelsTopLeftIcon, paperBagIcon, paperclipIcon, parasolIcon, parenthesesIcon, parkIcon, parkingCircleIcon, parkingCircleOffIcon, parkingMeterIcon, parkingSquareIcon, parkingSquareOffIcon, partyPopperIcon, pauseIcon, pauseCircleIcon, pauseOctagonIcon, pawPrintIcon, pcCaseIcon, penIcon, penBoxIcon, penLineIcon, penOffIcon, penSquareIcon, penToolIcon, pencilIcon, pencilLineIcon, pencilOffIcon, pencilRulerIcon, pencilSparklesIcon, pentagonIcon, percentIcon, percentCircleIcon, percentDiamondIcon, percentSquareIcon, perfumeBottleIcon, personStandingIcon, phiIcon, philippinePesoIcon, phoneIcon, phoneCallIcon, phoneForwardedIcon, phoneIncomingIcon, phoneLogIcon, phoneMissedIcon, phoneOffIcon, phoneOutgoingIcon, piIcon, piSquareIcon, pianoIcon, pickaxeIcon, pictureInPictureIcon, pictureInPicture2Icon, pieChartIcon, piggyBankIcon, pilcrowIcon, pilcrowLeftIcon, pilcrowRightIcon, pilcrowSquareIcon, pillIcon, pillBottleIcon, pinIcon, pinOffIcon, pipetteIcon, pizzaIcon, planeIcon, planeLandingIcon, planeTakeoffIcon, plantPotIcon, playIcon, playCircleIcon, playOffIcon, playSquareIcon, playingCardIcon, playingCardsIcon, playingCardsFanIcon, plugIcon, plug2Icon, plugZapIcon, plugZap2Icon, plusIcon, plusCircleIcon, plusSquareIcon, pocketKnifeIcon, podcastIcon, podiumIcon, pointerIcon, pointerOffIcon, popcornIcon, popsicleIcon, poundSterlingIcon, powerIcon, powerCircleIcon, powerOffIcon, powerSquareIcon, presentationIcon, printerIcon, printer3dIcon, printerCheckIcon, printerXIcon, projectorIcon, proportionsIcon, puzzleIcon, pyramidIcon, qrCodeIcon, quoteIcon, rabbitIcon, radarIcon, radiationIcon, radicalIcon, radioIcon, radioOffIcon, radioReceiverIcon, radioTowerIcon, radiusIcon, rainbowIcon, ratIcon, ratioIcon, receiptIcon, receiptCentIcon, receiptEuroIcon, receiptIndianRupeeIcon, receiptJapaneseYenIcon, receiptPoundSterlingIcon, receiptRussianRubleIcon, receiptSwissFrancIcon, receiptTextIcon, receiptTurkishLiraIcon, rectangleCircleIcon, rectangleEllipsisIcon, rectangleGogglesIcon, rectangleHorizontalIcon, rectangleVerticalIcon, recycleIcon, redoIcon, redo2Icon, redoDotIcon, refreshCcwIcon, refreshCcwDotIcon, refreshCwIcon, refreshCwOffIcon, refrigeratorIcon, regexIcon, removeFormattingIcon, repeatIcon, repeat1Icon, repeat2Icon, repeatOffIcon, replaceIcon, replaceAllIcon, replyIcon, replyAllIcon, rewindIcon, ribbonIcon, roadIcon, robotArmIcon, robotVacuumIcon, rocketIcon, rockingChairIcon, rollerCoasterIcon, roseIcon, rotate3DIcon, rotate3dIcon, rotateCcwIcon, rotateCcwClockIcon, rotateCcwKeyIcon, rotateCcwSquareIcon, rotateCwIcon, rotateCwClockIcon, rotateCwFadingClockIcon, rotateCwSquareIcon, routeIcon, routeOffIcon, routerIcon, rowsIcon, rows2Icon, rows3Icon, rows4Icon, rssIcon, rugbyBallIcon, rulerIcon, rulerDimensionLineIcon, russianRubleIcon, sailboatIcon, saladIcon, sandwichIcon, satelliteIcon, satelliteDishIcon, saudiRiyalIcon, saveIcon, saveAllIcon, saveCheckIcon, saveOffIcon, savePenIcon, savePlusIcon, scaleIcon, scale3DIcon, scale3dIcon, scalingIcon, scanIcon, scanBarcodeIcon, scanBoxIcon, scanEyeIcon, scanFaceIcon, scanHeartIcon, scanLineIcon, scanQrCodeIcon, scanSearchIcon, scanSquareIcon, scanTextIcon, scatterChartIcon, schoolIcon, school2Icon, scissorsIcon, scissorsLineDashedIcon, scissorsSquareIcon, scissorsSquareDashedBottomIcon, scooterIcon, scratchBlocksIcon, screenShareIcon, screenShareOffIcon, screwIcon, scrollIcon, scrollTextIcon, searchIcon, searchAlertIcon, searchCheckIcon, searchCodeIcon, searchExclamationPointIcon, searchSlashIcon, searchXIcon, sectionIcon, sendIcon, sendHorizonalIcon, sendHorizontalIcon, sendToBackIcon, separatorHorizontalIcon, separatorVerticalIcon, serverIcon, serverCogIcon, serverCrashIcon, serverNasIcon, serverOffIcon, serverPlusIcon, settingsIcon, settings2Icon, shapesIcon, shareIcon, share2Icon, sheetIcon, shellIcon, shelvingUnitIcon, shieldIcon, shieldAlertIcon, shieldBanIcon, shieldCheckIcon, shieldCloseIcon, shieldCogIcon, shieldCogCornerIcon, shieldEllipsisIcon, shieldExclamationPointIcon, shieldHalfIcon, shieldHouseIcon, shieldKeyholeIcon, shieldLockIcon, shieldMinusIcon, shieldOffIcon, shieldPlusIcon, shieldQuestionIcon, shieldQuestionMarkIcon, shieldUserIcon, shieldXIcon, shipIcon, shipCargoIcon, shipWheelIcon, shirtIcon, shoppingBagIcon, shoppingBasketIcon, shoppingCartIcon, shoppingCartMinusIcon, shoppingCartPlusIcon, shovelIcon, showerHeadIcon, shredderIcon, shrimpIcon, shrimpOffIcon, shrinkIcon, shrubIcon, shuffleIcon, sidebarIcon, sidebarCloseIcon, sidebarOpenIcon, sigmaIcon, sigmaSquareIcon, signalIcon, signalHighIcon, signalLowIcon, signalMediumIcon, signalZeroIcon, signatureIcon, signpostIcon, signpostBigIcon, sirenIcon, sirenOffIcon, sixteenthNotesIcon, skipBackIcon, skipForwardIcon, skullIcon, slashIcon, slashSquareIcon, sliceIcon, slidersIcon, slidersHorizontalIcon, slidersVerticalIcon, smartphoneIcon, smartphoneChargingIcon, smartphoneNfcIcon, smartphoneUserRoundIcon, smileIcon, smilePlusIcon, snailIcon, snowflakeIcon, soapDispenserDropletIcon, sofaIcon, solarPanelIcon, sortAscIcon, sortDescIcon, soupIcon, spaceIcon, spadeIcon, sparkleIcon, sparklesIcon, speakerIcon, speechIcon, spellCheckIcon, spellCheck2Icon, splineIcon, splinePointerIcon, splitIcon, splitSquareHorizontalIcon, splitSquareVerticalIcon, spoolIcon, sportShoeIcon, spotlightIcon, sprayCanIcon, sproutIcon, squareIcon, squareActivityIcon, squareArrowDownIcon, squareArrowDownLeftIcon, squareArrowDownRightIcon, squareArrowLeftIcon, squareArrowOutDownLeftIcon, squareArrowOutDownRightIcon, squareArrowOutUpLeftIcon, squareArrowOutUpRightIcon, squareArrowRightIcon, squareArrowRightEnterIcon, squareArrowRightExitIcon, squareArrowUpIcon, squareArrowUpLeftIcon, squareArrowUpRightIcon, squareAsteriskIcon, squareBookmarkIcon, squareBottomDashedScissorsIcon, squareCenterlineDashedHorizontalIcon, squareCenterlineDashedVerticalIcon, squareChartGanttIcon, squareCheckIcon, squareCheckBigIcon, squareChevronDownIcon, squareChevronLeftIcon, squareChevronRightIcon, squareChevronUpIcon, squareChevronsDownIcon, squareChevronsLeftIcon, squareChevronsRightIcon, squareChevronsUpIcon, squareCodeIcon, squareDashedIcon, squareDashedBottomIcon, squareDashedBottomCodeIcon, squareDashedKanbanIcon, squareDashedMousePointerIcon, squareDashedPlusIcon, squareDashedSearchIcon, squareDashedTextIcon, squareDashedTopSolidIcon, squareDashedXIcon, squareDashedXCornerIcon, squareDimensionsIcon, squareDivideIcon, squareDotIcon, squareEqualIcon, squareExclamationPointIcon, squareFunctionIcon, squareGanttChartIcon, squareKanbanIcon, squareKanbanPlusIcon, squareLetterAIcon, squareLetterBIcon, squareLetterCIcon, squareLetterDIcon, squareLetterEIcon, squareLetterFIcon, squareLetterGIcon, squareLetterHIcon, squareLetterIIcon, squareLetterJIcon, squareLetterKIcon, squareLetterLIcon, squareLetterMIcon, squareLetterNIcon, squareLetterOIcon, squareLetterPIcon, squareLetterPOffIcon, squareLetterQIcon, squareLetterRIcon, squareLetterSIcon, squareLetterTIcon, squareLetterUIcon, squareLetterVIcon, squareLetterWIcon, squareLetterXIcon, squareLetterYIcon, squareLetterZIcon, squareLibraryIcon, squareMIcon, squareMenuIcon, squareMinusIcon, squareMousePointerIcon, squareOffIcon, squarePaddingIcon, squarePaddingBottomIcon, squarePaddingHorizontalIcon, squarePaddingLeftIcon, squarePaddingRightIcon, squarePaddingTopIcon, squarePaddingVerticalIcon, squareParkingIcon, squareParkingOffIcon, squarePauseIcon, squarePenIcon, squarePercentIcon, squarePiIcon, squarePilcrowIcon, squarePlayIcon, squarePlusIcon, squarePowerIcon, squareRadicalIcon, squareRoundCornerIcon, squareScissorsIcon, squareSigmaIcon, squareSlashIcon, squareSparklesIcon, squareSplitHorizontalIcon, squareSplitVerticalIcon, squareSquareIcon, squareStackIcon, squareStarIcon, squareStopIcon, squareTerminalIcon, squareTextIcon, squareUserIcon, squareUserRoundIcon, squareXIcon, squaresExcludeIcon, squaresIntersectIcon, squaresSubtractIcon, squaresUniteIcon, squircleIcon, squircleDashedIcon, squirrelIcon, stampIcon, starIcon, starCheckIcon, starHalfIcon, starMinusIcon, starOffIcon, starPlusIcon, starXIcon, starsIcon, stepBackIcon, stepForwardIcon, stethoscopeIcon, stickerIcon, stickyNoteIcon, stickyNoteCheckIcon, stickyNoteMinusIcon, stickyNoteOffIcon, stickyNotePlusIcon, stickyNoteXIcon, stickyNotesIcon, stoneIcon, stopCircleIcon, storeIcon, stretchHorizontalIcon, stretchVerticalIcon, strikethroughIcon, subscriptIcon, subtitlesIcon, summaryIcon, sunIcon, sunDimIcon, sunMediumIcon, sunMoonIcon, sunSnowIcon, sunriseIcon, sunsetIcon, superscriptIcon, swatchBookIcon, swissFrancIcon, switchCameraIcon, swordIcon, swordsIcon, syringeIcon, tableIcon, table2Icon, tableCellsMergeIcon, tableCellsSplitIcon, tableColumnsSplitIcon, tableConfigIcon, tableOfContentsIcon, tablePropertiesIcon, tableRowsSplitIcon, tabletIcon, tabletSmartphoneIcon, tabletsIcon, tagIcon, tagPlusIcon, tagXIcon, tagsIcon, tally1Icon, tally2Icon, tally3Icon, tally4Icon, tally5Icon, tangentIcon, targetIcon, telescopeIcon, tentIcon, tentTreeIcon, terminalIcon, terminalSquareIcon, testTubeIcon, testTube2Icon, testTubeDiagonalIcon, testTubesIcon, textIcon, textAlignCenterIcon, textAlignEndIcon, textAlignJustifyIcon, textAlignJustifyCenterIcon, textAlignJustifyEndIcon, textAlignJustifyStartIcon, textAlignStartIcon, textCursorIcon, textCursorInputIcon, textInitialIcon, textQuoteIcon, textSearchIcon, textSelectIcon, textSelectionIcon, textWrapIcon, theaterIcon, thermometerIcon, thermometerSnowflakeIcon, thermometerSunIcon, thumbsDownIcon, thumbsUpIcon, ticTacToeIcon, ticketIcon, ticketCheckIcon, ticketMinusIcon, ticketPercentIcon, ticketPlusIcon, ticketSlashIcon, ticketXIcon, ticketsIcon, ticketsPlaneIcon, timelineIcon, timerIcon, timerOffIcon, timerResetIcon, toggleLeftIcon, toggleRightIcon, toiletIcon, tombstoneIcon, toolCaseIcon, toolboxIcon, toothbrushIcon, toothbrushSparklesIcon, tornadoIcon, torusIcon, touchpadIcon, touchpadOffIcon, towelRackIcon, towerControlIcon, toyBrickIcon, tractorIcon, trafficConeIcon, trailerIcon, trainIcon, trainFrontIcon, trainFrontTunnelIcon, trainTrackIcon, tramFrontIcon, transgenderIcon, trashIcon, trash2Icon, trashOffIcon, treeDeciduousIcon, treePalmIcon, treePineIcon, treesIcon, trendingDownIcon, trendingUpIcon, trendingUpDownIcon, triangleIcon, triangleAlertIcon, triangleDashedIcon, triangleExclamationPointIcon, triangleRightIcon, trianglesCenterlineDashedHorizontalIcon, trianglesCenterlineDashedVerticalIcon, trophyIcon, truckIcon, truckElectricIcon, tubeLotionIcon, turkishLiraIcon, turntableIcon, turtleIcon, tvIcon, tv2Icon, tvMinimalIcon, tvMinimalPlayIcon, typeIcon, typeOutlineIcon, umbrellaIcon, umbrellaOffIcon, underlineIcon, undoIcon, undo2Icon, undoDotIcon, unfoldHorizontalIcon, unfoldVerticalIcon, ungroupIcon, universityIcon, unlinkIcon, unlink2Icon, unlockIcon, unlockKeyholeIcon, unplugIcon, uploadIcon, uploadCloudIcon, usbIcon, usbCPortIcon, userIcon, user2Icon, userCheckIcon, userCheck2Icon, userCircleIcon, userCircle2Icon, userCogIcon, userCog2Icon, userExclamationPointIcon, userGroupIcon, userKeyIcon, userLockIcon, userMinusIcon, userMinus2Icon, userPenIcon, userPlusIcon, userPlus2Icon, userRoundIcon, userRoundArrowLeftIcon, userRoundCheckIcon, userRoundCogIcon, userRoundExclamationPointIcon, userRoundGroupIcon, userRoundKeyIcon, userRoundMinusIcon, userRoundPenIcon, userRoundPlusIcon, userRoundSearchIcon, userRoundShieldIcon, userRoundStarIcon, userRoundXIcon, userSearchIcon, userShieldIcon, userSquareIcon, userSquare2Icon, userStarIcon, userXIcon, userX2Icon, usersIcon, users2Icon, usersCollaborationIcon, usersRoundIcon, usersRoundCollaborationIcon, utensilsIcon, utensilsCrossedIcon, utilityPoleIcon, vanIcon, variableIcon, vaultIcon, vectorPolygonIcon, vectorSquareIcon, veganIcon, venetianMaskIcon, venusIcon, venusAndMarsIcon, verifiedIcon, vibrateIcon, vibrateOffIcon, videoIcon, videoOffIcon, videotapeIcon, viewIcon, virusIcon, virusOffIcon, voicemailIcon, volleyballIcon, volumeIcon, volume1Icon, volume2Icon, volumeOffIcon, volumeXIcon, voteIcon, walletIcon, wallet2Icon, walletCardsIcon, walletMinimalIcon, wallpaperIcon, wandIcon, wand2Icon, wandSparklesIcon, warehouseIcon, washingMachineIcon, watchIcon, wavesIcon, wavesArrowDownIcon, wavesArrowUpIcon, wavesHorizontalIcon, wavesLadderIcon, wavesVerticalIcon, waypointsIcon, webcamIcon, webcamOffIcon, webhookIcon, webhookOffIcon, weightIcon, weightTildeIcon, wheatIcon, wheatOffIcon, whistleIcon, wholeWordIcon, wifiIcon, wifiCogIcon, wifiHighIcon, wifiLockIcon, wifiLowIcon, wifiOffIcon, wifiPenIcon, wifiSyncIcon, wifiZeroIcon, windIcon, windArrowDownIcon, windArrowUpIcon, wineIcon, wineOffIcon, workflowIcon, wormIcon, wrapTextIcon, wrenchIcon, wrenchOffIcon, xIcon, xCircleIcon, xLineTopIcon, xOctagonIcon, xSquareIcon, zapIcon, zapOffIcon, zodiacAquariusIcon, zodiacAriesIcon, zodiacCancerIcon, zodiacCapricornIcon, zodiacGeminiIcon, zodiacLeoIcon, zodiacLibraIcon, zodiacOphiuchusIcon, zodiacPiscesIcon, zodiacSagittariusIcon, zodiacScorpioIcon, zodiacTaurusIcon, zodiacVirgoIcon, zoomInIcon, zoomOutIcon
+@docs aArrowDownIcon, aArrowUpIcon, aLargeSmallIcon, accessibilityIcon, activityIcon, activitySquareIcon, adIcon, airVentIcon, airplayIcon, alarmCheckIcon, alarmClockIcon, alarmClockCheckIcon, alarmClockMinusIcon, alarmClockOffIcon, alarmClockPlusIcon, alarmMinusIcon, alarmPlusIcon, alarmSmokeIcon, albumIcon, alertCircleIcon, alertOctagonIcon, alertTriangleIcon, alignCenterIcon, alignCenterHorizontalIcon, alignCenterVerticalIcon, alignEndHorizontalIcon, alignEndVerticalIcon, alignHorizontalDistributeCenterIcon, alignHorizontalDistributeEndIcon, alignHorizontalDistributeStartIcon, alignHorizontalJustifyCenterIcon, alignHorizontalJustifyEndIcon, alignHorizontalJustifyStartIcon, alignHorizontalSpaceAroundIcon, alignHorizontalSpaceBetweenIcon, alignJustifyIcon, alignLeftIcon, alignRightIcon, alignStartHorizontalIcon, alignStartVerticalIcon, alignVerticalDistributeCenterIcon, alignVerticalDistributeEndIcon, alignVerticalDistributeStartIcon, alignVerticalJustifyCenterIcon, alignVerticalJustifyEndIcon, alignVerticalJustifyStartIcon, alignVerticalSpaceAroundIcon, alignVerticalSpaceBetweenIcon, ambulanceIcon, ampersandIcon, ampersandsIcon, amphoraIcon, anchorIcon, angleIcon, angryIcon, annoyedIcon, antennaIcon, anvilIcon, apertureIcon, appWindowIcon, appWindowMacIcon, appWindowMacMinusIcon, appWindowMacPlusIcon, appWindowMacXIcon, appWindowMinusIcon, appWindowPlusIcon, appWindowXIcon, appleIcon, archiveIcon, archiveArrowDownIcon, archiveArrowUpIcon, archiveRestoreIcon, archiveXIcon, areaChartIcon, armchairIcon, armenianDramIcon, arrowBigDownIcon, arrowBigDownDashIcon, arrowBigLeftIcon, arrowBigLeftDashIcon, arrowBigRightIcon, arrowBigRightDashIcon, arrowBigUpIcon, arrowBigUpDashIcon, arrowDownIcon, arrowDown01Icon, arrowDown10Icon, arrowDownAZIcon, arrowDownAzIcon, arrowDownCircleIcon, arrowDownFromLineIcon, arrowDownLeftIcon, arrowDownLeftFromCircleIcon, arrowDownLeftFromSquareIcon, arrowDownLeftSquareIcon, arrowDownNarrowWideIcon, arrowDownRightIcon, arrowDownRightFromCircleIcon, arrowDownRightFromSquareIcon, arrowDownRightSquareIcon, arrowDownSquareIcon, arrowDownToDotIcon, arrowDownToLineIcon, arrowDownUpIcon, arrowDownWideNarrowIcon, arrowDownZAIcon, arrowDownZaIcon, arrowLeftIcon, arrowLeftCircleIcon, arrowLeftFromLineIcon, arrowLeftRightIcon, arrowLeftSquareIcon, arrowLeftToLineIcon, arrowRightIcon, arrowRightCircleIcon, arrowRightFromLineIcon, arrowRightLeftIcon, arrowRightSquareIcon, arrowRightToLineIcon, arrowUpIcon, arrowUp01Icon, arrowUp10Icon, arrowUpAZIcon, arrowUpAzIcon, arrowUpCircleIcon, arrowUpDownIcon, arrowUpFromDotIcon, arrowUpFromLineIcon, arrowUpLeftIcon, arrowUpLeftFromCircleIcon, arrowUpLeftFromSquareIcon, arrowUpLeftSquareIcon, arrowUpNarrowWideIcon, arrowUpRightIcon, arrowUpRightFromCircleIcon, arrowUpRightFromSquareIcon, arrowUpRightSquareIcon, arrowUpSquareIcon, arrowUpToLineIcon, arrowUpWideNarrowIcon, arrowUpZAIcon, arrowUpZaIcon, arrowsFromAxisDashedHorizontalIcon, arrowsFromAxisDashedVerticalIcon, arrowsFromAxisHorizontalIcon, arrowsFromAxisVerticalIcon, arrowsToAxisDashedHorizontalIcon, arrowsToAxisDashedVerticalIcon, arrowsToAxisHorizontalIcon, arrowsToAxisVerticalIcon, arrowsUpFromLineIcon, asteriskIcon, asteriskSquareIcon, asterismIcon, astroidIcon, atSignIcon, atomIcon, audioLinesIcon, audioLinesOffIcon, audioLinesXIcon, audioWaveformIcon, avocadoIcon, awardIcon, axeIcon, axis3DIcon, axis3dIcon, azerbaijaniManatIcon, babyIcon, backpackIcon, baconIcon, badgeIcon, badgeAlertIcon, badgeCentIcon, badgeCheckIcon, badgeDollarSignIcon, badgeEuroIcon, badgeExclamationPointIcon, badgeHelpIcon, badgeIndianRupeeIcon, badgeInfoIcon, badgeJapaneseYenIcon, badgeMinusIcon, badgePercentIcon, badgePlusIcon, badgePoundSterlingIcon, badgeQuestionMarkIcon, badgeRussianRubleIcon, badgeSwissFrancIcon, badgeTurkishLiraIcon, badgeXIcon, baggageClaimIcon, balconyIcon, ballWaveIcon, balloonIcon, banIcon, bananaIcon, bandageIcon, bangladeshiTakaIcon, banknoteIcon, banknoteArrowDownIcon, banknoteArrowUpIcon, banknoteCheckIcon, banknoteXIcon, barChartIcon, barChart2Icon, barChart3Icon, barChart4Icon, barChartBigIcon, barChartHorizontalIcon, barChartHorizontalBigIcon, barcodeIcon, barrelIcon, baseballIcon, baselineIcon, basketballIcon, bathIcon, batteryIcon, batteryChargingIcon, batteryExclamationPointIcon, batteryFullIcon, batteryLowIcon, batteryMediumIcon, batteryPlusIcon, batteryWarningIcon, beachBallIcon, beakerIcon, beanIcon, beanOffIcon, bedIcon, bedDoubleIcon, bedSingleIcon, beefIcon, beefOffIcon, beerIcon, beerOffIcon, belarusianRubleIcon, bellIcon, bellCheckIcon, bellDotIcon, bellElectricIcon, bellMinusIcon, bellOffIcon, bellPlusIcon, bellRingIcon, betweenHorizonalEndIcon, betweenHorizonalStartIcon, betweenHorizontalEndIcon, betweenHorizontalStartIcon, betweenVerticalEndIcon, betweenVerticalStartIcon, bicepsFlexedIcon, bigWaveIcon, bikeIcon, binaryIcon, binocularsIcon, biohazardIcon, birdIcon, birdhouseIcon, bitcoinIcon, blendIcon, blenderIcon, blindsIcon, blocksIcon, bluetoothIcon, bluetoothConnectedIcon, bluetoothOffIcon, bluetoothSearchingIcon, boldIcon, boltIcon, bombIcon, boneIcon, boneFractureIcon, bookIcon, bookAIcon, bookAlertIcon, bookAudioIcon, bookBookmarkIcon, bookCheckIcon, bookCopyIcon, bookDashedIcon, bookDownIcon, bookExclamationPointIcon, bookHeadphonesIcon, bookHeartIcon, bookImageIcon, bookKeyIcon, bookLockIcon, bookMarkedIcon, bookMinusIcon, bookOpenIcon, bookOpenCheckIcon, bookOpenTextIcon, bookPlusIcon, bookSearchIcon, bookTemplateIcon, bookTextIcon, bookTypeIcon, bookUpIcon, bookUp2Icon, bookUserIcon, bookXIcon, bookmarkIcon, bookmarkCheckIcon, bookmarkMinusIcon, bookmarkOffIcon, bookmarkPlusIcon, bookmarkXIcon, boomBoxIcon, botIcon, botCheckIcon, botMessageSquareIcon, botMinusIcon, botOffIcon, botPlusIcon, botXIcon, bottleWineIcon, bowArrowIcon, bowlChopsticksIcon, bowlingIcon, boxIcon, boxDashedIcon, boxSelectIcon, boxesIcon, boxesLinkedIcon, boxingGloveIcon, bracesIcon, bracesSigmaIcon, bracketsIcon, brainIcon, brainCircuitIcon, brainCogIcon, brainOffIcon, brickWallIcon, brickWallFireIcon, brickWallShieldIcon, bridgeIcon, briefcaseIcon, briefcaseBusinessIcon, briefcaseConveyorBeltIcon, briefcaseMedicalIcon, briefcasePlusIcon, bringToFrontIcon, broccoliIcon, broomIcon, broomSparklesIcon, brushIcon, brushCleaningIcon, bubblesIcon, bugIcon, bugOffIcon, bugPlayIcon, bugStopIcon, bugXIcon, buildingIcon, building2Icon, buildingComplexIcon, buildingComplexPlusIcon, busIcon, busFrontIcon, cableIcon, cableCarIcon, cakeIcon, cakeSliceIcon, calculatorIcon, calendarIcon, calendar1Icon, calendarArrowDownIcon, calendarArrowLeftIcon, calendarArrowRightIcon, calendarArrowUpIcon, calendarCheckIcon, calendarCheck2Icon, calendarChevronsLeftIcon, calendarChevronsRightIcon, calendarClockIcon, calendarCogIcon, calendarDaysIcon, calendarFoldIcon, calendarHeartIcon, calendarMinusIcon, calendarMinus2Icon, calendarOffIcon, calendarPlusIcon, calendarPlus2Icon, calendarRangeIcon, calendarRssIcon, calendarSearchIcon, calendarSyncIcon, calendarXIcon, calendarX2Icon, calendarsIcon, camcorderIcon, camcorderOffIcon, cameraIcon, cameraOffIcon, canIcon, canSodaIcon, candlestickChartIcon, candyIcon, candyCaneIcon, candyOffIcon, cannabisIcon, cannabisOffIcon, capIcon, captionsIcon, captionsOffIcon, carIcon, carBatteryIcon, carFrontIcon, carTaxiFrontIcon, caravanIcon, cardSimIcon, caretsFromAxisDashedHorizontalIcon, caretsFromAxisDashedVerticalIcon, caretsFromAxisHorizontalIcon, caretsFromAxisVerticalIcon, caretsToAxisDashedHorizontalIcon, caretsToAxisDashedVerticalIcon, caretsToAxisHorizontalIcon, caretsToAxisVerticalIcon, carrotIcon, cartonIcon, cartonOffIcon, caseLowerIcon, caseSensitiveIcon, caseUpperIcon, cassetteTapeIcon, castIcon, castleIcon, catIcon, cctvIcon, cctvOffIcon, certificateIcon, chartAreaIcon, chartBarIcon, chartBarBigIcon, chartBarDecreasingIcon, chartBarIncreasingIcon, chartBarStackedIcon, chartBellCurveIcon, chartCandlestickIcon, chartColumnIcon, chartColumnBigIcon, chartColumnDecreasingIcon, chartColumnIncreasingIcon, chartColumnStackedIcon, chartGanttIcon, chartLineIcon, chartNetworkIcon, chartNoAxesColumnIcon, chartNoAxesColumnDecreasingIcon, chartNoAxesColumnIncreasingIcon, chartNoAxesCombinedIcon, chartNoAxesGanttIcon, chartPieIcon, chartQuadrantIcon, chartRadarIcon, chartScatterIcon, chartSplineIcon, checkIcon, checkCheckIcon, checkCircleIcon, checkCircle2Icon, checkLineIcon, checkSquareIcon, checkSquare2Icon, cheeseIcon, chefHatIcon, cherryIcon, chessBishopIcon, chessKingIcon, chessKnightIcon, chessPawnIcon, chessQueenIcon, chessRookIcon, chevronDownIcon, chevronDownCircleIcon, chevronDownSquareIcon, chevronFirstIcon, chevronLastIcon, chevronLeftIcon, chevronLeftCircleIcon, chevronLeftSquareIcon, chevronRightIcon, chevronRightCircleIcon, chevronRightSquareIcon, chevronUpIcon, chevronUpCircleIcon, chevronUpSquareIcon, chevronsDownIcon, chevronsDownUpIcon, chevronsDownUpOffsetIcon, chevronsFromAxisDashedHorizontalIcon, chevronsFromAxisDashedVerticalIcon, chevronsFromAxisHorizontalIcon, chevronsFromAxisVerticalIcon, chevronsLeftIcon, chevronsLeftRightIcon, chevronsLeftRightEllipsisIcon, chevronsRightIcon, chevronsRightLeftIcon, chevronsRightLeftOffsetIcon, chevronsToAxisDashedHorizontalIcon, chevronsToAxisDashedVerticalIcon, chevronsToAxisHorizontalIcon, chevronsToAxisVerticalIcon, chevronsUpIcon, chevronsUpDownIcon, chocolateBarIcon, churchIcon, cigaretteIcon, cigaretteOffIcon, cinemaIcon, circleIcon, circleAlertIcon, circleArrowDownIcon, circleArrowDownLeftExitIcon, circleArrowDownRightExitIcon, circleArrowLeftIcon, circleArrowOutDownLeftIcon, circleArrowOutDownRightIcon, circleArrowOutUpLeftIcon, circleArrowOutUpRightIcon, circleArrowRightIcon, circleArrowUpIcon, circleArrowUpLeftExitIcon, circleArrowUpRightExitIcon, circleBounceIcon, circleCheckIcon, circleCheckBigIcon, circleChevronDownIcon, circleChevronLeftIcon, circleChevronRightIcon, circleChevronUpIcon, circleChevronsDownIcon, circleChevronsLeftIcon, circleChevronsRightIcon, circleChevronsUpIcon, circleDashedIcon, circleDashedCheckIcon, circleDivideIcon, circleDollarSignIcon, circleDollarSignOffIcon, circleDotIcon, circleDotDashedIcon, circleEllipsisIcon, circleEqualIcon, circleEuroIcon, circleExclamationPointIcon, circleFadingArrowUpIcon, circleFadingCheckIcon, circleFadingPlayIcon, circleFadingPlusIcon, circleGaugeIcon, circleHelpIcon, circleLetterAIcon, circleLetterBIcon, circleLetterCIcon, circleLetterDIcon, circleLetterEIcon, circleLetterFIcon, circleLetterGIcon, circleLetterHIcon, circleLetterIIcon, circleLetterJIcon, circleLetterKIcon, circleLetterLIcon, circleLetterMIcon, circleLetterNIcon, circleLetterOIcon, circleLetterPIcon, circleLetterPOffIcon, circleLetterQIcon, circleLetterRIcon, circleLetterSIcon, circleLetterTIcon, circleLetterUIcon, circleLetterVIcon, circleLetterWIcon, circleLetterXIcon, circleLetterYIcon, circleLetterZIcon, circleListIcon, circleMinusIcon, circleOffIcon, circleParkingIcon, circleParkingOffIcon, circlePauseIcon, circlePercentIcon, circlePersonArmsSpreadIcon, circlePileIcon, circlePlayIcon, circlePlusIcon, circlePoundSterlingIcon, circlePowerIcon, circleQuestionMarkIcon, circleSlashIcon, circleSlash2Icon, circleSlashedIcon, circleSmallIcon, circleSmallOffIcon, circleSpeedLinesIcon, circleStarIcon, circleStopIcon, circleUserIcon, circleUserRoundIcon, circleXIcon, circlesSmallIcon, circuitBoardIcon, citrusIcon, clapperboardIcon, clefAltoIcon, clefBassIcon, clefTrebleIcon, clipboardIcon, clipboardCheckIcon, clipboardClockIcon, clipboardCopyIcon, clipboardEditIcon, clipboardListIcon, clipboardMinusIcon, clipboardPasteIcon, clipboardPenIcon, clipboardPenLineIcon, clipboardPlusIcon, clipboardSignatureIcon, clipboardTypeIcon, clipboardXIcon, clockIcon, clock1Icon, clock10Icon, clock11Icon, clock12Icon, clock2Icon, clock3Icon, clock4Icon, clock5Icon, clock6Icon, clock7Icon, clock8Icon, clock9Icon, clockAlertIcon, clockArrowDownIcon, clockArrowLeftIcon, clockArrowRightIcon, clockArrowUpIcon, clockCheckIcon, clockExclamationPointIcon, clockFadingIcon, clockPlusIcon, clockXIcon, closedCaptionIcon, cloudIcon, cloudAlertIcon, cloudBackupIcon, cloudCheckIcon, cloudCogIcon, cloudDownloadIcon, cloudDrizzleIcon, cloudExclamationPointIcon, cloudFogIcon, cloudHailIcon, cloudLightningIcon, cloudMoonIcon, cloudMoonRainIcon, cloudOffIcon, cloudRainIcon, cloudRainWindIcon, cloudSnowIcon, cloudSunIcon, cloudSunRainIcon, cloudSyncIcon, cloudUploadIcon, cloudyIcon, cloverIcon, clubIcon, codeIcon, code2Icon, codeSquareIcon, codeXmlIcon, coffeeIcon, cogIcon, coinsIcon, columnsIcon, columns2Icon, columns2PlusLeftIcon, columns2PlusRightIcon, columns3Icon, columns3CogIcon, columns4Icon, columnsSettingsIcon, combineIcon, commandIcon, compassIcon, componentIcon, computerIcon, conciergeBellIcon, coneIcon, constructionIcon, contactIcon, contact2Icon, contactRoundIcon, containerIcon, contrastIcon, cookieIcon, cookingPotIcon, copyIcon, copyCheckIcon, copyMinusIcon, copyPlusIcon, copySlashIcon, copyXIcon, copyleftIcon, copyrightIcon, cornerDownLeftIcon, cornerDownRightIcon, cornerLeftDownIcon, cornerLeftUpIcon, cornerRightDownIcon, cornerRightUpIcon, cornerUpLeftIcon, cornerUpRightIcon, cpuIcon, cpuAiIcon, creativeCommonsIcon, creditCardIcon, creditCardCheckIcon, creditCardMinusIcon, creditCardPlusIcon, creditCardReaderIcon, creditCardXIcon, croissantIcon, cropIcon, crossIcon, crosshairIcon, crownIcon, cuboidIcon, cupSodaIcon, cupcakeIcon, curlyBracesIcon, currencyIcon, cylinderIcon, damIcon, databaseIcon, databaseArrowDownIcon, databaseArrowUpIcon, databaseBackupIcon, databaseCheckIcon, databaseCogIcon, databaseMinusIcon, databasePlusIcon, databaseSearchIcon, databaseXIcon, databaseZapIcon, decimalsArrowLeftIcon, decimalsArrowRightIcon, deleteIcon, dessertIcon, diagramFlowHorizontalIcon, diagramFlowVerticalIcon, diagramSankeyIcon, diameterIcon, diamondIcon, diamondMinusIcon, diamondPercentIcon, diamondPlusIcon, dice1Icon, dice2Icon, dice3Icon, dice4Icon, dice5Icon, dice6Icon, dicesIcon, diffIcon, discIcon, disc2Icon, disc3Icon, discAlbumIcon, displayPortIcon, divideIcon, divideCircleIcon, divideSquareIcon, dnaIcon, dnaOffIcon, dockIcon, dogIcon, doghouseIcon, dollarSignIcon, domeIcon, donutIcon, doorClosedIcon, doorClosedCogIcon, doorClosedLockedIcon, doorClosedPackageIcon, doorOpenIcon, doorStairwellIcon, dotIcon, dotSquareIcon, downloadIcon, downloadCloudIcon, draftingCompassIcon, dramaIcon, drillIcon, droneIcon, dropletIcon, dropletOffIcon, dropletsIcon, drumIcon, drumstickIcon, duckIcon, dumbbellIcon, earIcon, earOffIcon, earbudsIcon, earbudsOffIcon, earthIcon, earthLockIcon, eclipseIcon, editIcon, edit2Icon, edit3Icon, eggIcon, eggFriedIcon, eggOffIcon, eighthNoteIcon, eighthNotesIcon, ejectIcon, elevatorIcon, ellipseIcon, ellipsisIcon, ellipsisVerticalIcon, emiratiDirhamIcon, engineIcon, equalIcon, equalApproximatelyIcon, equalApproximatelyNotIcon, equalNotIcon, equalSquareIcon, eraserIcon, ethernetPortIcon, euroIcon, evChargerIcon, exclamationMarkIcon, expandIcon, externalLinkIcon, eyeIcon, eyeClosedIcon, eyeDashedIcon, eyeOffIcon, faceAngryIcon, faceExpressionlessIcon, faceGrinningIcon, faceNeutralIcon, faceSlightlyFrowningIcon, faceSlightlySmilingIcon, faceSlightlySmilingPlusIcon, factoryIcon, fanIcon, fastForwardIcon, faucetIcon, featherIcon, fenceIcon, ferrisWheelIcon, fileIcon, fileArchiveIcon, fileAudioIcon, fileAudio2Icon, fileAxis3DIcon, fileAxis3dIcon, fileBadgeIcon, fileBadge2Icon, fileBarChartIcon, fileBarChart2Icon, fileBoxIcon, fileBracesIcon, fileBracesCornerIcon, fileChartColumnIcon, fileChartColumnIncreasingIcon, fileChartLineIcon, fileChartPieIcon, fileCheckIcon, fileCheck2Icon, fileCheckCornerIcon, fileClockIcon, fileCodeIcon, fileCode2Icon, fileCodeCornerIcon, fileCogIcon, fileCog2Icon, fileDatabaseIcon, fileDiffIcon, fileDigitIcon, fileDownIcon, fileEditIcon, fileExclamationPointIcon, fileHeadphoneIcon, fileHeartIcon, fileImageIcon, fileInputIcon, fileJsonIcon, fileJson2Icon, fileKeyIcon, fileKey2Icon, fileLineChartIcon, fileLockIcon, fileLock2Icon, fileMinusIcon, fileMinus2Icon, fileMinusCornerIcon, fileMusicIcon, fileOutputIcon, filePenIcon, filePenLineIcon, filePieChartIcon, filePlayIcon, filePlusIcon, filePlus2Icon, filePlusCornerIcon, fileQuestionIcon, fileQuestionMarkIcon, fileScanIcon, fileSearchIcon, fileSearch2Icon, fileSearchCornerIcon, fileSignalIcon, fileSignatureIcon, fileSlidersIcon, fileSpreadsheetIcon, fileStackIcon, fileSymlinkIcon, fileTerminalIcon, fileTextIcon, fileTextSparklesIcon, fileTypeIcon, fileType2Icon, fileTypeCornerIcon, fileUpIcon, fileUserIcon, fileVideoIcon, fileVideo2Icon, fileVideoCameraIcon, fileVolumeIcon, fileVolume2Icon, fileWarningIcon, fileXIcon, fileX2Icon, fileXCornerIcon, filesIcon, filmIcon, filterIcon, filterXIcon, fingerprintIcon, fingerprintPatternIcon, fireExtinguisherIcon, fishIcon, fishOffIcon, fishSymbolIcon, fishingHookIcon, fishingRodIcon, flagIcon, flagOffIcon, flagTriangleLeftIcon, flagTriangleRightIcon, flameIcon, flameKindlingIcon, flashlightIcon, flashlightOffIcon, flaskConicalIcon, flaskConicalOffIcon, flaskRoundIcon, flipHorizontalIcon, flipHorizontal2Icon, flipVerticalIcon, flipVertical2Icon, flowerIcon, flower2Icon, focusIcon, foldHorizontalIcon, foldVerticalIcon, folderIcon, folderArchiveIcon, folderBookmarkIcon, folderBoxIcon, folderCheckIcon, folderClockIcon, folderClosedIcon, folderCodeIcon, folderCogIcon, folderCog2Icon, folderDotIcon, folderDownIcon, folderEditIcon, folderGitIcon, folderGit2Icon, folderHeartIcon, folderInputIcon, folderKanbanIcon, folderKeyIcon, folderLockIcon, folderMinusIcon, folderNetworkIcon, folderOpenIcon, folderOpenDotIcon, folderOutputIcon, folderPenIcon, folderPlusIcon, folderPlusCornerIcon, folderRootIcon, folderSearchIcon, folderSearch2Icon, folderSymlinkIcon, folderSyncIcon, folderTreeIcon, folderUpIcon, folderUserIcon, folderUsersIcon, folderXIcon, foldersIcon, footballIcon, footballHelmetIcon, footprintsIcon, forkKnifeIcon, forkKnifeCrossedIcon, forkliftIcon, formIcon, formInputIcon, forwardIcon, frameIcon, frownIcon, fuelIcon, fullscreenIcon, functionSquareIcon, funnelIcon, funnelPlusIcon, funnelXIcon, galaxyIcon, galleryHorizontalIcon, galleryHorizontalEndIcon, galleryThumbnailsIcon, galleryVerticalIcon, galleryVerticalEndIcon, gamepadIcon, gamepad2Icon, gamepadDirectionalIcon, ganttChartIcon, ganttChartSquareIcon, gapHorizontalIcon, gapVerticalIcon, gaugeIcon, gaugeCircleIcon, gavelIcon, gemIcon, georgianLariIcon, germIcon, germOffIcon, ghostIcon, giftIcon, gitBranchIcon, gitBranchMinusIcon, gitBranchPlusIcon, gitCommitIcon, gitCommitHorizontalIcon, gitCommitVerticalIcon, gitCompareIcon, gitCompareArrowsIcon, gitForkIcon, gitGraphIcon, gitMergeIcon, gitMergeConflictIcon, gitPullRequestIcon, gitPullRequestArrowIcon, gitPullRequestClosedIcon, gitPullRequestCreateIcon, gitPullRequestCreateArrowIcon, gitPullRequestDraftIcon, glassWaterIcon, glassesIcon, globeIcon, globe2Icon, globeBanIcon, globeCheckIcon, globeClockIcon, globeCodeIcon, globeLockIcon, globeOffIcon, globePlusIcon, globeXIcon, goalIcon, golfBallIcon, gpuIcon, grabIcon, graduationCapIcon, grapeIcon, graphHubIcon, graphPathIcon, graphRingIcon, graphStarIcon, gridIcon, grid2X2Icon, grid2X2CheckIcon, grid2X2PlusIcon, grid2X2XIcon, grid2x2Icon, grid2x2CheckIcon, grid2x2PlusIcon, grid2x2XIcon, grid3X2Icon, grid3X3Icon, grid3X3OffIcon, grid3x2Icon, grid3x3Icon, grid3x3OffIcon, gridLinesIcon, gridLinesHorizontalIcon, gridLinesVerticalIcon, gripIcon, gripHorizontalIcon, gripVerticalIcon, groceriesIcon, groupIcon, guitarIcon, guitarElectricIcon, halfNoteIcon, hamIcon, hamburgerIcon, hammerIcon, hammerBallPeenIcon, handIcon, handCoinsIcon, handFistIcon, handGrabIcon, handHeartIcon, handHelpingIcon, handMetalIcon, handPlatterIcon, handTruckIcon, handbagIcon, handleBottomRightIcon, handsFoldedIcon, handshakeIcon, hardDriveIcon, hardDriveDownloadIcon, hardDriveUploadIcon, hardHatIcon, hashIcon, hatGlassesIcon, hazeIcon, hdIcon, hdmiPortIcon, headingIcon, heading1Icon, heading2Icon, heading3Icon, heading4Icon, heading5Icon, heading6Icon, headphoneOffIcon, headphonesIcon, headsetIcon, heartIcon, heartCrackIcon, heartHandshakeIcon, heartMinusIcon, heartOffIcon, heartPlusIcon, heartPulseIcon, heartXIcon, heaterIcon, helicopterIcon, helpCircleIcon, helpingHandIcon, hexagonIcon, highlighterIcon, hikingStickIcon, historyIcon, hockeyStickIcon, holeIcon, homeIcon, hopIcon, hopOffIcon, hospitalIcon, hotAirBalloonIcon, hotelIcon, hourglassIcon, hourglassCogIcon, houseIcon, houseArrowLeftIcon, houseArrowRightIcon, houseCogIcon, houseCrackGroundIcon, houseHeartIcon, housePlugIcon, housePlusIcon, housePlusCenterIcon, houseWifiIcon, housesIcon, iceCreamIcon, iceCream2Icon, iceCreamBowlIcon, iceCreamConeIcon, iceHockeyIcon, iceSkateIcon, idCardIcon, idCardLanyardIcon, imageIcon, imageDownIcon, imageExclamationPointIcon, imageMinusIcon, imageOffIcon, imagePlayIcon, imagePlusIcon, imageSparklesIcon, imageUpIcon, imageUpscaleIcon, imagesIcon, importIcon, inboxIcon, indentIcon, indentDecreaseIcon, indentIncreaseIcon, indianRupeeIcon, infinityIcon, infoIcon, inspectIcon, inspectionPanelIcon, italicIcon, iterationCcwIcon, iterationCwIcon, ivBagIcon, jacketIcon, japaneseYenIcon, joystickIcon, kanbanIcon, kanbanSquareIcon, kanbanSquareDashedIcon, kayakIcon, kazakhTengeIcon, keyIcon, keyRoundIcon, keySquareIcon, keyboardIcon, keyboardMusicIcon, keyboardOffIcon, lambdaIcon, lampIcon, lampCeilingIcon, lampDeskIcon, lampFloorIcon, lampWallDownIcon, lampWallUpIcon, landPlotIcon, landmarkIcon, languagesIcon, laptopIcon, laptop2Icon, laptopMinimalIcon, laptopMinimalCheckIcon, laserIcon, lassoIcon, lassoSelectIcon, laughIcon, layerArrowDownIcon, layerArrowUpIcon, layersIcon, layers2Icon, layers3Icon, layersArrowDownIcon, layersArrowUpIcon, layersMinusIcon, layersPlusIcon, layoutIcon, layoutArrowDownIcon, layoutArrowRightIcon, layoutDashboardIcon, layoutFreeformIcon, layoutGridIcon, layoutGridCirclesIcon, layoutGridPlusIcon, layoutListIcon, layoutPanelLeftIcon, layoutPanelTopIcon, layoutTemplateIcon, leafIcon, leafyGreenIcon, lecternIcon, lensIcon, lensConcaveIcon, lensConvexIcon, letterAIcon, letterBIcon, letterCIcon, letterDIcon, letterEIcon, letterFIcon, letterGIcon, letterHIcon, letterIIcon, letterJIcon, letterKIcon, letterLIcon, letterMIcon, letterNIcon, letterOIcon, letterPIcon, letterQIcon, letterRIcon, letterSIcon, letterSpacingIcon, letterTIcon, letterTextIcon, letterUIcon, letterVIcon, letterWIcon, letterXIcon, letterYIcon, letterZIcon, lettersIcon, libraryIcon, libraryBigIcon, librarySquareIcon, lifeBuoyIcon, ligatureIcon, lightbulbIcon, lightbulbOffIcon, lighthouseIcon, lineChartIcon, lineDotBottomVerticalIcon, lineDotLeftHorizontalIcon, lineDotRightHorizontalIcon, lineDotTopVerticalIcon, lineHeightIcon, lineSquiggleIcon, lineStyleIcon, linkIcon, link2Icon, link2OffIcon, linkBrokenIcon, linkHorizontalIcon, linkHorizontalBrokenIcon, linkHorizontalOffIcon, linkInterlockedIcon, linkOffIcon, listIcon, listCheckIcon, listChecksIcon, listChevronsDownUpIcon, listChevronsUpDownIcon, listClockIcon, listCollapseIcon, listEndIcon, listFilterIcon, listFilterPlusIcon, listIndentDecreaseIcon, listIndentIncreaseIcon, listMinusIcon, listMusicIcon, listOrderedIcon, listPlusIcon, listRestartIcon, listSortAscendingIcon, listSortDescendingIcon, listStartIcon, listTodoIcon, listTreeIcon, listVideoIcon, listXIcon, listXCornerIcon, loaderIcon, loader2Icon, loaderCircleIcon, loaderPinwheelIcon, locateIcon, locateFixedIcon, locateOffIcon, locationEditIcon, lockIcon, lockKeyholeIcon, lockKeyholeOpenIcon, lockOpenIcon, logInIcon, logOutIcon, logsIcon, lollipopIcon, luggageIcon, mSquareIcon, magnetIcon, mailIcon, mailAlertIcon, mailBadgeIcon, mailCheckIcon, mailClockIcon, mailDotIcon, mailExclamationPointIcon, mailMinusIcon, mailOpenIcon, mailPenIcon, mailPlusIcon, mailQuestionIcon, mailQuestionMarkIcon, mailSearchIcon, mailSendIcon, mailWarningIcon, mailXIcon, mailboxIcon, mailsIcon, mangoIcon, mapIcon, mapMinusIcon, mapPinIcon, mapPinCheckIcon, mapPinCheckInsideIcon, mapPinHouseIcon, mapPinMinusIcon, mapPinMinusInsideIcon, mapPinOffIcon, mapPinPenIcon, mapPinPlusIcon, mapPinPlusInsideIcon, mapPinSearchIcon, mapPinXIcon, mapPinXInsideIcon, mapPinnedIcon, mapPlusIcon, marginIcon, marginBottomIcon, marginHorizontalIcon, marginLeftIcon, marginRightIcon, marginTopIcon, marginVerticalIcon, marsIcon, marsStrokeIcon, martiniIcon, maximizeIcon, maximize2Icon, medalIcon, megaphoneIcon, megaphoneOffIcon, mehIcon, memoryStickIcon, menuIcon, menuSquareIcon, mergeIcon, messageCircleIcon, messageCircleAlertIcon, messageCircleCheckIcon, messageCircleCodeIcon, messageCircleDashedIcon, messageCircleDashedCheckIcon, messageCircleExclamationPointIcon, messageCircleHeartIcon, messageCircleMoreIcon, messageCircleOffIcon, messageCirclePlusIcon, messageCircleQuestionIcon, messageCircleQuestionMarkIcon, messageCircleReplyIcon, messageCircleTextIcon, messageCircleWarningIcon, messageCircleXIcon, messageSquareIcon, messageSquareAlertIcon, messageSquareCheckIcon, messageSquareCodeIcon, messageSquareDashedIcon, messageSquareDiffIcon, messageSquareDotIcon, messageSquareExclamationPointIcon, messageSquareHeartIcon, messageSquareLockIcon, messageSquareMoreIcon, messageSquareOffIcon, messageSquarePlusIcon, messageSquareQuoteIcon, messageSquareReplyIcon, messageSquareShareIcon, messageSquareTextIcon, messageSquareWarningIcon, messageSquareXIcon, messagesCircleIcon, messagesSquareIcon, metronomeIcon, micIcon, mic2Icon, micAudioLinesIcon, micOffIcon, micSignalIcon, micVocalIcon, microchipIcon, microscopeIcon, microwaveIcon, midiPortIcon, milestoneIcon, milkIcon, milkOffIcon, minimizeIcon, minimize2Icon, minusIcon, minusCircleIcon, minusSquareIcon, mirrorRectangularIcon, mirrorRoundIcon, monitorIcon, monitorActivityIcon, monitorCheckIcon, monitorCloudIcon, monitorCogIcon, monitorDotIcon, monitorDownIcon, monitorOffIcon, monitorPauseIcon, monitorPcIcon, monitorPlayIcon, monitorSmartphoneIcon, monitorSpeakerIcon, monitorStopIcon, monitorUpIcon, monitorXIcon, moonIcon, moonStarIcon, mopIcon, mopSparklesIcon, mopedIcon, moreHorizontalIcon, moreVerticalIcon, mosqueIcon, motorbikeIcon, moundShovelIcon, mountainIcon, mountainSnowIcon, mouseIcon, mouseLeftIcon, mouseOffIcon, mousePointerIcon, mousePointer2Icon, mousePointer2OffIcon, mousePointerBanIcon, mousePointerClickIcon, mousePointerSquareDashedIcon, mouseRightIcon, mouthIcon, mouthOffIcon, moveIcon, move3DIcon, move3dIcon, moveDiagonalIcon, moveDiagonal2Icon, moveDownIcon, moveDownLeftIcon, moveDownRightIcon, moveHorizontalIcon, moveLeftIcon, moveRightIcon, moveUpIcon, moveUpLeftIcon, moveUpRightIcon, moveVerticalIcon, musicIcon, music2Icon, music3Icon, music4Icon, navigationIcon, navigation2Icon, navigation2OffIcon, navigationOffIcon, navigationVerticalIcon, navigationVerticalOffIcon, nepaliRupeeIcon, networkIcon, newspaperIcon, nfcIcon, nigerianNairaIcon, nonBinaryIcon, notebookIcon, notebookDotIcon, notebookPenIcon, notebookTabsIcon, notebookTextIcon, notepadTextIcon, notepadTextDashedIcon, numbersIcon, nutIcon, nutOffIcon, octagonIcon, octagonAlertIcon, octagonExclamationPointIcon, octagonMinusIcon, octagonPauseIcon, octagonXIcon, omegaIcon, opacityIcon, optionIcon, orbitIcon, origamiIcon, outdentIcon, packageIcon, package2Icon, packageArrowBendUpLeftIcon, packageCheckIcon, packageMinusIcon, packageOpenIcon, packagePenIcon, packagePlusIcon, packageQuestionMarkIcon, packageSearchIcon, packageXIcon, paintBucketIcon, paintGunIcon, paintRollerIcon, paintbrushIcon, paintbrush2Icon, paintbrushVerticalIcon, paletteIcon, palmtreeIcon, pandaIcon, panelBottomIcon, panelBottomCloseIcon, panelBottomDashedIcon, panelBottomInactiveIcon, panelBottomOpenIcon, panelLeftIcon, panelLeftCloseIcon, panelLeftDashedIcon, panelLeftInactiveIcon, panelLeftOpenIcon, panelLeftRightDashedIcon, panelRightIcon, panelRightCloseIcon, panelRightDashedIcon, panelRightInactiveIcon, panelRightOpenIcon, panelTopIcon, panelTopBottomDashedIcon, panelTopCloseIcon, panelTopDashedIcon, panelTopInactiveIcon, panelTopOpenIcon, panelsLeftBottomIcon, panelsLeftRightIcon, panelsRightBottomIcon, panelsTopBottomIcon, panelsTopLeftIcon, paperBagIcon, paperclipIcon, parasolIcon, parenthesesIcon, parkIcon, parkingCircleIcon, parkingCircleOffIcon, parkingMeterIcon, parkingSquareIcon, parkingSquareOffIcon, partyPopperIcon, pauseIcon, pauseCircleIcon, pauseOctagonIcon, pawPrintIcon, pcCaseIcon, penIcon, penBoxIcon, penLineIcon, penOffIcon, penSquareIcon, penToolIcon, pencilIcon, pencilLineIcon, pencilOffIcon, pencilRulerIcon, pencilSparklesIcon, pentagonIcon, percentIcon, percentCircleIcon, percentDiamondIcon, percentSquareIcon, perfumeBottleIcon, personIcon, personArmsSpreadIcon, personCyclingIcon, personEllipseIcon, personHeightIcon, personRunningIcon, personSittingIcon, personStandingIcon, personSwimmingIcon, personWalkingIcon, personWalkingCaneIcon, personWalkingStickIcon, personWheelchairIcon, personWheelchairMobilityIcon, personsHoldingHandsIcon, phiIcon, philippinePesoIcon, phoneIcon, phoneCallIcon, phoneForwardedIcon, phoneIncomingIcon, phoneLogIcon, phoneMissedIcon, phoneOffIcon, phoneOutgoingIcon, piIcon, piSquareIcon, pianoIcon, pickaxeIcon, pictureInPictureIcon, pictureInPicture2Icon, pieChartIcon, piggyBankIcon, pilcrowIcon, pilcrowLeftIcon, pilcrowRightIcon, pilcrowSquareIcon, pillIcon, pillBottleIcon, pinIcon, pinOffIcon, pipetteIcon, pizzaIcon, planeIcon, planeLandingIcon, planeOffIcon, planeTakeoffIcon, plantPotIcon, playIcon, playCircleIcon, playOffIcon, playSquareIcon, playingCardIcon, playingCardsIcon, playingCardsFanIcon, plugIcon, plug2Icon, plugZapIcon, plugZap2Icon, plusIcon, plusCircleIcon, plusSquareIcon, pocketKnifeIcon, podcastIcon, podiumIcon, pointerIcon, pointerOffIcon, popcornIcon, popsicleIcon, poundSterlingIcon, powerIcon, powerCircleIcon, powerOffIcon, powerSquareIcon, presentationIcon, printerIcon, printer3DIcon, printer3dIcon, printerCheckIcon, printerXIcon, projectorIcon, proportionsIcon, puzzleIcon, pyramidIcon, qrCodeIcon, questionMarkIcon, quoteIcon, rabbitIcon, radarIcon, radiationIcon, radicalIcon, radioIcon, radioOffIcon, radioReceiverIcon, radioTowerIcon, radiusIcon, rainbowIcon, ratIcon, ratioIcon, receiptIcon, receiptCentIcon, receiptEuroIcon, receiptIndianRupeeIcon, receiptJapaneseYenIcon, receiptPoundSterlingIcon, receiptRussianRubleIcon, receiptSwissFrancIcon, receiptTextIcon, receiptTurkishLiraIcon, rectangleCircleIcon, rectangleEllipsisIcon, rectangleGogglesIcon, rectangleHorizontalIcon, rectangleHorizontalPlayIcon, rectangleHorizontalPlusIcon, rectangleLandscapePlayIcon, rectangleVerticalIcon, rectangleVerticalArrowDownIcon, recycleIcon, redoIcon, redo2Icon, redoDotIcon, refreshCcwIcon, refreshCcwDotIcon, refreshCwIcon, refreshCwOffIcon, refrigeratorIcon, regexIcon, removeFormattingIcon, repeatIcon, repeat1Icon, repeat2Icon, repeatOffIcon, replaceIcon, replaceAllIcon, replyIcon, replyAllIcon, rewindIcon, ribbonIcon, roadIcon, robotArmIcon, robotVacuumIcon, rocketIcon, rockingChairIcon, rollerCoasterIcon, roseIcon, rotate3DIcon, rotate3dIcon, rotateCcwIcon, rotateCcwClockIcon, rotateCcwKeyIcon, rotateCcwSquareIcon, rotateCwIcon, rotateCwClockIcon, rotateCwFadingClockIcon, rotateCwSquareIcon, routeIcon, routeArrowRightIcon, routeOffIcon, routerIcon, rowsIcon, rows2Icon, rows2PlusBottomIcon, rows2PlusTopIcon, rows3Icon, rows4Icon, rssIcon, rugbyBallIcon, rulerIcon, rulerDimensionLineIcon, russianRubleIcon, sailboatIcon, saladIcon, sandwichIcon, satelliteIcon, satelliteDishIcon, saudiRiyalIcon, saveIcon, saveAllIcon, saveCheckIcon, saveOffIcon, savePenIcon, savePlusIcon, scaleIcon, scale3DIcon, scale3dIcon, scalingIcon, scanIcon, scanBarcodeIcon, scanBoxIcon, scanEyeIcon, scanFaceIcon, scanHeartIcon, scanLineIcon, scanQrCodeIcon, scanSearchIcon, scanSquareIcon, scanTextIcon, scatterChartIcon, schoolIcon, school2Icon, scissorsIcon, scissorsLineDashedIcon, scissorsSquareIcon, scissorsSquareDashedBottomIcon, scooterIcon, scratchBlocksIcon, screenShareIcon, screenShareOffIcon, screwIcon, screwdriverIcon, scrollIcon, scrollTextIcon, searchIcon, searchAlertIcon, searchCheckIcon, searchCodeIcon, searchExclamationPointIcon, searchSlashIcon, searchSparklesIcon, searchXIcon, sectionIcon, sendIcon, sendHorizonalIcon, sendHorizontalIcon, sendToBackIcon, separatorHorizontalIcon, separatorVerticalIcon, serverIcon, serverCogIcon, serverCrashIcon, serverNasIcon, serverOffIcon, serverPlusIcon, settingsIcon, settings2Icon, shapesIcon, shareIcon, share2Icon, sheetIcon, shellIcon, shelvingUnitIcon, shieldIcon, shieldAlertIcon, shieldArrowRightEnterIcon, shieldBanIcon, shieldCheckIcon, shieldCloseIcon, shieldCogIcon, shieldCogCornerIcon, shieldEllipsisIcon, shieldExclamationPointIcon, shieldHalfIcon, shieldHouseIcon, shieldKeyholeIcon, shieldLockIcon, shieldMinusIcon, shieldOffIcon, shieldPlusIcon, shieldQuestionIcon, shieldQuestionMarkIcon, shieldUserIcon, shieldXIcon, shipIcon, shipCargoIcon, shipWheelIcon, shirtIcon, shoppingBagIcon, shoppingBasketIcon, shoppingCartIcon, shoppingCartMinusIcon, shoppingCartPlusIcon, shovelIcon, showerHeadIcon, shredderIcon, shrimpIcon, shrimpOffIcon, shrinkIcon, shrubIcon, shuffleIcon, shuttlecockIcon, sidebarIcon, sidebarCloseIcon, sidebarOpenIcon, sigmaIcon, sigmaSquareIcon, signalIcon, signalHighIcon, signalLowIcon, signalMediumIcon, signalZeroIcon, signatureIcon, signpostIcon, signpostBigIcon, sirenIcon, sirenOffIcon, sixteenthNotesIcon, skipBackIcon, skipForwardIcon, skullIcon, slashIcon, slashSquareIcon, sliceIcon, slidersIcon, slidersHorizontalIcon, slidersVerticalIcon, smartphoneIcon, smartphoneChargingIcon, smartphoneNfcIcon, smartphoneUserRoundIcon, smileIcon, smilePlusIcon, snailIcon, snowflakeIcon, soapDispenserDropletIcon, sofaIcon, solarPanelIcon, sortAscIcon, sortDescIcon, soupIcon, spaceIcon, spadeIcon, sparkleIcon, sparklesIcon, speakerIcon, speechIcon, spellCheckIcon, spellCheck2Icon, splineIcon, splinePointerIcon, splitIcon, splitSquareHorizontalIcon, splitSquareVerticalIcon, spoolIcon, sportShoeIcon, spotlightIcon, sprayCanIcon, sproutIcon, squareIcon, squareActivityIcon, squareArrowDownIcon, squareArrowDownEnterIcon, squareArrowDownExitIcon, squareArrowDownLeftIcon, squareArrowDownLeftEnterIcon, squareArrowDownLeftExitIcon, squareArrowDownRightIcon, squareArrowDownRightEnterIcon, squareArrowDownRightExitIcon, squareArrowLeftIcon, squareArrowLeftEnterIcon, squareArrowLeftExitIcon, squareArrowOutDownLeftIcon, squareArrowOutDownRightIcon, squareArrowOutUpLeftIcon, squareArrowOutUpRightIcon, squareArrowRightIcon, squareArrowRightEnterIcon, squareArrowRightExitIcon, squareArrowUpIcon, squareArrowUpEnterIcon, squareArrowUpExitIcon, squareArrowUpLeftIcon, squareArrowUpLeftEnterIcon, squareArrowUpLeftExitIcon, squareArrowUpRightIcon, squareArrowUpRightEnterIcon, squareArrowUpRightExitIcon, squareAsteriskIcon, squareAxisDashedHorizontalIcon, squareAxisDashedVerticalIcon, squareAxisHorizontalIcon, squareAxisVerticalIcon, squareBookmarkIcon, squareBottomDashedScissorsIcon, squareCenterlineDashedHorizontalIcon, squareCenterlineDashedVerticalIcon, squareChartGanttIcon, squareCheckIcon, squareCheckBigIcon, squareChevronDownIcon, squareChevronLeftIcon, squareChevronRightIcon, squareChevronUpIcon, squareChevronsDownIcon, squareChevronsLeftIcon, squareChevronsRightIcon, squareChevronsUpIcon, squareCodeIcon, squareDashedIcon, squareDashedBottomIcon, squareDashedBottomCodeIcon, squareDashedKanbanIcon, squareDashedMousePointerIcon, squareDashedPlusIcon, squareDashedSearchIcon, squareDashedTextIcon, squareDashedTopSolidIcon, squareDashedXIcon, squareDashedXCornerIcon, squareDimensionsIcon, squareDivideIcon, squareDotIcon, squareEqualIcon, squareExclamationPointIcon, squareFunctionIcon, squareGanttChartIcon, squareKanbanIcon, squareKanbanPlusIcon, squareLetterAIcon, squareLetterBIcon, squareLetterCIcon, squareLetterDIcon, squareLetterEIcon, squareLetterFIcon, squareLetterGIcon, squareLetterHIcon, squareLetterIIcon, squareLetterJIcon, squareLetterKIcon, squareLetterLIcon, squareLetterMIcon, squareLetterNIcon, squareLetterOIcon, squareLetterPIcon, squareLetterPOffIcon, squareLetterQIcon, squareLetterRIcon, squareLetterSIcon, squareLetterTIcon, squareLetterUIcon, squareLetterVIcon, squareLetterWIcon, squareLetterXIcon, squareLetterYIcon, squareLetterZIcon, squareLibraryIcon, squareListIcon, squareMIcon, squareMenuIcon, squareMinusIcon, squareMousePointerIcon, squareOffIcon, squarePaddingIcon, squarePaddingBottomIcon, squarePaddingHorizontalIcon, squarePaddingLeftIcon, squarePaddingRightIcon, squarePaddingTopIcon, squarePaddingVerticalIcon, squareParkingIcon, squareParkingOffIcon, squarePauseIcon, squarePenIcon, squarePercentIcon, squarePiIcon, squarePilcrowIcon, squarePlayIcon, squarePlusIcon, squarePlusCornerIcon, squarePowerIcon, squareRadicalIcon, squareRoundCornerIcon, squareScissorsIcon, squareSigmaIcon, squareSlashIcon, squareSparklesIcon, squareSplitHorizontalIcon, squareSplitVerticalIcon, squareSquareIcon, squareStackIcon, squareStarIcon, squareStopIcon, squareTerminalIcon, squareTextIcon, squareTextAlignBottomCenterIcon, squareTextAlignBottomLeftIcon, squareTextAlignBottomRightIcon, squareTextAlignMiddleCenterIcon, squareTextAlignMiddleLeftIcon, squareTextAlignMiddleRightIcon, squareTextAlignTopCenterIcon, squareTextAlignTopLeftIcon, squareTextAlignTopRightIcon, squareUserIcon, squareUserRoundIcon, squareXIcon, squaresExcludeIcon, squaresIntersectIcon, squaresSubtractIcon, squaresUniteIcon, squircleIcon, squircleDashedIcon, squirrelIcon, stairsArrowDownLeftIcon, stairsArrowUpRightIcon, stampIcon, starIcon, starCheckIcon, starHalfIcon, starMinusIcon, starOffIcon, starPlusIcon, starXIcon, starsIcon, steeringWheelIcon, stepBackIcon, stepForwardIcon, stethoscopeIcon, stickerIcon, stickyNoteIcon, stickyNoteCheckIcon, stickyNoteMinusIcon, stickyNoteOffIcon, stickyNotePlusIcon, stickyNoteXIcon, stickyNotesIcon, stoneIcon, stopCircleIcon, storeIcon, stretchHorizontalIcon, stretchVerticalIcon, strikethroughIcon, strokeLineCapButtIcon, strokeLineCapRoundIcon, strokeLineCapSquareIcon, strokeLineJoinBevelIcon, strokeLineJoinMiterIcon, strokeLineJoinRoundIcon, strokeWidthIcon, subscriptIcon, subtitlesIcon, summaryIcon, sunIcon, sunDimIcon, sunMediumIcon, sunMoonIcon, sunSnowIcon, sunriseIcon, sunsetIcon, superscriptIcon, swatchBookIcon, swissFrancIcon, switchCameraIcon, swordIcon, swordsIcon, syringeIcon, tableIcon, table2Icon, tableCellsMergeIcon, tableCellsSplitIcon, tableColumnsSplitIcon, tableConfigIcon, tableDictionaryIcon, tableOfContentsIcon, tablePropertiesIcon, tableRowsSplitIcon, tableTennisIcon, tabletIcon, tabletSmartphoneIcon, tabletsIcon, tagIcon, tagPlusIcon, tagXIcon, tagsIcon, tally1Icon, tally2Icon, tally3Icon, tally4Icon, tally5Icon, tangentIcon, targetIcon, telescopeIcon, tennisBallIcon, tentIcon, tentTreeIcon, terminalIcon, terminalSquareIcon, testTubeIcon, testTube2Icon, testTubeDiagonalIcon, testTubesIcon, textIcon, textAlignCenterIcon, textAlignEndIcon, textAlignJustifyIcon, textAlignJustifyCenterIcon, textAlignJustifyEndIcon, textAlignJustifyStartIcon, textAlignStartIcon, textCursorIcon, textCursorInputIcon, textInitialIcon, textPenIcon, textQuoteIcon, textSearchIcon, textSelectIcon, textSelectionIcon, textWrapIcon, theaterIcon, thermometerIcon, thermometerSnowflakeIcon, thermometerSunIcon, thumbsDownIcon, thumbsUpIcon, ticTacToeIcon, ticketIcon, ticketCheckIcon, ticketMinusIcon, ticketPercentIcon, ticketPlusIcon, ticketSlashIcon, ticketXIcon, ticketsIcon, ticketsPlaneIcon, timelineIcon, timerIcon, timerOffIcon, timerResetIcon, toggleLeftIcon, toggleRightIcon, toiletIcon, tombstoneIcon, toolCaseIcon, toolboxIcon, toothbrushIcon, toothbrushSparklesIcon, tornadoIcon, torusIcon, touchpadIcon, touchpadOffIcon, towelRackIcon, towerControlIcon, toyBrickIcon, tractorIcon, trafficConeIcon, trailerIcon, trainIcon, trainFrontIcon, trainFrontTunnelIcon, trainHighSpeedIcon, trainTrackIcon, tramFrontIcon, transgenderIcon, trashIcon, trash2Icon, trashLeafIcon, trashOffIcon, treeDeciduousIcon, treePalmIcon, treePineIcon, treesIcon, trendingDownIcon, trendingUpIcon, trendingUpDownIcon, triangleIcon, triangleAlertIcon, triangleDashedIcon, triangleExclamationPointIcon, triangleRightIcon, trianglesCenterlineDashedHorizontalIcon, trianglesCenterlineDashedVerticalIcon, trophyIcon, trowelIcon, truckIcon, truckElectricIcon, tubeLotionIcon, turkishLiraIcon, turntableIcon, turtleIcon, tvIcon, tv2Icon, tvMinimalIcon, tvMinimalPlayIcon, typeIcon, typeOutlineIcon, umbrellaIcon, umbrellaOffIcon, underlineIcon, undoIcon, undo2Icon, undoDotIcon, unfoldHorizontalIcon, unfoldVerticalIcon, ungroupIcon, universityIcon, unlinkIcon, unlink2Icon, unlockIcon, unlockKeyholeIcon, unplugIcon, uploadIcon, uploadCloudIcon, usbIcon, usbCPortIcon, userIcon, user2Icon, userCheckIcon, userCheck2Icon, userCircleIcon, userCircle2Icon, userCogIcon, userCog2Icon, userExclamationPointIcon, userGroupIcon, userKeyIcon, userLockIcon, userMinusIcon, userMinus2Icon, userPenIcon, userPlusIcon, userPlus2Icon, userQuestionMarkIcon, userRoundIcon, userRoundArrowLeftIcon, userRoundCheckIcon, userRoundClockIcon, userRoundCogIcon, userRoundExclamationPointIcon, userRoundGroupIcon, userRoundKeyIcon, userRoundMinusIcon, userRoundPenIcon, userRoundPlusIcon, userRoundQuestionMarkIcon, userRoundSearchIcon, userRoundShieldIcon, userRoundStarIcon, userRoundStethoscopeIcon, userRoundXIcon, userSearchIcon, userShieldIcon, userSquareIcon, userSquare2Icon, userStarIcon, userXIcon, userX2Icon, usersIcon, users2Icon, usersCollaborationIcon, usersRoundIcon, usersRoundCollaborationIcon, utensilsIcon, utensilsCrossedIcon, utilityPoleIcon, vanIcon, variableIcon, vaultIcon, vectorPolygonIcon, vectorSquareIcon, veganIcon, venetianMaskIcon, venusIcon, venusAndMarsIcon, verifiedIcon, vibrateIcon, vibrateOffIcon, videoIcon, videoOffIcon, videotapeIcon, viewIcon, virusIcon, virusOffIcon, voicemailIcon, volcanoIcon, volleyballIcon, volumeIcon, volume1Icon, volume2Icon, volumeOffIcon, volumeXIcon, voteIcon, walletIcon, wallet2Icon, walletCardsIcon, walletMinimalIcon, wallpaperIcon, wandIcon, wand2Icon, wandSparklesIcon, wardrobeIcon, warehouseIcon, warehouseWavesIcon, washingMachineIcon, watchIcon, wavesIcon, wavesArrowDownIcon, wavesArrowUpIcon, wavesHorizontalIcon, wavesLadderIcon, wavesVerticalIcon, waypointsIcon, webcamIcon, webcamOffIcon, webhookIcon, webhookOffIcon, weightIcon, weightTildeIcon, wheatIcon, wheatOffIcon, whistleIcon, wholeWordIcon, wifiIcon, wifiCogIcon, wifiHighIcon, wifiLockIcon, wifiLowIcon, wifiOffIcon, wifiPenIcon, wifiSyncIcon, wifiZeroIcon, windIcon, windArrowDownIcon, windArrowUpIcon, wineIcon, wineOffIcon, workflowIcon, wormIcon, wrapTextIcon, wrenchIcon, wrenchOffIcon, xIcon, xCircleIcon, xLineTopIcon, xOctagonIcon, xSquareIcon, zapIcon, zapOffIcon, zodiacAquariusIcon, zodiacAriesIcon, zodiacCancerIcon, zodiacCapricornIcon, zodiacGeminiIcon, zodiacLeoIcon, zodiacLibraIcon, zodiacOphiuchusIcon, zodiacPiscesIcon, zodiacSagittariusIcon, zodiacScorpioIcon, zodiacTaurusIcon, zodiacVirgoIcon, zoomInIcon, zoomOutIcon
 
 -}
 
@@ -53,11 +53,11 @@ aLargeSmallIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 16 2.536-7.328a1.02 1.02 1 0 1 1.928 0L22 16" ] [], S.path [ SA.d "M15.697 14h5.606" ] [], S.path [ SA.d "m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16" ] [], S.path [ SA.d "M3.304 13h6.392" ] [] ]
 
 
-{-| accessibility
+{-| person-wheelchair-mobility
 -}
 accessibilityIcon : List (S.Attribute msg) -> H.Html msg
 accessibilityIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "16", SA.cy "4", SA.r "1" ] [], S.path [ SA.d "m18 19 1-7-6 1" ] [], S.path [ SA.d "m5 8 3-3 5.5 3-2.36 3.5" ] [], S.path [ SA.d "M4.24 14.5a5 5 0 0 0 6.88 6" ] [], S.path [ SA.d "M13.76 17.5a5 5 0 0 0-6.88-6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.76 17.5a5 5 0 0 0-6.88-6" ] [], S.path [ SA.d "M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13" ] [], S.path [ SA.d "M4.24 14.5a5 5 0 0 0 6.88 6" ] [], S.path [ SA.d "m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5" ] [], S.circle [ SA.cx "16", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
 
 
 {-| activity
@@ -162,7 +162,7 @@ alarmSmokeIcon options =
 -}
 albumIcon : List (S.Attribute msg) -> H.Html msg
 albumIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 3v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 3v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| circle-exclamation-point
@@ -414,7 +414,7 @@ angleIcon options =
 -}
 angryIcon : List (S.Attribute msg) -> H.Html msg
 angryIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 12v-1.584" ] [], S.path [ SA.d "M17 10a5 5 0 00-3 1" ] [], S.path [ SA.d "M7 10a5 5 0 013 1" ] [], S.path [ SA.d "M9 12v-1.584" ] [], S.path [ SA.d "M9 17a5 5 0 016.001 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 12v-1.584" ] [], S.path [ SA.d "M17 10a5 5 0 0 0-3 1" ] [], S.path [ SA.d "M7 10a5 5 0 0 1 3 1" ] [], S.path [ SA.d "M9 12v-1.584" ] [], S.path [ SA.d "M9 17a5 5 0 0 1 6.001 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| face-expressionless
@@ -449,7 +449,7 @@ apertureIcon options =
 -}
 appWindowIcon : List (S.Attribute msg) -> H.Html msg
 appWindowIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.x "2", SA.y "4", SA.width "20", SA.height "16", SA.rx "2" ] [], S.path [ SA.d "M10 4v4" ] [], S.path [ SA.d "M2 8h20" ] [], S.path [ SA.d "M6 4v4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.x "2", SA.y "4", SA.width "20", SA.height "16", SA.rx "2" ] [], S.path [ SA.d "M14 4v4" ] [], S.path [ SA.d "M18 4v4" ] [], S.path [ SA.d "M2 8h20" ] [] ]
 
 
 {-| app-window-mac
@@ -459,11 +459,53 @@ appWindowMacIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "20", SA.height "16", SA.x "2", SA.y "4", SA.rx "2" ] [], S.path [ SA.d "M6 8h.01" ] [], S.path [ SA.d "M10 8h.01" ] [], S.path [ SA.d "M14 8h.01" ] [] ]
 
 
+{-| app-window-mac-minus
+-}
+appWindowMacMinusIcon : List (S.Attribute msg) -> H.Html msg
+appWindowMacMinusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 8h.01" ] [], S.path [ SA.d "M13.354 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M6 8h.01" ] [] ]
+
+
+{-| app-window-mac-plus
+-}
+appWindowMacPlusIcon : List (S.Attribute msg) -> H.Html msg
+appWindowMacPlusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 8h.01" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M19 14v6" ] [], S.path [ SA.d "M22 11V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9" ] [], S.path [ SA.d "M6 8h.01" ] [] ]
+
+
+{-| app-window-mac-x
+-}
+appWindowMacXIcon : List (S.Attribute msg) -> H.Html msg
+appWindowMacXIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 8h.01" ] [], S.path [ SA.d "M12.5 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4.5" ] [], S.path [ SA.d "m16.5 14.5 5 5" ] [], S.path [ SA.d "m21.5 14.5-5 5" ] [], S.path [ SA.d "M6 8h.01" ] [] ]
+
+
+{-| app-window-minus
+-}
+appWindowMinusIcon : List (S.Attribute msg) -> H.Html msg
+appWindowMinusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.354 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v7" ] [], S.path [ SA.d "M14 4v4" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M18 4v4" ] [], S.path [ SA.d "M22 8H2" ] [] ]
+
+
+{-| app-window-plus
+-}
+appWindowPlusIcon : List (S.Attribute msg) -> H.Html msg
+appWindowPlusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 4v4" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M18 4v4" ] [], S.path [ SA.d "M19 14v6" ] [], S.path [ SA.d "M2 8h20" ] [], S.path [ SA.d "M22 11V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9" ] [] ]
+
+
+{-| app-window-x
+-}
+appWindowXIcon : List (S.Attribute msg) -> H.Html msg
+appWindowXIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4.5" ] [], S.path [ SA.d "M14 4v4" ] [], S.path [ SA.d "m16.5 14.5 5 5" ] [], S.path [ SA.d "M18 4v4" ] [], S.path [ SA.d "M2 8h20" ] [], S.path [ SA.d "m21.5 14.5-5 5" ] [] ]
+
+
 {-| apple
 -}
 appleIcon : List (S.Attribute msg) -> H.Html msg
 appleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6.528V3a1 1 0 0 1 1-1h0" ] [], S.path [ SA.d "M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6.528V3a1 1 0 0 1 1-1" ] [], S.path [ SA.d "M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21" ] [] ]
 
 
 {-| archive
@@ -477,21 +519,21 @@ archiveIcon options =
 -}
 archiveArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 archiveArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "20", SA.height "5", SA.x "2", SA.y "3", SA.rx "1" ] [], S.path [ SA.d "M4 8v11a2 2 0 0 0 2 2h.343" ] [], S.path [ SA.d "M20 8v11a2 2 0 0 1-2 2h-.343" ] [], S.path [ SA.d "m9 18 3 3 3-3" ] [], S.path [ SA.d "M12 12v9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8" ] [], S.path [ SA.d "M20 8v11a2 2 0 0 1-2 2h-.343" ] [], S.path [ SA.d "M4 8v11a2 2 0 0 0 2 2h.343" ] [], S.path [ SA.d "m9 18 3 3 3-3" ] [], S.rect [ SA.x "2", SA.y "3", SA.width "20", SA.height "5", SA.rx "1" ] [] ]
 
 
 {-| archive-arrow-up
 -}
 archiveArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 archiveArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "20", SA.height "5", SA.x "2", SA.y "3", SA.rx "1" ] [], S.path [ SA.d "M4 8v11a2 2 0 0 0 2 2h2" ] [], S.path [ SA.d "M20 8v11a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "m9 15 3-3 3 3" ] [], S.path [ SA.d "M12 12v9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8" ] [], S.path [ SA.d "M20 8v11a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M4 8v11a2 2 0 0 0 2 2h2" ] [], S.path [ SA.d "m9 16 3-3 3 3" ] [], S.rect [ SA.x "2", SA.y "3", SA.width "20", SA.height "5", SA.rx "1" ] [] ]
 
 
 {-| archive-arrow-up
 -}
 archiveRestoreIcon : List (S.Attribute msg) -> H.Html msg
 archiveRestoreIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "20", SA.height "5", SA.x "2", SA.y "3", SA.rx "1" ] [], S.path [ SA.d "M4 8v11a2 2 0 0 0 2 2h2" ] [], S.path [ SA.d "M20 8v11a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "m9 15 3-3 3 3" ] [], S.path [ SA.d "M12 12v9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8" ] [], S.path [ SA.d "M20 8v11a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M4 8v11a2 2 0 0 0 2 2h2" ] [], S.path [ SA.d "m9 16 3-3 3 3" ] [], S.rect [ SA.x "2", SA.y "3", SA.width "20", SA.height "5", SA.rx "1" ] [] ]
 
 
 {-| archive-x
@@ -634,14 +676,14 @@ arrowDownLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 7 7 17" ] [], S.path [ SA.d "M17 17H7V7" ] [] ]
 
 
-{-| circle-arrow-out-down-left
+{-| circle-arrow-down-left-exit
 -}
 arrowDownLeftFromCircleIcon : List (S.Attribute msg) -> H.Html msg
 arrowDownLeftFromCircleIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12a10 10 0 1 1 10 10" ] [], S.path [ SA.d "m2 22 10-10" ] [], S.path [ SA.d "M8 22H2v-6" ] [] ]
 
 
-{-| square-arrow-out-down-left
+{-| square-arrow-down-left-exit
 -}
 arrowDownLeftFromSquareIcon : List (S.Attribute msg) -> H.Html msg
 arrowDownLeftFromSquareIcon options =
@@ -669,14 +711,14 @@ arrowDownRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m7 7 10 10" ] [], S.path [ SA.d "M17 7v10H7" ] [] ]
 
 
-{-| circle-arrow-out-down-right
+{-| circle-arrow-down-right-exit
 -}
 arrowDownRightFromCircleIcon : List (S.Attribute msg) -> H.Html msg
 arrowDownRightFromCircleIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22a10 10 0 1 1 10-10" ] [], S.path [ SA.d "M22 22 12 12" ] [], S.path [ SA.d "M22 16v6h-6" ] [] ]
 
 
-{-| square-arrow-out-down-right
+{-| square-arrow-down-right-exit
 -}
 arrowDownRightFromSquareIcon : List (S.Attribute msg) -> H.Html msg
 arrowDownRightFromSquareIcon options =
@@ -893,14 +935,14 @@ arrowUpLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 17V7h10" ] [], S.path [ SA.d "M17 17 7 7" ] [] ]
 
 
-{-| circle-arrow-out-up-left
+{-| circle-arrow-up-left-exit
 -}
 arrowUpLeftFromCircleIcon : List (S.Attribute msg) -> H.Html msg
 arrowUpLeftFromCircleIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 8V2h6" ] [], S.path [ SA.d "m2 2 10 10" ] [], S.path [ SA.d "M12 2A10 10 0 1 1 2 12" ] [] ]
 
 
-{-| square-arrow-out-up-left
+{-| square-arrow-up-left-exit
 -}
 arrowUpLeftFromSquareIcon : List (S.Attribute msg) -> H.Html msg
 arrowUpLeftFromSquareIcon options =
@@ -928,14 +970,14 @@ arrowUpRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 7h10v10" ] [], S.path [ SA.d "M7 17 17 7" ] [] ]
 
 
-{-| circle-arrow-out-up-right
+{-| circle-arrow-up-right-exit
 -}
 arrowUpRightFromCircleIcon : List (S.Attribute msg) -> H.Html msg
 arrowUpRightFromCircleIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12A10 10 0 1 1 12 2" ] [], S.path [ SA.d "M22 2 12 12" ] [], S.path [ SA.d "M16 2h6v6" ] [] ]
 
 
-{-| square-arrow-out-up-right
+{-| square-arrow-up-right-exit
 -}
 arrowUpRightFromSquareIcon : List (S.Attribute msg) -> H.Html msg
 arrowUpRightFromSquareIcon options =
@@ -984,6 +1026,62 @@ arrowUpZaIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m3 8 4-4 4 4" ] [], S.path [ SA.d "M7 4v16" ] [], S.path [ SA.d "M15 4h5l-5 6h5" ] [], S.path [ SA.d "M15 20v-3.5a2.5 2.5 0 0 1 5 0V20" ] [], S.path [ SA.d "M20 18h-5" ] [] ]
 
 
+{-| arrows-from-axis-dashed-horizontal
+-}
+arrowsFromAxisDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsFromAxisDashedHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M12 16v6" ] [], S.path [ SA.d "M12 2v6" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "m9 19 3 3 3-3" ] [], S.path [ SA.d "m9 5 3-3 3 3" ] [] ]
+
+
+{-| arrows-from-axis-dashed-vertical
+-}
+arrowsFromAxisDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsFromAxisDashedVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10V8" ] [], S.path [ SA.d "M12 16v-2" ] [], S.path [ SA.d "M12 22v-2" ] [], S.path [ SA.d "M12 4V2" ] [], S.path [ SA.d "m19 15 3-3-3-3" ] [], S.path [ SA.d "M22 12h-6" ] [], S.path [ SA.d "m5 15-3-3 3-3" ] [], S.path [ SA.d "M8 12H2" ] [] ]
+
+
+{-| arrows-from-axis-horizontal
+-}
+arrowsFromAxisHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsFromAxisHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 16v6" ] [], S.path [ SA.d "M12 2v6" ] [], S.path [ SA.d "m15 19-3 3-3-3" ] [], S.path [ SA.d "m15 5-3-3-3 3" ] [], S.path [ SA.d "M22 12H2" ] [] ]
+
+
+{-| arrows-from-axis-vertical
+-}
+arrowsFromAxisVerticalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsFromAxisVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22V2" ] [], S.path [ SA.d "m19 15 3-3-3-3" ] [], S.path [ SA.d "M22 12h-6" ] [], S.path [ SA.d "m5 15-3-3 3-3" ] [], S.path [ SA.d "M8 12H2" ] [] ]
+
+
+{-| arrows-to-axis-dashed-horizontal
+-}
+arrowsToAxisDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsToAxisDashedHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M12 22v-6" ] [], S.path [ SA.d "M12 8V2" ] [], S.path [ SA.d "m15 19-3-3-3 3" ] [], S.path [ SA.d "m15 5-3 3-3-3" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [] ]
+
+
+{-| arrows-to-axis-dashed-vertical
+-}
+arrowsToAxisDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsToAxisDashedVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10V8" ] [], S.path [ SA.d "M12 16v-2" ] [], S.path [ SA.d "M12 22v-2" ] [], S.path [ SA.d "M12 4V2" ] [], S.path [ SA.d "M16 12h6" ] [], S.path [ SA.d "m19 15-3-3 3-3" ] [], S.path [ SA.d "M2 12h6" ] [], S.path [ SA.d "m5 15 3-3-3-3" ] [] ]
+
+
+{-| arrows-to-axis-horizontal
+-}
+arrowsToAxisHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsToAxisHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-6" ] [], S.path [ SA.d "M12 8V2" ] [], S.path [ SA.d "m15 19-3-3-3 3" ] [], S.path [ SA.d "m15 5-3 3-3-3" ] [], S.path [ SA.d "M22 12H2" ] [] ]
+
+
+{-| arrows-to-axis-vertical
+-}
+arrowsToAxisVerticalIcon : List (S.Attribute msg) -> H.Html msg
+arrowsToAxisVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22V2" ] [], S.path [ SA.d "M16 12h6" ] [], S.path [ SA.d "m19 15-3-3 3-3" ] [], S.path [ SA.d "M2 12h6" ] [], S.path [ SA.d "m5 15 3-3-3-3" ] [] ]
+
+
 {-| arrows-up-from-line
 -}
 arrowsUpFromLineIcon : List (S.Attribute msg) -> H.Html msg
@@ -1005,6 +1103,13 @@ asteriskSquareIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M12 8v8" ] [], S.path [ SA.d "m8.5 14 7-4" ] [], S.path [ SA.d "m8.5 10 7 4" ] [] ]
 
 
+{-| asterism
+-}
+asterismIcon : List (S.Attribute msg) -> H.Html msg
+asterismIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v8" ] [], S.path [ SA.d "m14.5 15 7 4" ] [], S.path [ SA.d "m14.5 19 7-4" ] [], S.path [ SA.d "M18 13v8" ] [], S.path [ SA.d "m2.5 15 7 4" ] [], S.path [ SA.d "m2.5 19 7-4" ] [], S.path [ SA.d "M6 13v8" ] [], S.path [ SA.d "m8.5 4 7 4" ] [], S.path [ SA.d "m8.5 8 7-4" ] [] ]
+
+
 {-| astroid
 -}
 astroidIcon : List (S.Attribute msg) -> H.Html msg
@@ -1023,7 +1128,7 @@ atSignIcon options =
 -}
 atomIcon : List (S.Attribute msg) -> H.Html msg
 atomIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "1" ] [], S.path [ SA.d "M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z" ] [], S.path [ SA.d "M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "1" ] [], S.path [ SA.d "M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5" ] [], S.path [ SA.d "M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5" ] [] ]
 
 
 {-| audio-lines
@@ -1058,7 +1163,7 @@ audioWaveformIcon options =
 -}
 avocadoIcon : List (S.Attribute msg) -> H.Html msg
 avocadoIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.465 3.464a5 5 0 017.07 0 5 5 0 010 7.072c-1.204 1.203-2.38 2.89-2.614 4.577A8 8 0 118.886 6.08c1.687-.235 3.375-1.41 4.579-2.615" ] [], S.circle [ SA.cx "10", SA.cy "14", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.465 3.464a5 5 0 0 1 7.07 0 5 5 0 0 1 0 7.072c-1.204 1.203-2.38 2.89-2.614 4.577A8 8 0 1 1 8.886 6.08c1.687-.235 3.375-1.41 4.579-2.615" ] [], S.circle [ SA.cx "10", SA.cy "14", SA.r "3" ] [] ]
 
 
 {-| award
@@ -1093,7 +1198,7 @@ axis3dIcon options =
 -}
 azerbaijaniManatIcon : List (S.Attribute msg) -> H.Html msg
 azerbaijaniManatIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 4v16" ] [], S.path [ SA.d "M18 20v-8a6 6 0 00-12 0v8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 4v16" ] [], S.path [ SA.d "M18 20v-8a6 6 0 0 0-12 0v8" ] [] ]
 
 
 {-| baby
@@ -1121,126 +1226,126 @@ baconIcon options =
 -}
 badgeIcon : List (S.Attribute msg) -> H.Html msg
 badgeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [] ]
 
 
 {-| badge-exclamation-point
 -}
 badgeAlertIcon : List (S.Attribute msg) -> H.Html msg
 badgeAlertIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "8", SA.y2 "12" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "16", SA.y2 "16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "8", SA.y2 "12" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "16", SA.y2 "16" ] [] ]
 
 
 {-| badge-cent
 -}
 badgeCentIcon : List (S.Attribute msg) -> H.Html msg
 badgeCentIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M12 7v10" ] [], S.path [ SA.d "M15.4 10a4 4 0 1 0 0 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M12 7v10" ] [], S.path [ SA.d "M15.4 10a4 4 0 1 0 0 4" ] [] ]
 
 
 {-| badge-check
 -}
 badgeCheckIcon : List (S.Attribute msg) -> H.Html msg
 badgeCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [] ]
 
 
 {-| badge-dollar-sign
 -}
 badgeDollarSignIcon : List (S.Attribute msg) -> H.Html msg
 badgeDollarSignIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" ] [], S.path [ SA.d "M12 18V6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" ] [], S.path [ SA.d "M12 18V6" ] [] ]
 
 
 {-| badge-euro
 -}
 badgeEuroIcon : List (S.Attribute msg) -> H.Html msg
 badgeEuroIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M7 12h5" ] [], S.path [ SA.d "M15 9.4a4 4 0 1 0 0 5.2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M7 12h5" ] [], S.path [ SA.d "M15 9.4a4 4 0 1 0 0 5.2" ] [] ]
 
 
 {-| badge-exclamation-point
 -}
 badgeExclamationPointIcon : List (S.Attribute msg) -> H.Html msg
 badgeExclamationPointIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "8", SA.y2 "12" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "16", SA.y2 "16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "8", SA.y2 "12" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "16", SA.y2 "16" ] [] ]
 
 
 {-| badge-question-mark
 -}
 badgeHelpIcon : List (S.Attribute msg) -> H.Html msg
 badgeHelpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "17", SA.y2 "17" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| badge-indian-rupee
 -}
 badgeIndianRupeeIcon : List (S.Attribute msg) -> H.Html msg
 badgeIndianRupeeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M8 8h8" ] [], S.path [ SA.d "M8 12h8" ] [], S.path [ SA.d "m13 17-5-1h1a4 4 0 0 0 0-8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M8 8h8" ] [], S.path [ SA.d "M8 12h8" ] [], S.path [ SA.d "m13 17-5-1h1a4 4 0 0 0 0-8" ] [] ]
 
 
 {-| badge-info
 -}
 badgeInfoIcon : List (S.Attribute msg) -> H.Html msg
 badgeInfoIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "16", SA.y2 "12" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "8", SA.y2 "8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "16", SA.y2 "12" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "8", SA.y2 "8" ] [] ]
 
 
 {-| badge-japanese-yen
 -}
 badgeJapaneseYenIcon : List (S.Attribute msg) -> H.Html msg
 badgeJapaneseYenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "m9 8 3 3v7" ] [], S.path [ SA.d "m12 11 3-3" ] [], S.path [ SA.d "M9 12h6" ] [], S.path [ SA.d "M9 16h6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "m9 8 3 3v7" ] [], S.path [ SA.d "m12 11 3-3" ] [], S.path [ SA.d "M9 12h6" ] [], S.path [ SA.d "M9 16h6" ] [] ]
 
 
 {-| badge-minus
 -}
 badgeMinusIcon : List (S.Attribute msg) -> H.Html msg
 badgeMinusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.line [ SA.x1 "8", SA.x2 "16", SA.y1 "12", SA.y2 "12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.line [ SA.x1 "8", SA.x2 "16", SA.y1 "12", SA.y2 "12" ] [] ]
 
 
 {-| badge-percent
 -}
 badgePercentIcon : List (S.Attribute msg) -> H.Html msg
 badgePercentIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "m15 9-6 6" ] [], S.path [ SA.d "M9 9h.01" ] [], S.path [ SA.d "M15 15h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "m15 9-6 6" ] [], S.path [ SA.d "M9 9h.01" ] [], S.path [ SA.d "M15 15h.01" ] [] ]
 
 
 {-| badge-plus
 -}
 badgePlusIcon : List (S.Attribute msg) -> H.Html msg
 badgePlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "8", SA.y2 "16" ] [], S.line [ SA.x1 "8", SA.x2 "16", SA.y1 "12", SA.y2 "12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.line [ SA.x1 "12", SA.x2 "12", SA.y1 "8", SA.y2 "16" ] [], S.line [ SA.x1 "8", SA.x2 "16", SA.y1 "12", SA.y2 "12" ] [] ]
 
 
 {-| badge-pound-sterling
 -}
 badgePoundSterlingIcon : List (S.Attribute msg) -> H.Html msg
 badgePoundSterlingIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M8 12h4" ] [], S.path [ SA.d "M10 16V9.5a2.5 2.5 0 0 1 5 0" ] [], S.path [ SA.d "M8 16h7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M8 12h4" ] [], S.path [ SA.d "M10 16V9.5a2.5 2.5 0 0 1 5 0" ] [], S.path [ SA.d "M8 16h7" ] [] ]
 
 
 {-| badge-question-mark
 -}
 badgeQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
 badgeQuestionMarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" ] [], S.line [ SA.x1 "12", SA.x2 "12.01", SA.y1 "17", SA.y2 "17" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| badge-russian-ruble
 -}
 badgeRussianRubleIcon : List (S.Attribute msg) -> H.Html msg
 badgeRussianRubleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M9 16h5" ] [], S.path [ SA.d "M9 12h5a2 2 0 1 0 0-4h-3v9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M9 16h5" ] [], S.path [ SA.d "M9 12h5a2 2 0 1 0 0-4h-3v9" ] [] ]
 
 
 {-| badge-swiss-franc
 -}
 badgeSwissFrancIcon : List (S.Attribute msg) -> H.Html msg
 badgeSwissFrancIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "M11 17V8h4" ] [], S.path [ SA.d "M11 12h3" ] [], S.path [ SA.d "M9 16h4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "M11 17V8h4" ] [], S.path [ SA.d "M11 12h3" ] [], S.path [ SA.d "M9 16h4" ] [] ]
 
 
 {-| badge-turkish-lira
@@ -1254,7 +1359,7 @@ badgeTurkishLiraIcon options =
 -}
 badgeXIcon : List (S.Attribute msg) -> H.Html msg
 badgeXIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.line [ SA.x1 "15", SA.x2 "9", SA.y1 "9", SA.y2 "15" ] [], S.line [ SA.x1 "9", SA.x2 "15", SA.y1 "9", SA.y2 "15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.line [ SA.x1 "15", SA.x2 "9", SA.y1 "9", SA.y2 "15" ] [], S.line [ SA.x1 "9", SA.x2 "15", SA.y1 "9", SA.y2 "15" ] [] ]
 
 
 {-| baggage-claim
@@ -1262,6 +1367,13 @@ badgeXIcon options =
 baggageClaimIcon : List (S.Attribute msg) -> H.Html msg
 baggageClaimIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 18H6a2 2 0 0 1-2-2V7a2 2 0 0 0-2-2" ] [], S.path [ SA.d "M17 14V4a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v10" ] [], S.rect [ SA.width "13", SA.height "8", SA.x "8", SA.y "6", SA.rx "1" ] [], S.circle [ SA.cx "18", SA.cy "20", SA.r "2" ] [], S.circle [ SA.cx "9", SA.cy "20", SA.r "2" ] [] ]
+
+
+{-| balcony
+-}
+balconyIcon : List (S.Attribute msg) -> H.Html msg
+balconyIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8v14" ] [], S.path [ SA.d "M16 15v7" ] [], S.path [ SA.d "M18 15V8A6 6 0 0 0 6 8h12" ] [], S.path [ SA.d "M20 15v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5" ] [], S.path [ SA.d "M3 15h18" ] [], S.path [ SA.d "M6 8v7" ] [], S.path [ SA.d "M8 15v7" ] [] ]
 
 
 {-| ball-wave
@@ -1289,7 +1401,7 @@ banIcon options =
 -}
 bananaIcon : List (S.Attribute msg) -> H.Html msg
 bananaIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 13c3.5-2 8-2 10 2a5.5 5.5 0 0 1 8 5" ] [], S.path [ SA.d "M5.15 17.89c5.52-1.52 8.65-6.89 7-12C11.55 4 11.5 2 13 2c3.22 0 5 5.5 5 8 0 6.5-4.2 12-10.49 12C5.11 22 2 22 2 20c0-1.5 1.14-1.55 3.15-2.11Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 13c3.5-2 8-2 10 2a5.5 5.5 0 0 1 8 5" ] [], S.path [ SA.d "M5.15 17.89c5.52-1.52 8.65-6.89 7-12C11.55 4 11.5 2 13 2c3.22 0 5 5.5 5 8 0 6.5-4.2 12-10.49 12C5.11 22 2 22 2 20c0-1.5 1.14-1.55 3.15-2.11" ] [] ]
 
 
 {-| bandage
@@ -1401,7 +1513,14 @@ barcodeIcon options =
 -}
 barrelIcon : List (S.Attribute msg) -> H.Html msg
 barrelIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.5 2a34.5 34.5 0 000 20" ] [], S.path [ SA.d "M13.5 2a34.5 34.5 0 010 20" ] [], S.path [ SA.d "M4.67 17h14.67" ] [], S.path [ SA.d "M4.67 7h14.67" ] [], S.path [ SA.d "M6.23 3.06a19 19 0 000 17.88A2 2 0 008 22h8a2 2 0 001.77-1.06 19 19 0 000-17.88A2 2 0 0016 2H8a2 2 0 00-1.77 1.06" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.5 2a34.5 34.5 0 0 0 0 20" ] [], S.path [ SA.d "M13.5 2a34.5 34.5 0 0 1 0 20" ] [], S.path [ SA.d "M4.67 17h14.67" ] [], S.path [ SA.d "M4.67 7h14.67" ] [], S.path [ SA.d "M6.23 3.06a19 19 0 0 0 0 17.88A2 2 0 0 0 8 22h8a2 2 0 0 0 1.77-1.06 19 19 0 0 0 0-17.88A2 2 0 0 0 16 2H8a2 2 0 0 0-1.77 1.06" ] [] ]
+
+
+{-| baseball
+-}
+baseballIcon : List (S.Attribute msg) -> H.Html msg
+baseballIcon options =
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M2 12A10 10 0 0 0 12 2" ] [], S.path [ SA.d "M22 12a10 10 0 0 0-10 10" ] [], S.path [ SA.d "m11.5 8.5-2-2" ] [], S.path [ SA.d "m14.5 17.5-2-2" ] [], S.path [ SA.d "m17.5 14.5-2-2" ] [], S.path [ SA.d "m8.5 11.5-2-2" ] [] ]
 
 
 {-| baseline
@@ -1409,6 +1528,13 @@ barrelIcon options =
 baselineIcon : List (S.Attribute msg) -> H.Html msg
 baselineIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20h16" ] [], S.path [ SA.d "m6 16 6-12 6 12" ] [], S.path [ SA.d "M8 12h8" ] [] ]
+
+
+{-| basketball
+-}
+basketballIcon : List (S.Attribute msg) -> H.Html msg
+basketballIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 4.9 5 19.1" ] [], S.path [ SA.d "M2 12A10 10 0 0 0 12 2" ] [], S.path [ SA.d "M22 12a10 10 0 0 0-10 10" ] [], S.path [ SA.d "m5 4.9 14 14.2" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| bath
@@ -1422,7 +1548,7 @@ bathIcon options =
 -}
 batteryIcon : List (S.Attribute msg) -> H.Html msg
 batteryIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M 22 14 L 22 10" ] [], S.rect [ SA.x "2", SA.y "6", SA.width "16", SA.height "12", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 14v-4" ] [], S.rect [ SA.x "2", SA.y "6", SA.width "16", SA.height "12", SA.rx "2" ] [] ]
 
 
 {-| battery-charging
@@ -1436,7 +1562,7 @@ batteryChargingIcon options =
 -}
 batteryExclamationPointIcon : List (S.Attribute msg) -> H.Html msg
 batteryExclamationPointIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 17h.01" ] [], S.path [ SA.d "M10 7v6" ] [], S.path [ SA.d "M14 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M22 14v-4" ] [], S.path [ SA.d "M6 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 16h.01" ] [], S.path [ SA.d "M10 8v4" ] [], S.path [ SA.d "M14 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M22 14v-4" ] [], S.path [ SA.d "M6 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2" ] [] ]
 
 
 {-| battery-full
@@ -1471,7 +1597,14 @@ batteryPlusIcon options =
 -}
 batteryWarningIcon : List (S.Attribute msg) -> H.Html msg
 batteryWarningIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 17h.01" ] [], S.path [ SA.d "M10 7v6" ] [], S.path [ SA.d "M14 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M22 14v-4" ] [], S.path [ SA.d "M6 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 16h.01" ] [], S.path [ SA.d "M10 8v4" ] [], S.path [ SA.d "M14 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M22 14v-4" ] [], S.path [ SA.d "M6 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2" ] [] ]
+
+
+{-| beach-ball
+-}
+beachBallIcon : List (S.Attribute msg) -> H.Html msg
+beachBallIcon options =
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M19.07 4.93A10 4 135 0 0 4.93 19.07 10 4 135 0 0 19.07 4.93" ] [] ]
 
 
 {-| beaker
@@ -1485,14 +1618,14 @@ beakerIcon options =
 -}
 beanIcon : List (S.Attribute msg) -> H.Html msg
 beanIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.165 6.598C9.954 7.478 9.64 8.36 9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402Z" ] [], S.path [ SA.d "M5.341 10.62a4 4 0 1 0 5.279-5.28" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.165 6.598C9.954 7.478 9.64 8.36 9 9s-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402" ] [], S.path [ SA.d "M5.341 10.62a4 4 0 1 0 5.279-5.28" ] [] ]
 
 
 {-| bean-off
 -}
 beanOffIcon : List (S.Attribute msg) -> H.Html msg
 beanOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22a13.96 13.96 0 0 0 9.9-4.1" ] [], S.path [ SA.d "M10.75 5.093A6 6 0 0 1 22 8c0 2.411-.61 4.68-1.683 6.66" ] [], S.path [ SA.d "M5.341 10.62a4 4 0 0 0 6.487 1.208M10.62 5.341a4.015 4.015 0 0 1 2.039 2.04" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 9c-.64.64-1.521.954-2.402 1.165A6 6 0 0 0 8 22a13.96 13.96 0 0 0 9.9-4.1" ] [], S.path [ SA.d "M10.75 5.093A6 6 0 0 1 22 8c0 2.411-.61 4.68-1.683 6.66" ] [], S.path [ SA.d "M5.341 10.62a4 4 0 0 0 6.487 1.208M10.62 5.341a4 4 0 0 1 2.039 2.04" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
 
 
 {-| bed
@@ -1534,21 +1667,21 @@ beefOffIcon options =
 -}
 beerIcon : List (S.Attribute msg) -> H.Html msg
 beerIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 11h1a3 3 0 0 1 0 6h-1" ] [], S.path [ SA.d "M9 12v6" ] [], S.path [ SA.d "M13 12v6" ] [], S.path [ SA.d "M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z" ] [], S.path [ SA.d "M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 11h1a3 3 0 0 1 0 6h-1" ] [], S.path [ SA.d "M9 12v6" ] [], S.path [ SA.d "M13 12v6" ] [], S.path [ SA.d "M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5" ] [], S.path [ SA.d "M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8" ] [] ]
 
 
 {-| beer-off
 -}
 beerOffIcon : List (S.Attribute msg) -> H.Html msg
 beerOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 13v5" ] [], S.path [ SA.d "M17 11.47V8" ] [], S.path [ SA.d "M17 11h1a3 3 0 0 1 2.745 4.211" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3" ] [], S.path [ SA.d "M7.536 7.535C6.766 7.649 6.154 8 5.5 8a2.5 2.5 0 0 1-1.768-4.268" ] [], S.path [ SA.d "M8.727 3.204C9.306 2.767 9.885 2 11 2c1.56 0 2 1.5 3 1.5s1.72-.5 2.5-.5a1 1 0 1 1 0 5c-.78 0-1.5-.5-2.5-.5a3.149 3.149 0 0 0-.842.12" ] [], S.path [ SA.d "M9 14.6V18" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 13v5" ] [], S.path [ SA.d "M17 11.47V8" ] [], S.path [ SA.d "M17 11h1a3 3 0 0 1 2.745 4.211" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-3" ] [], S.path [ SA.d "M7.536 7.535C6.766 7.649 6.154 8 5.5 8a2.5 2.5 0 0 1-1.768-4.268" ] [], S.path [ SA.d "M8.727 3.204C9.306 2.767 9.885 2 11 2c1.56 0 2 1.5 3 1.5s1.72-.5 2.5-.5a1 1 0 1 1 0 5c-.78 0-1.5-.5-2.5-.5a3.2 3.2 0 0 0-.842.12" ] [], S.path [ SA.d "M9 14.6V18" ] [] ]
 
 
 {-| belarusian-ruble
 -}
 belarusianRubleIcon : List (S.Attribute msg) -> H.Html msg
 belarusianRubleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 16 L13 16" ] [], S.path [ SA.d "M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 16h10" ] [], S.path [ SA.d "M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7" ] [] ]
 
 
 {-| bell
@@ -1562,7 +1695,7 @@ bellIcon options =
 -}
 bellCheckIcon : List (S.Attribute msg) -> H.Html msg
 bellCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.268 21a2 2 0 0 0 3.464 0" ] [], S.path [ SA.d "m15 8 2 2 4-4" ] [], S.path [ SA.d "M16.8607 4.4824A6 6 0 0 0 6 8C6 12.499 4.589 13.956 3.262 15.326" ] [], S.path [ SA.d "M3.262 15.326A1 1 0 0 0 4 17H20A1 1 0 0 0 20.74 15.327C20.209 14.779 19.665 14.218 19.203 13.454" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.268 21a2 2 0 0 0 3.464 0" ] [], S.path [ SA.d "m15 8 2 2 4-4" ] [], S.path [ SA.d "M16.86 4.482A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" ] [], S.path [ SA.d "M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673c-.531-.548-1.075-1.109-1.537-1.873" ] [] ]
 
 
 {-| bell-dot
@@ -1656,11 +1789,18 @@ bicepsFlexedIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.409 13.017A5 5 0 0 1 22 15c0 3.866-4 7-9 7-4.077 0-8.153-.82-10.371-2.462-.426-.316-.631-.832-.62-1.362C2.118 12.723 2.627 2 10 2a3 3 0 0 1 3 3 2 2 0 0 1-2 2c-1.105 0-1.64-.444-2-1" ] [], S.path [ SA.d "M15 14a5 5 0 0 0-7.584 2" ] [], S.path [ SA.d "M9.964 6.825C8.019 7.977 9.5 13 8 15" ] [] ]
 
 
-{-| bike
+{-| big-wave
+-}
+bigWaveIcon : List (S.Attribute msg) -> H.Html msg
+bigWaveIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 14c.6.5 1.2 1 2.5 1 .633 0 1.106-.128 1.5-.32" ] [], S.path [ SA.d "M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [], S.path [ SA.d "M2 7.383C4.583 5.313 6.397 3 10 3c1.984 0 3.63 1.083 3.946 2.504.06.27-.17.496-.446.496a1 1 0 1 0 0 9c3 0 3-2 6-2 1.3 0 1.9.5 2.5 1" ] [] ]
+
+
+{-| person-cycling
 -}
 bikeIcon : List (S.Attribute msg) -> H.Html msg
 bikeIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "18.5", SA.cy "17.5", SA.r "3.5" ] [], S.circle [ SA.cx "5.5", SA.cy "17.5", SA.r "3.5" ] [], S.circle [ SA.cx "15", SA.cy "5", SA.r "1" ] [], S.path [ SA.d "M12 17.5V14l-3-3 4-3 2 3h2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17.5v-2.672a2 2 0 0 0-.586-1.414l-2.006-2.006a.5.5 0 0 1 .053-.754l3.116-2.337a.5.5 0 0 1 .716.123l1.113 1.67a2 2 0 0 0 1.664.89H17" ] [], S.circle [ SA.cx "16", SA.cy "5", SA.r "1", SA.fill "currentColor" ] [], S.circle [ SA.cx "18.5", SA.cy "17.5", SA.r "3.5" ] [], S.circle [ SA.cx "5.5", SA.cy "17.5", SA.r "3.5" ] [] ]
 
 
 {-| binary
@@ -1674,14 +1814,14 @@ binaryIcon options =
 -}
 binocularsIcon : List (S.Attribute msg) -> H.Html msg
 binocularsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10h4" ] [], S.path [ SA.d "M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z" ] [], S.path [ SA.d "M 22 16 L 2 16" ] [], S.path [ SA.d "M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10h4" ] [], S.path [ SA.d "M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z" ] [], S.path [ SA.d "M22 16H2" ] [], S.path [ SA.d "M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3" ] [] ]
 
 
 {-| biohazard
 -}
 biohazardIcon : List (S.Attribute msg) -> H.Html msg
 biohazardIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "11.9", SA.r "2" ] [], S.path [ SA.d "M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6" ] [], S.path [ SA.d "m8.9 10.1 1.4.8" ] [], S.path [ SA.d "M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5" ] [], S.path [ SA.d "m15.1 10.1-1.4.8" ] [], S.path [ SA.d "M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2" ] [], S.path [ SA.d "M12 13.9v1.6" ] [], S.path [ SA.d "M13.5 5.4c-1-.2-2-.2-3 0" ] [], S.path [ SA.d "M17 16.4c.7-.7 1.2-1.6 1.5-2.5" ] [], S.path [ SA.d "M5.5 13.9c.3.9.8 1.8 1.5 2.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "11.9", SA.r "2" ] [], S.path [ SA.d "M6.7 3.4c-.9 2.5 0 5.2 2.2 6.7C6.5 9 3.7 9.6 2 11.6" ] [], S.path [ SA.d "m8.9 10.1 1.4.8" ] [], S.path [ SA.d "M17.3 3.4c.9 2.5 0 5.2-2.2 6.7 2.4-1.2 5.2-.6 6.9 1.5" ] [], S.path [ SA.d "m15.1 10.1-1.4.8" ] [], S.path [ SA.d "M16.7 20.8c-2.6-.4-4.6-2.6-4.7-5.3-.2 2.6-2.1 4.8-4.7 5.2" ] [], S.path [ SA.d "M12 13.9v1.6" ] [], S.path [ SA.d "M13.5 5.4q-1.5-.3-3 0" ] [], S.path [ SA.d "M17 16.4c.7-.7 1.2-1.6 1.5-2.5" ] [], S.path [ SA.d "M5.5 13.9c.3.9.8 1.8 1.5 2.5" ] [] ]
 
 
 {-| bird
@@ -1765,14 +1905,14 @@ bluetoothSearchingIcon options =
 -}
 boldIcon : List (S.Attribute msg) -> H.Html msg
 boldIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h9a4 4 0 010 8H7a1 1 0 01-1-1V5a1 1 0 011-1h7a4 4 0 010 8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8" ] [] ]
 
 
 {-| bolt
 -}
 boltIcon : List (S.Attribute msg) -> H.Html msg
 boltIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "4" ] [] ]
 
 
 {-| bomb
@@ -1828,7 +1968,7 @@ bookAudioIcon options =
 -}
 bookBookmarkIcon : List (S.Attribute msg) -> H.Html msg
 bookBookmarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834A.25.25 0 0016 9.751V2" ] [], S.path [ SA.d "M4 19.5v-15A2.5 2.5 0 016.5 2H19a1 1 0 011 1v18a1 1 0 01-1 1H6.5a1 1 0 010-5H20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" ] [], S.path [ SA.d "M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" ] [] ]
 
 
 {-| book-check
@@ -1905,7 +2045,7 @@ bookLockIcon options =
 -}
 bookMarkedIcon : List (S.Attribute msg) -> H.Html msg
 bookMarkedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834A.25.25 0 0016 9.751V2" ] [], S.path [ SA.d "M4 19.5v-15A2.5 2.5 0 016.5 2H19a1 1 0 011 1v18a1 1 0 01-1 1H6.5a1 1 0 010-5H20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" ] [], S.path [ SA.d "M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" ] [] ]
 
 
 {-| book-minus
@@ -1919,21 +2059,21 @@ bookMinusIcon options =
 -}
 bookOpenIcon : List (S.Attribute msg) -> H.Html msg
 bookOpenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5v16" ] [], S.path [ SA.d "M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5v16" ] [], S.path [ SA.d "M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" ] [] ]
 
 
 {-| book-open-check
 -}
 bookOpenCheckIcon : List (S.Attribute msg) -> H.Html msg
 bookOpenCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5v16" ] [], S.path [ SA.d "m16 12 2 2 4-4" ] [], S.path [ SA.d "M22 6V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2h4.001A2 2 0 0022 17v-1.344" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5v16" ] [], S.path [ SA.d "m16 12 2 2 4-4" ] [], S.path [ SA.d "M22 6V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2h4.001A2 2 0 0 0 22 17v-1.344" ] [] ]
 
 
 {-| book-open-text
 -}
 bookOpenTextIcon : List (S.Attribute msg) -> H.Html msg
 bookOpenTextIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5v16" ] [], S.path [ SA.d "M16 13h2" ] [], S.path [ SA.d "M16 9h2" ] [], S.path [ SA.d "M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" ] [], S.path [ SA.d "M6 13h2" ] [], S.path [ SA.d "M6 9h2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5v16" ] [], S.path [ SA.d "M16 13h2" ] [], S.path [ SA.d "M16 9h2" ] [], S.path [ SA.d "M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" ] [], S.path [ SA.d "M6 13h2" ] [], S.path [ SA.d "M6 9h2" ] [] ]
 
 
 {-| book-plus
@@ -2055,6 +2195,13 @@ botIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8V4H8" ] [], S.rect [ SA.width "16", SA.height "12", SA.x "4", SA.y "8", SA.rx "2" ] [], S.path [ SA.d "M2 14h2" ] [], S.path [ SA.d "M20 14h2" ] [], S.path [ SA.d "M15 13v2" ] [], S.path [ SA.d "M9 13v2" ] [] ]
 
 
+{-| bot-check
+-}
+botCheckIcon : List (S.Attribute msg) -> H.Html msg
+botCheckIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8V4H8" ] [], S.path [ SA.d "M15 13v2" ] [], S.path [ SA.d "m16 19 2 2 4-4" ] [], S.path [ SA.d "M2 14h2" ] [], S.path [ SA.d "M20 13.5V10a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h6" ] [], S.path [ SA.d "M9 13v2" ] [] ]
+
+
 {-| bot-message-square
 -}
 botMessageSquareIcon : List (S.Attribute msg) -> H.Html msg
@@ -2062,11 +2209,32 @@ botMessageSquareIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6V2H8" ] [], S.path [ SA.d "M15 11v2" ] [], S.path [ SA.d "M2 12h2" ] [], S.path [ SA.d "M20 12h2" ] [], S.path [ SA.d "M20 16a2 2 0 0 1-2 2H8.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 4 20.286V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z" ] [], S.path [ SA.d "M9 11v2" ] [] ]
 
 
+{-| bot-minus
+-}
+botMinusIcon : List (S.Attribute msg) -> H.Html msg
+botMinusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8V4H8" ] [], S.path [ SA.d "M15 13v2" ] [], S.path [ SA.d "M2 14h2" ] [], S.path [ SA.d "M20 15v-5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h6" ] [], S.path [ SA.d "M22 19h-6" ] [], S.path [ SA.d "M9 13v2" ] [] ]
+
+
 {-| bot-off
 -}
 botOffIcon : List (S.Attribute msg) -> H.Html msg
 botOffIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.67 8H18a2 2 0 0 1 2 2v4.33" ] [], S.path [ SA.d "M2 14h2" ] [], S.path [ SA.d "M20 14h2" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M8 8H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 1.414-.586" ] [], S.path [ SA.d "M9 13v2" ] [], S.path [ SA.d "M9.67 4H12v2.33" ] [] ]
+
+
+{-| bot-plus
+-}
+botPlusIcon : List (S.Attribute msg) -> H.Html msg
+botPlusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8V4H8" ] [], S.path [ SA.d "M15 13v2" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M2 14h2" ] [], S.path [ SA.d "M20 12v-2a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h6" ] [], S.path [ SA.d "M22 19h-6" ] [], S.path [ SA.d "M9 13v2" ] [] ]
+
+
+{-| bot-x
+-}
+botXIcon : List (S.Attribute msg) -> H.Html msg
+botXIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8V4H8" ] [], S.path [ SA.d "M15 13v1.5" ] [], S.path [ SA.d "m18 17 4 4" ] [], S.path [ SA.d "M2 14h2" ] [], S.path [ SA.d "M20 13.5V10a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8" ] [], S.path [ SA.d "m22 17-4 4" ] [], S.path [ SA.d "M9 13v2" ] [] ]
 
 
 {-| bottle-wine
@@ -2083,11 +2251,32 @@ bowArrowIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 3h4v4" ] [], S.path [ SA.d "M18.575 11.082a13 13 0 0 1 1.048 9.027 1.17 1.17 0 0 1-1.914.597L14 17" ] [], S.path [ SA.d "M7 10 3.29 6.29a1.17 1.17 0 0 1 .6-1.91 13 13 0 0 1 9.03 1.05" ] [], S.path [ SA.d "M7 14a1.7 1.7 0 0 0-1.207.5l-2.646 2.646A.5.5 0 0 0 3.5 18H5a1 1 0 0 1 1 1v1.5a.5.5 0 0 0 .854.354L9.5 18.207A1.7 1.7 0 0 0 10 17v-2a1 1 0 0 0-1-1z" ] [], S.path [ SA.d "M9.707 14.293 21 3" ] [] ]
 
 
+{-| bowl-chopsticks
+-}
+bowlChopsticksIcon : List (S.Attribute msg) -> H.Html msg
+bowlChopsticksIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14 12 4-9" ] [], S.path [ SA.d "m22 5-4 7" ] [], S.path [ SA.d "M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z" ] [], S.path [ SA.d "M5 11.95a3.5 3.5 0 1 1 5 0" ] [], S.path [ SA.d "M7 21h10" ] [] ]
+
+
+{-| bowling
+-}
+bowlingIcon : List (S.Attribute msg) -> H.Html msg
+bowlingIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 14h.01" ] [], S.path [ SA.d "M11.09 6.07a8 8 0 1 0 .32 15.81" ] [], S.path [ SA.d "M15 5c0 1.5 1 2 1 4s-2 4-2 7c0 3.057 1.11 4.945 1.633 5.666a.85.85 0 0 0 .696.334h3.257a.85.85 0 0 0 .68-.315C20.812 20.98 22 19.084 22 16c0-3-2-5-2-7s1-2.5 1-4a3 3 0 0 0-6 0" ] [], S.path [ SA.d "M16 9h4" ] [], S.path [ SA.d "M6 13h.01" ] [], S.path [ SA.d "M9 10h.01" ] [] ]
+
+
 {-| box
 -}
 boxIcon : List (S.Attribute msg) -> H.Html msg
 boxIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" ] [], S.path [ SA.d "m3.3 7 8.7 5 8.7-5" ] [], S.path [ SA.d "M12 22V12" ] [] ]
+
+
+{-| box-dashed
+-}
+boxDashedIcon : List (S.Attribute msg) -> H.Html msg
+boxDashedIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12v3" ] [], S.path [ SA.d "M12 22v-3" ] [], S.path [ SA.d "m18.268 18.732 1.732-1a2 2 0 0 0 1-1.733V14" ] [], S.path [ SA.d "M20.7 7 18 8.552" ] [], S.path [ SA.d "M21 10V8a2 2 0 0 0-1-1.73l-1.732-1" ] [], S.path [ SA.d "M3 10V8a2 2 0 0 1 1-1.73l1.732-1" ] [], S.path [ SA.d "M3.3 7 6 8.552" ] [], S.path [ SA.d "m5.732 18.732-1.732-1A2 2 0 0 1 3 16v-2" ] [], S.path [ SA.d "m9.268 20.732 1.732 1a2 2 0 0 0 2-.002l1.732-.998" ] [], S.path [ SA.d "m9.268 3.27 1.732-1a2 2 0 0 1 2 0l1.732 1" ] [], S.path [ SA.d "m9.468 10.54 2.533 1.462 2.533-1.463" ] [] ]
 
 
 {-| square-dashed
@@ -2101,7 +2290,7 @@ boxSelectIcon options =
 -}
 boxesIcon : List (S.Attribute msg) -> H.Html msg
 boxesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z" ] [], S.path [ SA.d "m7 16.5-4.74-2.85" ] [], S.path [ SA.d "m7 16.5 5-3" ] [], S.path [ SA.d "M7 16.5v5.17" ] [], S.path [ SA.d "M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z" ] [], S.path [ SA.d "m17 16.5-5-3" ] [], S.path [ SA.d "m17 16.5 4.74-2.85" ] [], S.path [ SA.d "M17 16.5v5.17" ] [], S.path [ SA.d "M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z" ] [], S.path [ SA.d "M12 8 7.26 5.15" ] [], S.path [ SA.d "m12 8 4.74-2.85" ] [], S.path [ SA.d "M12 13.5V8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3z" ] [], S.path [ SA.d "m7 16.5-4.74-2.85" ] [], S.path [ SA.d "m7 16.5 5-3" ] [], S.path [ SA.d "M7 16.5v5.17" ] [], S.path [ SA.d "M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5z" ] [], S.path [ SA.d "m17 16.5-5-3" ] [], S.path [ SA.d "m17 16.5 4.74-2.85" ] [], S.path [ SA.d "M17 16.5v5.17" ] [], S.path [ SA.d "M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0z" ] [], S.path [ SA.d "M12 8 7.26 5.15" ] [], S.path [ SA.d "m12 8 4.74-2.85" ] [], S.path [ SA.d "M12 13.5V8" ] [] ]
 
 
 {-| boxes-linked
@@ -2111,11 +2300,25 @@ boxesLinkedIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 6h2a2 2 0 0 1 2 2v5" ] [], S.path [ SA.d "M14.21 15.202 18 17.4V22" ] [], S.path [ SA.d "M14.796 14.611A1.6 1.6 0 0 0 14 15.995v3.013a1.6 1.6 0 0 0 .797 1.384l2.4 1.392a1.6 1.6 0 0 0 1.606 0l2.4-1.392A1.6 1.6 0 0 0 22 19.008v-3.013a1.6 1.6 0 0 0-.796-1.384l-2.4-1.394a1.6 1.6 0 0 0-1.514-.051z" ] [], S.path [ SA.d "m18 17.4 3.79-2.198" ] [], S.path [ SA.d "M2.21 4.202 6 6.4V16a2 2 0 0 0 2 2h2" ] [], S.path [ SA.d "M2.796 3.611A1.6 1.6 0 0 0 2 4.995v3.013a1.6 1.6 0 0 0 .797 1.384l2.4 1.392a1.6 1.6 0 0 0 1.606 0l2.4-1.392A1.6 1.6 0 0 0 10 8.008V4.995a1.6 1.6 0 0 0-.796-1.384l-2.4-1.394a1.6 1.6 0 0 0-1.514-.052z" ] [], S.path [ SA.d "m6 6.4 3.79-2.198" ] [] ]
 
 
+{-| boxing-glove
+-}
+boxingGloveIcon : List (S.Attribute msg) -> H.Html msg
+boxingGloveIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17h3" ] [], S.path [ SA.d "M5 7a2 2 0 0 0-2 2v2.5a5.5 5.5 0 0 0 4.1 5.32c.501.132.9.554.9 1.072V20a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-2a1 1 0 0 1 .293-.707C20.293 16.293 21 14 21 12V7a5 5 0 0 0-5-5h-4a5 5 0 0 0-5 5z" ] [], S.path [ SA.d "M7 7v4" ] [] ]
+
+
 {-| braces
 -}
 bracesIcon : List (S.Attribute msg) -> H.Html msg
 bracesIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" ] [], S.path [ SA.d "M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" ] [] ]
+
+
+{-| braces-sigma
+-}
+bracesSigmaIcon : List (S.Attribute msg) -> H.Html msg
+bracesSigmaIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 9a1 1 0 0 0-.999-1H9.499a.5.5 0 0 0-.416.777l1.774 2.67a1 1 0 0 1 0 1.107l-1.774 2.67a.5.5 0 0 0 .416.776h4.602a.9.9 0 0 0 .9-.9" ] [], S.path [ SA.d "M17 21h1a2 2 0 0 0 2-2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" ] [], S.path [ SA.d "M7 3H6a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5a2 2 0 0 0 2 2h1" ] [] ]
 
 
 {-| brackets
@@ -2129,28 +2332,28 @@ bracketsIcon options =
 -}
 brainIcon : List (S.Attribute msg) -> H.Html msg
 brainIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18V5" ] [], S.path [ SA.d "M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4" ] [], S.path [ SA.d "M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294" ] [], S.path [ SA.d "M17.996 5.125a4 4 0 012.526 5.77" ] [], S.path [ SA.d "M18 18a4 4 0 002-7.465" ] [], S.path [ SA.d "M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517" ] [], S.path [ SA.d "M6 18a4 4 0 01-2-7.465" ] [], S.path [ SA.d "M6.004 5.125a4 4 0 00-2.526 5.77" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18V5" ] [], S.path [ SA.d "M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" ] [], S.path [ SA.d "M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" ] [], S.path [ SA.d "M17.996 5.125a4 4 0 0 1 2.526 5.77" ] [], S.path [ SA.d "M18 18a4 4 0 0 0 2-7.465" ] [], S.path [ SA.d "M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" ] [], S.path [ SA.d "M6 18a4 4 0 0 1-2-7.465" ] [], S.path [ SA.d "M6.004 5.125a4 4 0 0 0-2.526 5.77" ] [] ]
 
 
 {-| brain-circuit
 -}
 brainCircuitIcon : List (S.Attribute msg) -> H.Html msg
 brainCircuitIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13h4" ] [], S.path [ SA.d "M12 18h6a2 2 0 012 2v1" ] [], S.path [ SA.d "M12 8h8" ] [], S.path [ SA.d "M12 9a4.17 4.17 0 01-3 4" ] [], S.path [ SA.d "M16 8V5a2 2 0 012-2" ] [], S.path [ SA.d "M6 18a4 4 0 01-2-7.465" ] [], S.path [ SA.d "M6.004 5.125a4 4 0 00-2.526 5.77" ] [], S.path [ SA.d "M6.294 6.294A3 3 0 1112 5v13a4 4 0 11-7.967-.518" ] [], S.circle [ SA.cx "16", SA.cy "13", SA.r "0.5", SA.fill "currentColor" ] [], S.circle [ SA.cx "18", SA.cy "3", SA.r "0.5", SA.fill "currentColor" ] [], S.circle [ SA.cx "20", SA.cy "21", SA.r "0.5", SA.fill "currentColor" ] [], S.circle [ SA.cx "20", SA.cy "8", SA.r "0.5", SA.fill "currentColor" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13h4" ] [], S.path [ SA.d "M12 18h6a2 2 0 0 1 2 2v1" ] [], S.path [ SA.d "M12 8h8" ] [], S.path [ SA.d "M12 9a4.17 4.17 0 0 1-3 4" ] [], S.path [ SA.d "M16 8V5a2 2 0 0 1 2-2" ] [], S.path [ SA.d "M6 18a4 4 0 0 1-2-7.465" ] [], S.path [ SA.d "M6.004 5.125a4 4 0 0 0-2.526 5.77" ] [], S.path [ SA.d "M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" ] [], S.circle [ SA.cx "16", SA.cy "13", SA.r ".5", SA.fill "currentColor" ] [], S.circle [ SA.cx "18", SA.cy "3", SA.r ".5", SA.fill "currentColor" ] [], S.circle [ SA.cx "20", SA.cy "21", SA.r ".5", SA.fill "currentColor" ] [], S.circle [ SA.cx "20", SA.cy "8", SA.r ".5", SA.fill "currentColor" ] [] ]
 
 
 {-| brain-cog
 -}
 brainCogIcon : List (S.Attribute msg) -> H.Html msg
 brainCogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.852 14.772-.383.923" ] [], S.path [ SA.d "m10.852 9.228-.383-.923" ] [], S.path [ SA.d "m13.148 14.772.382.924" ] [], S.path [ SA.d "m13.53 8.305-.382.923" ] [], S.path [ SA.d "m14.772 10.852.923-.383" ] [], S.path [ SA.d "m14.772 13.148.923.383" ] [], S.path [ SA.d "M17.997 5.125a4 4 0 012.526 5.77" ] [], S.path [ SA.d "M18 18a4 4 0 002-7.464" ] [], S.path [ SA.d "M4.033 17.483A4 4 0 0011.46 20c.184-.31.896-.31 1.076 0a4 4 0 007.43-2.517" ] [], S.path [ SA.d "M6 18a4 4 0 01-2-7.464" ] [], S.path [ SA.d "M6.002 5.125a4 4 0 00-2.525 5.77" ] [], S.path [ SA.d "M6.293 6.294a3 3 0 01-.287-1.098l-.004-.07a3 3 0 015.968-.543c.05.02.057.01.059 0a3 3 0 015.968.542l-.004.071a3 3 0 01-.287 1.098" ] [], S.path [ SA.d "m9.228 10.852-.923-.383" ] [], S.path [ SA.d "m9.228 13.148-.923.383" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.852 14.772-.383.923" ] [], S.path [ SA.d "m10.852 9.228-.383-.923" ] [], S.path [ SA.d "m13.148 14.772.382.924" ] [], S.path [ SA.d "m13.53 8.305-.382.923" ] [], S.path [ SA.d "m14.772 10.852.923-.383" ] [], S.path [ SA.d "m14.772 13.148.923.383" ] [], S.path [ SA.d "M17.997 5.125a4 4 0 0 1 2.526 5.77" ] [], S.path [ SA.d "M18 18a4 4 0 0 0 2-7.464" ] [], S.path [ SA.d "M4.033 17.483A4 4 0 0 0 11.46 20c.184-.31.896-.31 1.076 0a4 4 0 0 0 7.43-2.517" ] [], S.path [ SA.d "M6 18a4 4 0 0 1-2-7.464" ] [], S.path [ SA.d "M6.002 5.125a4 4 0 0 0-2.525 5.77" ] [], S.path [ SA.d "M6.293 6.294a3 3 0 0 1-.287-1.098l-.004-.07a3 3 0 0 1 5.968-.543c.05.02.057.01.059 0a3 3 0 0 1 5.968.542l-.004.071a3 3 0 0 1-.287 1.098" ] [], S.path [ SA.d "m9.228 10.852-.923-.383" ] [], S.path [ SA.d "m9.228 13.148-.923.383" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "3" ] [] ]
 
 
 {-| brain-off
 -}
 brainOffIcon : List (S.Attribute msg) -> H.Html msg
 brainOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18v-6" ] [], S.path [ SA.d "M12 5v1.344" ] [], S.path [ SA.d "M17.707 6.293A3 3 0 1012 5a3 3 0 00-4.124-2.781" ] [], S.path [ SA.d "M17.997 5.125a4 4 0 012.526 5.77" ] [], S.path [ SA.d "M19.644 19.644A4 4 0 0112 18a4 4 0 11-7.967-.517" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20 10.536a4 4 0 011.533 5.34" ] [], S.path [ SA.d "M3.477 10.895a4 4 0 011.876-5.542" ] [], S.path [ SA.d "M6 18a4 4 0 01-2-7.464" ] [], S.path [ SA.d "M9 13a4.17 4.17 0 002.166-1.5 4 4 0 00.138-.196" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18v-6" ] [], S.path [ SA.d "M12 5v1.344" ] [], S.path [ SA.d "M17.707 6.293A3 3 0 1 0 12 5a3 3 0 0 0-4.124-2.781" ] [], S.path [ SA.d "M17.997 5.125a4 4 0 0 1 2.526 5.77" ] [], S.path [ SA.d "M19.644 19.644A4 4 0 0 1 12 18a4 4 0 1 1-7.967-.517" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20 10.536a4 4 0 0 1 1.533 5.34" ] [], S.path [ SA.d "M3.477 10.895a4 4 0 0 1 1.876-5.542" ] [], S.path [ SA.d "M6 18a4 4 0 0 1-2-7.464" ] [], S.path [ SA.d "M9 13a4.17 4.17 0 0 0 2.166-1.5 4 4 0 0 0 .138-.196" ] [] ]
 
 
 {-| brick-wall
@@ -2213,7 +2416,7 @@ briefcaseMedicalIcon options =
 -}
 briefcasePlusIcon : List (S.Attribute msg) -> H.Html msg
 briefcasePlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.354 20H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v3.354" ] [], S.path [ SA.d "M16 11.354V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v16" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M19 14v6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.354 20H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3.354" ] [], S.path [ SA.d "M16 11.354V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M19 14v6" ] [] ]
 
 
 {-| bring-to-front
@@ -2227,21 +2430,21 @@ bringToFrontIcon options =
 -}
 broccoliIcon : List (S.Attribute msg) -> H.Html msg
 broccoliIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 13a3 3 0 01-2.121-5.121" ] [], S.path [ SA.d "M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 016 22c-2 0-4-2-4-4a1 1 0 01.293-.707c1.911-1.911 3.823-3.578 5.347-5.441" ] [], S.path [ SA.d "M16.573 14.737A4 4 0 0114 11" ] [], S.path [ SA.d "M7.14 10.907a4 4 0 112.756-7.43A4 4 0 0116.7 4.48a2 2 0 012.82 2.82 4 4 0 011.002 6.805 4 4 0 11-7.51 1.59" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 13a3 3 0 0 1-2.121-5.121" ] [], S.path [ SA.d "M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 0 1 6 22c-2 0-4-2-4-4a1 1 0 0 1 .293-.707c1.911-1.911 3.823-3.578 5.347-5.441" ] [], S.path [ SA.d "M16.573 14.737A4 4 0 0 1 14 11" ] [], S.path [ SA.d "M7.14 10.907a4 4 0 1 1 2.756-7.43A4 4 0 0 1 16.7 4.48a2 2 0 0 1 2.82 2.82 4 4 0 0 1 1.002 6.805 4 4 0 1 1-7.51 1.59" ] [] ]
 
 
 {-| broom
 -}
 broomIcon : List (S.Attribute msg) -> H.Html msg
 broomIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.5 10.5 22 2" ] [], S.path [ SA.d "M14.734 13.841a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.421-.314l-7.657 4.461A1 1 0 002.3 15.3l6.403 6.403a1 1 0 001.571-.204z" ] [], S.path [ SA.d "m5 18 2-2" ] [], S.path [ SA.d "m7.699 10.7 5.602 5.601" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.5 10.5 22 2" ] [], S.path [ SA.d "M14.734 13.841a2 2 0 0 0-.314-2.42L12.58 9.58a2 2 0 0 0-2.421-.314l-7.657 4.461A1 1 0 0 0 2.3 15.3l6.403 6.403a1 1 0 0 0 1.571-.204z" ] [], S.path [ SA.d "m5 18 2-2" ] [], S.path [ SA.d "m7.699 10.7 5.602 5.601" ] [] ]
 
 
 {-| broom-sparkles
 -}
 broomSparklesIcon : List (S.Attribute msg) -> H.Html msg
 broomSparklesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 2v2" ] [], S.path [ SA.d "M12 3h-2" ] [], S.path [ SA.d "M13.5 10.5 22 2" ] [], S.path [ SA.d "M14.734 13.841a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.421-.314l-7.657 4.461A1 1 0 002.3 15.3l6.403 6.403a1 1 0 001.571-.204z" ] [], S.path [ SA.d "M20 15v4" ] [], S.path [ SA.d "M22 17h-4" ] [], S.path [ SA.d "M4 4v4" ] [], S.path [ SA.d "m5 18 2-2" ] [], S.path [ SA.d "M6 6H2" ] [], S.path [ SA.d "m7.699 10.7 5.602 5.601" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 2v2" ] [], S.path [ SA.d "M12 3h-2" ] [], S.path [ SA.d "M13.5 10.5 22 2" ] [], S.path [ SA.d "M14.734 13.841a2 2 0 0 0-.314-2.42L12.58 9.58a2 2 0 0 0-2.421-.314l-7.657 4.461A1 1 0 0 0 2.3 15.3l6.403 6.403a1 1 0 0 0 1.571-.204z" ] [], S.path [ SA.d "M20 15v4" ] [], S.path [ SA.d "M22 17h-4" ] [], S.path [ SA.d "M4 4v4" ] [], S.path [ SA.d "m5 18 2-2" ] [], S.path [ SA.d "M6 6H2" ] [], S.path [ SA.d "m7.699 10.7 5.602 5.601" ] [] ]
 
 
 {-| brush
@@ -2283,7 +2486,21 @@ bugOffIcon options =
 -}
 bugPlayIcon : List (S.Attribute msg) -> H.Html msg
 bugPlayIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 19.655A6 6 0 0 1 6 14v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 3.97" ] [], S.path [ SA.d "M14 15.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997a1 1 0 0 1-1.517-.86z" ] [], S.path [ SA.d "M14.12 3.88 16 2" ] [], S.path [ SA.d "M21 5a4 4 0 0 1-3.55 3.97" ] [], S.path [ SA.d "M3 21a4 4 0 0 1 3.81-4" ] [], S.path [ SA.d "M3 5a4 4 0 0 0 3.55 3.97" ] [], S.path [ SA.d "M6 13H2" ] [], S.path [ SA.d "m8 2 1.88 1.88" ] [], S.path [ SA.d "M9 7.13V6a3 3 0 1 1 6 0v1.13" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.12 3.88 16 2" ] [], S.path [ SA.d "M18 11.204V11a4 4 0 0 0-4-4h-4a4 4 0 0 0-4 4v3a6 6 0 0 0 6 6v-9" ] [], S.path [ SA.d "M21 5a4 4 0 0 1-3.55 3.97" ] [], S.path [ SA.d "M21.033 17.44a.65.65 0 0 1 0 1.12l-4.065 2.352a.65.65 0 0 1-.968-.56v-4.704a.65.65 0 0 1 .967-.56z" ] [], S.path [ SA.d "M3 21a4 4 0 0 1 3.81-4" ] [], S.path [ SA.d "M3 5a4 4 0 0 0 3.55 3.97" ] [], S.path [ SA.d "M6 13H2" ] [], S.path [ SA.d "m8 2 1.88 1.88" ] [], S.path [ SA.d "M9 7.13V6a3 3 0 0 1 6 0v1.13" ] [] ]
+
+
+{-| bug-stop
+-}
+bugStopIcon : List (S.Attribute msg) -> H.Html msg
+bugStopIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.12 3.88 16 2" ] [], S.path [ SA.d "M18 11a4 4 0 0 0-4-4h-4a4 4 0 0 0-4 4v3a6 6 0 0 0 6 6v-9" ] [], S.path [ SA.d "M21 5a4 4 0 0 1-3.55 3.97" ] [], S.path [ SA.d "M3 21a4 4 0 0 1 3.81-4" ] [], S.path [ SA.d "M3 5a4 4 0 0 0 3.55 3.97" ] [], S.path [ SA.d "M6 13H2" ] [], S.path [ SA.d "m8 2 1.88 1.88" ] [], S.path [ SA.d "M9 7.13V6a3 3 0 0 1 6 0v1.13" ] [], S.rect [ SA.x "16", SA.y "15", SA.width "6", SA.height "6", SA.rx "1" ] [] ]
+
+
+{-| bug-x
+-}
+bugXIcon : List (S.Attribute msg) -> H.Html msg
+bugXIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 11v9a6 6 0 0 1-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v1.537" ] [], S.path [ SA.d "M14.12 3.88 16 2" ] [], S.path [ SA.d "m16 21 5-5" ] [], S.path [ SA.d "m21 21-5-5" ] [], S.path [ SA.d "M21 5a4 4 0 0 1-3.55 3.97" ] [], S.path [ SA.d "M3 21a4 4 0 0 1 3.81-4" ] [], S.path [ SA.d "M3 5a4 4 0 0 0 3.55 3.97" ] [], S.path [ SA.d "M6 13H2" ] [], S.path [ SA.d "m8 2 1.88 1.88" ] [], S.path [ SA.d "M9 7.13V6a3 3 0 0 1 6 0v1.13" ] [] ]
 
 
 {-| building
@@ -2311,14 +2528,14 @@ buildingComplexIcon options =
 -}
 buildingComplexPlusIcon : List (S.Attribute msg) -> H.Html msg
 buildingComplexPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12h4" ] [], S.path [ SA.d "M10 21v-3a2 2 0 013.05-1.702" ] [], S.path [ SA.d "M10 8h4" ] [], S.path [ SA.d "M16 19h6" ] [], S.path [ SA.d "M18 7h2a2 2 0 012 2v4.355" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M6 10H4a2 2 0 00-2 2v7a2 2 0 002 2h8.535" ] [], S.path [ SA.d "M6 21V5a2 2 0 012-2h8a2 2 0 012 2v7.126" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12h4" ] [], S.path [ SA.d "M10 21v-3a2 2 0 0 1 3.05-1.702" ] [], S.path [ SA.d "M10 8h4" ] [], S.path [ SA.d "M16 19h6" ] [], S.path [ SA.d "M18 7h2a2 2 0 0 1 2 2v4.355" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8.535" ] [], S.path [ SA.d "M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v7.126" ] [] ]
 
 
 {-| bus
 -}
 busIcon : List (S.Attribute msg) -> H.Html msg
 busIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 6v6" ] [], S.path [ SA.d "M15 6v6" ] [], S.path [ SA.d "M2 12h19.6" ] [], S.path [ SA.d "M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3" ] [], S.circle [ SA.cx "7", SA.cy "18", SA.r "2" ] [], S.path [ SA.d "M9 18h5" ] [], S.circle [ SA.cx "16", SA.cy "18", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 6v6" ] [], S.path [ SA.d "M15 6v6" ] [], S.path [ SA.d "M2 12h19.6" ] [], S.path [ SA.d "M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2s-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3" ] [], S.circle [ SA.cx "7", SA.cy "18", SA.r "2" ] [], S.path [ SA.d "M9 18h5" ] [], S.circle [ SA.cx "16", SA.cy "18", SA.r "2" ] [] ]
 
 
 {-| bus-front
@@ -2381,28 +2598,28 @@ calendar1Icon options =
 -}
 calendarArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 calendarArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14 17 4 4 4-4" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M18 13v8" ] [], S.path [ SA.d "M21 10.354V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.343" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 18 3 3v-6" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m18 21 3-3" ] [], S.path [ SA.d "M21 12.343V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.37" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-arrow-left
 -}
 calendarArrowLeftIcon : List (S.Attribute msg) -> H.Html msg
 calendarArrowLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 9H3" ] [], S.path [ SA.d "M3 12.34V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-7.35" ] [], S.path [ SA.d "M3 18h6" ] [], S.path [ SA.d "m6 21-3-3 3-3" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 9H3" ] [], S.path [ SA.d "M3 12.34V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7.35" ] [], S.path [ SA.d "M3 18h6" ] [], S.path [ SA.d "m6 21-3-3 3-3" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-arrow-right
 -}
 calendarArrowRightIcon : List (S.Attribute msg) -> H.Html msg
 calendarArrowRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m18 21 3-3h-6" ] [], S.path [ SA.d "M21 12.34V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.35" ] [], S.path [ SA.d "m21 18-3-3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m18 21 3-3h-6" ] [], S.path [ SA.d "M21 12.34V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.35" ] [], S.path [ SA.d "m21 18-3-3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-arrow-up
 -}
 calendarArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 calendarArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14 17 4-4 4 4" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M18 21v-8" ] [], S.path [ SA.d "M21 10.343V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h9" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 18 3-3 3 3" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M18 21v-6" ] [], S.path [ SA.d "M21 12.343V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-check
@@ -2416,35 +2633,35 @@ calendarCheckIcon options =
 -}
 calendarCheck2Icon : List (S.Attribute msg) -> H.Html msg
 calendarCheck2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M 19 3 L 5 3" ] [], S.path [ SA.d "M 21 13 L 21 5" ] [], S.path [ SA.d "M 21 5 A2 2 0 0 0 19 3" ] [], S.path [ SA.d "M 3 19 A2 2 0 0 0 5 21" ] [], S.path [ SA.d "M 3 5 L 3 19" ] [], S.path [ SA.d "M 5 3 A2 2 0 0 0 3 5" ] [], S.path [ SA.d "m16 19 2 2 4-4" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M5 21 L12.5 21" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 3H5" ] [], S.path [ SA.d "M21 13V5" ] [], S.path [ SA.d "M21 5a2 2 0 0 0-2-2" ] [], S.path [ SA.d "M3 19a2 2 0 0 0 2 2" ] [], S.path [ SA.d "M3 5v14" ] [], S.path [ SA.d "M5 3a2 2 0 0 0-2 2" ] [], S.path [ SA.d "m16 19 2 2 4-4" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M5 21h7.5" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-chevrons-left
 -}
 calendarChevronsLeftIcon : List (S.Attribute msg) -> H.Html msg
 calendarChevronsLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 21-3-3 3-3" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 9H3" ] [], S.path [ SA.d "M3 11.5V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-4" ] [], S.path [ SA.d "m5 21-3-3 3-3" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 21-3-3 3-3" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 9H3" ] [], S.path [ SA.d "M3 11.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" ] [], S.path [ SA.d "m5 21-3-3 3-3" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-chevrons-right
 -}
 calendarChevronsRightIcon : List (S.Attribute msg) -> H.Html msg
 calendarChevronsRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m13 21 3-3-3-3" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m19 21 3-3-3-3" ] [], S.path [ SA.d "M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h4" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m13 21 3-3-3-3" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m19 21 3-3-3-3" ] [], S.path [ SA.d "M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-clock
 -}
 calendarClockIcon : List (S.Attribute msg) -> H.Html msg
 calendarClockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 14v2.2l1.6 1" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338" ] [], S.path [ SA.d "M3 9h5.859" ] [], S.path [ SA.d "M8 2v3" ] [], S.circle [ SA.cx "16", SA.cy "16", SA.r "6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M17 15.5v1.7l1 .625" ] [], S.path [ SA.d "M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" ] [], S.path [ SA.d "M3 9h9.873" ] [], S.path [ SA.d "M8 2v3" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "5" ] [] ]
 
 
 {-| calendar-cog
 -}
 calendarCogIcon : List (S.Attribute msg) -> H.Html msg
 calendarCogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.228 16.852-.923-.383" ] [], S.path [ SA.d "m15.228 19.148-.923.383" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m16.47 14.305.382.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.924-.383" ] [], S.path [ SA.d "m20.773 19.148.924.383" ] [], S.path [ SA.d "M21 10.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h5.5" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.228 16.852-.923-.383" ] [], S.path [ SA.d "m15.228 19.148-.923.383" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m16.47 14.305.382.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.924-.383" ] [], S.path [ SA.d "m20.773 19.148.924.383" ] [], S.path [ SA.d "M21 10.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5.5" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
 
 
 {-| calendar-days
@@ -2458,21 +2675,21 @@ calendarDaysIcon options =
 -}
 calendarFoldIcon : List (S.Attribute msg) -> H.Html msg
 calendarFoldIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 15V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h10v-5a1 1 0 011-1za2.4 2.4 0 01-.706 1.706l-3.588 3.588A2.4 2.4 0 0115 21" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 15V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10v-5a1 1 0 0 1 1-1za2.4 2.4 0 0 1-.706 1.706l-3.588 3.588A2.4 2.4 0 0 1 15 21" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-heart
 -}
 calendarHeartIcon : List (S.Attribute msg) -> H.Html msg
 calendarHeartIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.127 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.125" ] [], S.path [ SA.d "M14.62 17.8A2.25 2.25 0 1118 14.836a2.25 2.25 0 113.38 2.966l-2.626 2.856a.998.998 0 01-1.507 0z" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125" ] [], S.path [ SA.d "M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-minus
 -}
 calendarMinusIcon : List (S.Attribute msg) -> H.Html msg
 calendarMinusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 18h6" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 14V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 18h6" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 14V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-minus-2
@@ -2486,14 +2703,14 @@ calendarMinus2Icon options =
 -}
 calendarOffIcon : List (S.Attribute msg) -> H.Html msg
 calendarOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21 9h-5.5" ] [], S.path [ SA.d "M3 9h6" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 003 5v14a2 2 0 002 2h14a2 2 0 001.414-.586" ] [], S.path [ SA.d "M8.656 3H19a2 2 0 012 2v10.344" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21 9h-5.5" ] [], S.path [ SA.d "M3 9h6" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14a2 2 0 0 0 1.414-.586" ] [], S.path [ SA.d "M8.656 3H19a2 2 0 0 1 2 2v10.344" ] [] ]
 
 
 {-| calendar-plus
 -}
 calendarPlusIcon : List (S.Attribute msg) -> H.Html msg
 calendarPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 18h6" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M19 15v6" ] [], S.path [ SA.d "M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 18h6" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M19 15v6" ] [], S.path [ SA.d "M21 11.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8.3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-plus-2
@@ -2510,18 +2727,25 @@ calendarRangeIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [], S.path [ SA.d "M17 13h-6" ] [], S.path [ SA.d "M13 17H7" ] [], S.path [ SA.d "M7 13h.01" ] [], S.path [ SA.d "M17 17h.01" ] [] ]
 
 
+{-| calendar-rss
+-}
+calendarRssIcon : List (S.Attribute msg) -> H.Html msg
+calendarRssIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 13a8 8 0 0 1 8 8" ] [], S.path [ SA.d "M13 17a4 4 0 0 1 4 4" ] [], S.path [ SA.d "M13 21h.01" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 12.05V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+
+
 {-| calendar-search
 -}
 calendarSearchIcon : List (S.Attribute msg) -> H.Html msg
 calendarSearchIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25" ] [], S.path [ SA.d "m22 21-1.875-1.875" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [], S.circle [ SA.cx "18", SA.cy "17", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "M21 10.69V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7.25" ] [], S.path [ SA.d "m22 21-1.875-1.875" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [], S.circle [ SA.cx "18", SA.cy "17", SA.r "3" ] [] ]
 
 
 {-| calendar-sync
 -}
 calendarSyncIcon : List (S.Attribute msg) -> H.Html msg
 calendarSyncIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 10v4h4" ] [], S.path [ SA.d "m11 14 1.535-1.605a5 5 0 018 1.5" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m21 18-1.535 1.605a5 5 0 01-8-1.5" ] [], S.path [ SA.d "M21 22v-4h-4" ] [], S.path [ SA.d "M21 8.517V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.517" ] [], S.path [ SA.d "M3 9h4" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 10v4h4" ] [], S.path [ SA.d "m11 14 1.535-1.605a5 5 0 0 1 8 1.5" ] [], S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m21 18-1.535 1.605a5 5 0 0 1-8-1.5" ] [], S.path [ SA.d "M21 22v-4h-4" ] [], S.path [ SA.d "M21 8.517V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.517" ] [], S.path [ SA.d "M3 9h4" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendar-x
@@ -2535,7 +2759,7 @@ calendarXIcon options =
 -}
 calendarX2Icon : List (S.Attribute msg) -> H.Html msg
 calendarX2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m17 16 5 5" ] [], S.path [ SA.d "m17 21 5-5" ] [], S.path [ SA.d "M21 12V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v3" ] [], S.path [ SA.d "m17 16 5 5" ] [], S.path [ SA.d "m17 21 5-5" ] [], S.path [ SA.d "M21 12V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M8 2v3" ] [] ]
 
 
 {-| calendars
@@ -2543,6 +2767,20 @@ calendarX2Icon options =
 calendarsIcon : List (S.Attribute msg) -> H.Html msg
 calendarsIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M15.726 21.01A2 2 0 0 1 14 22H4a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2" ] [], S.path [ SA.d "M18 2v2" ] [], S.path [ SA.d "M2 13h2" ] [], S.path [ SA.d "M8 8h14" ] [], S.rect [ SA.x "8", SA.y "3", SA.width "14", SA.height "14", SA.rx "2" ] [] ]
+
+
+{-| camcorder
+-}
+camcorderIcon : List (S.Attribute msg) -> H.Html msg
+camcorderIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" ] [], S.path [ SA.d "M12 16h8a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-6.341" ] [], S.circle [ SA.cx "8", SA.cy "10", SA.r "2" ] [], S.circle [ SA.cx "8", SA.cy "10", SA.r "6" ] [] ]
+
+
+{-| camcorder-off
+-}
+camcorderOffIcon : List (S.Attribute msg) -> H.Html msg
+camcorderOffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10a2 2 0 1 1-2-2" ] [], S.path [ SA.d "M10.002 4.344A6 6 0 0 1 13.659 8H20a2 2 0 0 1 2 2v4a2 2 0 0 1-.767 1.575" ] [], S.path [ SA.d "M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" ] [], S.path [ SA.d "M12 16h4" ] [], S.path [ SA.d "M13.123 13.123a6 6 0 1 1-8.246-8.246" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
 
 
 {-| camera
@@ -2563,14 +2801,14 @@ cameraOffIcon options =
 -}
 canIcon : List (S.Attribute msg) -> H.Html msg
 canIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 10.5a9 2.5 0 01-18 0v8a9 2.5 0 0018 0z" ] [], S.path [ SA.d "M21 10.5A9 2.5 25.32 004.59 3.47 9 2.5 25.32 0021 10.5" ] [], S.path [ SA.d "M3 10.5a9 2.5 0 016.527-2.405" ] [], S.path [ SA.d "M9 16.858a31 31 0 006 0" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 10.5a9 2.5 0 0 1-18 0v8a9 2.5 0 0 0 18 0z" ] [], S.path [ SA.d "M21 10.5A9 2.5 25.32 0 0 4.59 3.47 9 2.5 25.32 0 0 21 10.5" ] [], S.path [ SA.d "M3 10.5a9 2.5 0 0 1 6.527-2.405" ] [], S.path [ SA.d "M9 16.858a31 31 0 0 0 6 0" ] [] ]
 
 
 {-| can-soda
 -}
 canSodaIcon : List (S.Attribute msg) -> H.Html msg
 canSodaIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 22 1.664-2.496a2 2 0 00.336-1.11V5.606a2 2 0 00-.336-1.11L17 2" ] [], S.path [ SA.d "M18 22H6" ] [], S.path [ SA.d "M18 2H6" ] [], S.path [ SA.d "M5 17h14" ] [], S.path [ SA.d "M5 7h14" ] [], S.path [ SA.d "m7 22-1.664-2.496A2 2 0 015 18.394V5.606a2 2 0 01.336-1.11L7 2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 22 1.664-2.496a2 2 0 0 0 .336-1.11V5.606a2 2 0 0 0-.336-1.11L17 2" ] [], S.path [ SA.d "M18 22H6" ] [], S.path [ SA.d "M18 2H6" ] [], S.path [ SA.d "M5 17h14" ] [], S.path [ SA.d "M5 7h14" ] [], S.path [ SA.d "m7 22-1.664-2.496A2 2 0 0 1 5 18.394V5.606a2 2 0 0 1 .336-1.11L7 2" ] [] ]
 
 
 {-| chart-candlestick
@@ -2615,11 +2853,18 @@ cannabisOffIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-4c1.5 1.5 3.5 3 6 3 0-1.5-.5-3.5-2-5" ] [], S.path [ SA.d "M13.988 8.327C13.902 6.054 13.365 3.82 12 2a9.3 9.3 0 0 0-1.445 2.9" ] [], S.path [ SA.d "M17.375 11.725C18.882 10.53 21 7.841 21 6c-2.324 0-5.08 1.296-6.662 2.684" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21.024 15.378A15 15 0 0 0 22 15c-.426-1.279-2.67-2.557-4.25-2.907" ] [], S.path [ SA.d "M6.995 6.992C5.714 6.4 4.29 6 3 6c0 2 2.5 5 4 6-1.5 0-4.5 1.5-5 3 3.5 1.5 6 1 6 1-1.5 1.5-2 3.5-2 5 2.5 0 4.5-1.5 6-3" ] [] ]
 
 
+{-| cap
+-}
+capIcon : List (S.Attribute msg) -> H.Html msg
+capIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.04 4.017a12 12 0 0 0-2.631 11.101" ] [], S.path [ SA.d "M5 16c3.298 0 6-3 10-3a8 8 0 0 1 6.81 3.799 1.33 1.33 0 0 1 .19.701.5.5 0 0 1-.5.5c-.732.001-2.04-1.004-3.5-1-3.005.008-5.197 2.982-8 3-2.761 0-5-1.79-5-4-1.5 0-2.543-.664-2.713-1.3A8.5 8.5 0 1 1 19 12.5a8.6 8.6 0 0 1-.131 1.496" ] [] ]
+
+
 {-| captions
 -}
 captionsIcon : List (S.Attribute msg) -> H.Html msg
 captionsIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "14", SA.x "3", SA.y "5", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M7 15h4M15 15h2M7 11h2M13 11h4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "14", SA.x "3", SA.y "5", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M7 15h4m4 0h2M7 11h2m4 0h4" ] [] ]
 
 
 {-| captions-off
@@ -2671,6 +2916,62 @@ cardSimIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v4" ] [], S.path [ SA.d "M14.172 2a2 2 0 0 1 1.414.586l3.828 3.828A2 2 0 0 1 20 7.828V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" ] [], S.path [ SA.d "M8 14h8" ] [], S.rect [ SA.x "8", SA.y "10", SA.width "8", SA.height "8", SA.rx "2" ] [] ]
 
 
+{-| carets-from-axis-dashed-horizontal
+-}
+caretsFromAxisDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+caretsFromAxisDashedHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M7.298 17.712A1 1 0 0 1 8 16h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z" ] [], S.path [ SA.d "M7.298 6.288A1 1 0 0 0 8 8h8a1 1 0 0 0 .703-1.712l-3.991-3.99a1 1 0 0 0-1.424-.001z" ] [] ]
+
+
+{-| carets-from-axis-dashed-vertical
+-}
+caretsFromAxisDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
+caretsFromAxisDashedVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M17.712 16.703A1 1 0 0 1 15.999 16V8a1 1 0 0 1 1.713-.703l3.99 3.991a1 1 0 0 1 .001 1.424z" ] [], S.path [ SA.d "M6.288 16.703A1 1 0 0 0 8.001 16V8a1 1 0 0 0-1.713-.703l-3.99 3.991a1 1 0 0 0-.001 1.424z" ] [] ]
+
+
+{-| carets-from-axis-horizontal
+-}
+caretsFromAxisHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+caretsFromAxisHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.703 6.288A1 1 0 0 1 16 8H8a1 1 0 0 1-.703-1.712l3.991-3.99a1 1 0 0 1 1.425-.001z" ] [], S.path [ SA.d "M22 12H2" ] [], S.path [ SA.d "M7.298 17.712A1 1 0 0 1 8 16h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z" ] [] ]
+
+
+{-| carets-from-axis-vertical
+-}
+caretsFromAxisVerticalIcon : List (S.Attribute msg) -> H.Html msg
+caretsFromAxisVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "M17.712 16.703A1 1 0 0 1 15.999 16V8a1 1 0 0 1 1.713-.703l3.99 3.991a1 1 0 0 1 .001 1.424z" ] [], S.path [ SA.d "M6.288 16.703A1 1 0 0 0 8.001 16V8a1 1 0 0 0-1.713-.703l-3.99 3.991a1 1 0 0 0-.001 1.424z" ] [] ]
+
+
+{-| carets-to-axis-dashed-horizontal
+-}
+caretsToAxisDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+caretsToAxisDashedHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M7.298 20.288A1 1 0 0 0 8 22h8a1 1 0 0 0 .703-1.712l-3.991-3.99a1 1 0 0 0-1.424-.001z" ] [], S.path [ SA.d "M7.298 3.712A1 1 0 0 1 8 2h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z" ] [] ]
+
+
+{-| carets-to-axis-dashed-vertical
+-}
+caretsToAxisDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
+caretsToAxisDashedVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M20.288 16.703A1 1 0 0 0 22 16V8a1 1 0 0 0-1.712-.703l-3.99 3.991a1 1 0 0 0-.001 1.424z" ] [], S.path [ SA.d "M3.712 16.703A1 1 0 0 1 2 16V8a1 1 0 0 1 1.712-.703l3.99 3.991a1 1 0 0 1 .001 1.424z" ] [] ]
+
+
+{-| carets-to-axis-horizontal
+-}
+caretsToAxisHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+caretsToAxisHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12H2" ] [], S.path [ SA.d "M7.298 20.288A1 1 0 0 0 8 22h8a1 1 0 0 0 .703-1.712l-3.991-3.99a1 1 0 0 0-1.424-.001z" ] [], S.path [ SA.d "M7.298 3.712A1 1 0 0 1 8 2h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z" ] [] ]
+
+
+{-| carets-to-axis-vertical
+-}
+caretsToAxisVerticalIcon : List (S.Attribute msg) -> H.Html msg
+caretsToAxisVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "M20.288 16.703A1 1 0 0 0 22 16V8a1 1 0 0 0-1.712-.703l-3.99 3.991a1 1 0 0 0-.001 1.424z" ] [], S.path [ SA.d "M3.712 16.703A1 1 0 0 1 2 16V8a1 1 0 0 1 1.712-.703l3.99 3.991a1 1 0 0 1 .001 1.424z" ] [] ]
+
+
 {-| carrot
 -}
 carrotIcon : List (S.Attribute msg) -> H.Html msg
@@ -2682,14 +2983,14 @@ carrotIcon options =
 -}
 cartonIcon : List (S.Attribute msg) -> H.Html msg
 cartonIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 22V10a2 2 0 01.539-1.367L16 6H8L5.539 8.633A2 2 0 005 10v10a2 2 0 002 2h10a2 2 0 002-2V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-1 1v3" ] [], S.path [ SA.d "M5 10h8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 22V10a2 2 0 0 1 .539-1.367L16 6H8L5.539 8.633A2 2 0 0 0 5 10v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-.539-1.367L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M5 10h8" ] [] ]
 
 
 {-| carton-off
 -}
 cartonOffIcon : List (S.Attribute msg) -> H.Html msg
 cartonOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10H5v10a2 2 0 002 2h10a2 2 0 002-2v-1" ] [], S.path [ SA.d "M13 22v-9" ] [], S.path [ SA.d "M13.902 8.245 16 6h-4.343" ] [], S.path [ SA.d "M19 13.343V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-.857.486" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M7.034 7.034 5.539 8.633A2 2 0 005 10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10H5v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" ] [], S.path [ SA.d "M13 22v-9" ] [], S.path [ SA.d "M13.902 8.245 16 6h-4.343" ] [], S.path [ SA.d "M19 13.343V10a2 2 0 0 0-.539-1.367L16 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-.857.486" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M7.034 7.034 5.539 8.633A2 2 0 0 0 5 10" ] [] ]
 
 
 {-| case-lower
@@ -2738,7 +3039,7 @@ castleIcon options =
 -}
 catIcon : List (S.Attribute msg) -> H.Html msg
 catIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z" ] [], S.path [ SA.d "M8 14v.5" ] [], S.path [ SA.d "M16 14v.5" ] [], S.path [ SA.d "M11.25 16.25h1.5L12 17l-.75-.75Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7s4.72.23 6.5 2.23A9 9 0 0 1 12 5" ] [], S.path [ SA.d "M8 14v.5" ] [], S.path [ SA.d "M16 14v.5" ] [], S.path [ SA.d "M11.25 16.25h1.5L12 17z" ] [] ]
 
 
 {-| cctv
@@ -2759,7 +3060,7 @@ cctvOffIcon options =
 -}
 certificateIcon : List (S.Attribute msg) -> H.Html msg
 certificateIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10H6" ] [], S.path [ SA.d "m20.69 15.479 1.29 4.88a.5.5 0 01-.698.591l-1.843-.849a1 1 0 00-.879.001l-1.846.85a.5.5 0 01-.692-.593l1.29-4.88" ] [], S.path [ SA.d "M22 6.675V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h8" ] [], S.path [ SA.d "M6 14h4" ] [], S.circle [ SA.cx "19", SA.cy "13", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10H6" ] [], S.path [ SA.d "m20.69 15.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88" ] [], S.path [ SA.d "M22 6.675V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8" ] [], S.path [ SA.d "M6 14h4" ] [], S.circle [ SA.cx "19", SA.cy "13", SA.r "3" ] [] ]
 
 
 {-| chart-area
@@ -2920,7 +3221,7 @@ chartPieIcon options =
 -}
 chartQuadrantIcon : List (S.Attribute msg) -> H.Html msg
 chartQuadrantIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 3v18" ] [], S.path [ SA.d "M3 12h18" ] [], S.path [ SA.d "M3 3v16a2 2 0 002 2h16" ] [], S.circle [ SA.cx "17.5", SA.cy "5.5", SA.r "0.5", SA.fill "currentColor" ] [], S.circle [ SA.cx "19.5", SA.cy "16.5", SA.r "0.5", SA.fill "currentColor" ] [], S.circle [ SA.cx "7.5", SA.cy "16.5", SA.r "0.5", SA.fill "currentColor" ] [], S.circle [ SA.cx "7.5", SA.cy "7.5", SA.r "0.5", SA.fill "currentColor" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 3v18" ] [], S.path [ SA.d "M3 12h18" ] [], S.path [ SA.d "M3 3v16a2 2 0 0 0 2 2h16" ] [], S.circle [ SA.cx "17.5", SA.cy "5.5", SA.r ".5", SA.fill "currentColor" ] [], S.circle [ SA.cx "19.5", SA.cy "16.5", SA.r ".5", SA.fill "currentColor" ] [], S.circle [ SA.cx "7.5", SA.cy "16.5", SA.r ".5", SA.fill "currentColor" ] [], S.circle [ SA.cx "7.5", SA.cy "7.5", SA.r ".5", SA.fill "currentColor" ] [] ]
 
 
 {-| chart-radar
@@ -2976,7 +3277,7 @@ checkCircle2Icon options =
 -}
 checkLineIcon : List (S.Attribute msg) -> H.Html msg
 checkLineIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 4L9 15" ] [], S.path [ SA.d "M21 19L3 19" ] [], S.path [ SA.d "M9 15L4 10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 4 9 15" ] [], S.path [ SA.d "M21 19H3" ] [], S.path [ SA.d "m9 15-5-5" ] [] ]
 
 
 {-| square-check-big
@@ -2993,18 +3294,25 @@ checkSquare2Icon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [] ]
 
 
+{-| cheese
+-}
+cheeseIcon : List (S.Attribute msg) -> H.Html msg
+cheeseIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 11a3 3 0 0 1-6 0 5 5 0 0 1 6 0" ] [], S.path [ SA.d "M14.292 2.436a1.55 1.55 0 0 1 1.463-.088l.278.13A10.33 10.33 0 0 1 22 11v8a2 2 0 0 1-2 2h-1.75a.28.28 0 0 1-.265-.25 2 2 0 0 0-3.97 0 .28.28 0 0 1-.265.25H4a2 2 0 0 1-2-2v-.75a.28.28 0 0 1 .25-.265 2 2 0 0 0-.046-3.975.21.21 0 0 1-.204-.214v-2.678a2 2 0 0 1 .952-1.703l6.062-3.732a.3.3 0 0 1 .27-.002A2.5 2.5 0 0 0 13 3.5l-.002-.104a.3.3 0 0 1 .122-.24z" ] [], S.path [ SA.d "M22 11h-8" ] [], S.path [ SA.d "M8 11H2" ] [] ]
+
+
 {-| chef-hat
 -}
 chefHatIcon : List (S.Attribute msg) -> H.Html msg
 chefHatIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v5" ] [], S.path [ SA.d "M14 11v5" ] [], S.path [ SA.d "M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 017.52 4.034a1.53 1.53 0 001.367-.547 4 4 0 016.225 0 1.53 1.53 0 001.367.547 4 4 0 012.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z" ] [], S.path [ SA.d "M6 16h12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v5" ] [], S.path [ SA.d "M14 11v5" ] [], S.path [ SA.d "M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 0 1 7.52 4.034a1.53 1.53 0 0 0 1.367-.547 4 4 0 0 1 6.225 0 1.53 1.53 0 0 0 1.367.547 4 4 0 0 1 2.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" ] [], S.path [ SA.d "M6 16h12" ] [] ]
 
 
 {-| cherry
 -}
 cherryIcon : List (S.Attribute msg) -> H.Html msg
 cherryIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3Z" ] [], S.path [ SA.d "M12 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3Z" ] [], S.path [ SA.d "M7 14c3.22-2.91 4.29-8.75 5-12 1.66 2.38 4.94 9 5 12" ] [], S.path [ SA.d "M22 9c-4.29 0-7.14-2.33-10-7 5.71 0 10 4.67 10 7Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3" ] [], S.path [ SA.d "M12 17a5 5 0 0 0 10 0c0-2.76-2.5-5-5-3-2.5-2-5 .24-5 3" ] [], S.path [ SA.d "M7 14c3.22-2.91 4.29-8.75 5-12 1.66 2.38 4.94 9 5 12" ] [], S.path [ SA.d "M22 9c-4.29 0-7.14-2.33-10-7 5.71 0 10 4.67 10 7" ] [] ]
 
 
 {-| chess-bishop
@@ -3039,7 +3347,7 @@ chessPawnIcon options =
 -}
 chessQueenIcon : List (S.Attribute msg) -> H.Html msg
 chessQueenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.68 5.499-.996 4.982a.65.65 0 01-1.131.295L5.885 7.663" ] [], S.path [ SA.d "m13.32 5.5.995 4.98a.65.65 0 001.131.296l2.668-3.113" ] [], S.path [ SA.d "M20.428 8.952 17.5 18" ] [], S.path [ SA.d "M4 20a2 2 0 012-2h12a2 2 0 012 2v1a1 1 0 01-1 1H5a1 1 0 01-1-1z" ] [], S.path [ SA.d "M6.5 18 3.571 8.952" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "2" ] [], S.circle [ SA.cx "20", SA.cy "7", SA.r "2" ] [], S.circle [ SA.cx "4", SA.cy "7", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.68 5.499-.996 4.982a.65.65 0 0 1-1.131.295L5.885 7.663" ] [], S.path [ SA.d "m13.32 5.5.995 4.98a.65.65 0 0 0 1.131.296l2.668-3.113" ] [], S.path [ SA.d "M20.428 8.952 17.5 18" ] [], S.path [ SA.d "M4 20a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" ] [], S.path [ SA.d "M6.5 18 3.571 8.952" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "2" ] [], S.circle [ SA.cx "20", SA.cy "7", SA.r "2" ] [], S.circle [ SA.cx "4", SA.cy "7", SA.r "2" ] [] ]
 
 
 {-| chess-rook
@@ -3161,6 +3469,41 @@ chevronsDownUpIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m7 20 5-5 5 5" ] [], S.path [ SA.d "m7 4 5 5 5-5" ] [] ]
 
 
+{-| chevrons-down-up-offset
+-}
+chevronsDownUpOffsetIcon : List (S.Attribute msg) -> H.Html msg
+chevronsDownUpOffsetIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 17 5-5 5 5" ] [], S.path [ SA.d "m3 7 5 5 5-5" ] [] ]
+
+
+{-| chevrons-from-axis-dashed-horizontal
+-}
+chevronsFromAxisDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsFromAxisDashedHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "m8 17 4 4 4-4" ] [], S.path [ SA.d "m8 7 4-4 4 4" ] [] ]
+
+
+{-| chevrons-from-axis-dashed-vertical
+-}
+chevronsFromAxisDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsFromAxisDashedVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "m17 8 4 4-4 4" ] [], S.path [ SA.d "m7 8-4 4 4 4" ] [] ]
+
+
+{-| chevrons-from-axis-horizontal
+-}
+chevronsFromAxisHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsFromAxisHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12H2" ] [], S.path [ SA.d "m8 17 4 4 4-4" ] [], S.path [ SA.d "m8 7 4-4 4 4" ] [] ]
+
+
+{-| chevrons-from-axis-vertical
+-}
+chevronsFromAxisVerticalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsFromAxisVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "m17 8 4 4-4 4" ] [], S.path [ SA.d "m7 8-4 4 4 4" ] [] ]
+
+
 {-| chevrons-left
 -}
 chevronsLeftIcon : List (S.Attribute msg) -> H.Html msg
@@ -3196,6 +3539,41 @@ chevronsRightLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m20 17-5-5 5-5" ] [], S.path [ SA.d "m4 17 5-5-5-5" ] [] ]
 
 
+{-| chevrons-right-left-offset
+-}
+chevronsRightLeftOffsetIcon : List (S.Attribute msg) -> H.Html msg
+chevronsRightLeftOffsetIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 13-5-5 5-5" ] [], S.path [ SA.d "m7 21 5-5-5-5" ] [] ]
+
+
+{-| chevrons-to-axis-dashed-horizontal
+-}
+chevronsToAxisDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsToAxisDashedHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "m16 21-4-4-4 4" ] [], S.path [ SA.d "m16 3-4 4-4-4" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [] ]
+
+
+{-| chevrons-to-axis-dashed-vertical
+-}
+chevronsToAxisDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsToAxisDashedVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "m21 8-4 4 4 4" ] [], S.path [ SA.d "m3 8 4 4-4 4" ] [] ]
+
+
+{-| chevrons-to-axis-horizontal
+-}
+chevronsToAxisHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsToAxisHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 21-4-4-4 4" ] [], S.path [ SA.d "m16 3-4 4-4-4" ] [], S.path [ SA.d "M22 12H2" ] [] ]
+
+
+{-| chevrons-to-axis-vertical
+-}
+chevronsToAxisVerticalIcon : List (S.Attribute msg) -> H.Html msg
+chevronsToAxisVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "m21 8-4 4 4 4" ] [], S.path [ SA.d "m3 8 4 4-4 4" ] [] ]
+
+
 {-| chevrons-up
 -}
 chevronsUpIcon : List (S.Attribute msg) -> H.Html msg
@@ -3208,6 +3586,13 @@ chevronsUpIcon options =
 chevronsUpDownIcon : List (S.Attribute msg) -> H.Html msg
 chevronsUpDownIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m7 15 5 5 5-5" ] [], S.path [ SA.d "m7 9 5-5 5 5" ] [] ]
+
+
+{-| chocolate-bar
+-}
+chocolateBarIcon : List (S.Attribute msg) -> H.Html msg
+chocolateBarIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v10" ] [], S.path [ SA.d "M17 12V4.4a.4.4 0 0 0-.4-.4A1.6 1.6 0 0 1 15 2.4a.4.4 0 0 0-.4-.4H9a2 2 0 0 0-2 2v8" ] [], S.path [ SA.d "M5 14a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1 2 2 0 0 1-.9-.203l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.594a2 2 0 0 1-1.8 0l-1.2-.594a2 2 0 0 0-1.8 0l-1.2.594a2 2 0 0 1-.9.198A1 1 0 0 1 5 16z" ] [], S.path [ SA.d "M7 16.748V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3.252" ] [], S.path [ SA.d "M7 7h10" ] [] ]
 
 
 {-| church
@@ -3231,6 +3616,13 @@ cigaretteOffIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h13" ] [], S.path [ SA.d "M18 8c0-2.5-2-2.5-2-5" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21 12a1 1 0 0 1 1 1v2a1 1 0 0 1-.5.866" ] [], S.path [ SA.d "M22 8c0-2.5-2-2.5-2-5" ] [], S.path [ SA.d "M7 12v4" ] [] ]
 
 
+{-| cinema
+-}
+cinemaIcon : List (S.Attribute msg) -> H.Html msg
+cinemaIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 22a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2" ] [], S.path [ SA.d "M15.03 8.44a.65.65 0 0 1 0 1.12l-4.06 2.35a.64.64 0 0 1-.97-.56v-4.7a.647.647 0 0 1 .96-.56z" ] [], S.path [ SA.d "M2 22a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2" ] [], S.rect [ SA.x "2", SA.y "2", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
+
+
 {-| circle
 -}
 circleIcon : List (S.Attribute msg) -> H.Html msg
@@ -3252,6 +3644,20 @@ circleArrowDownIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M12 8v8" ] [], S.path [ SA.d "m8 12 4 4 4-4" ] [] ]
 
 
+{-| circle-arrow-down-left-exit
+-}
+circleArrowDownLeftExitIcon : List (S.Attribute msg) -> H.Html msg
+circleArrowDownLeftExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12a10 10 0 1 1 10 10" ] [], S.path [ SA.d "m2 22 10-10" ] [], S.path [ SA.d "M8 22H2v-6" ] [] ]
+
+
+{-| circle-arrow-down-right-exit
+-}
+circleArrowDownRightExitIcon : List (S.Attribute msg) -> H.Html msg
+circleArrowDownRightExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22a10 10 0 1 1 10-10" ] [], S.path [ SA.d "M22 22 12 12" ] [], S.path [ SA.d "M22 16v6h-6" ] [] ]
+
+
 {-| circle-arrow-left
 -}
 circleArrowLeftIcon : List (S.Attribute msg) -> H.Html msg
@@ -3259,28 +3665,28 @@ circleArrowLeftIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "m12 8-4 4 4 4" ] [], S.path [ SA.d "M16 12H8" ] [] ]
 
 
-{-| circle-arrow-out-down-left
+{-| circle-arrow-down-left-exit
 -}
 circleArrowOutDownLeftIcon : List (S.Attribute msg) -> H.Html msg
 circleArrowOutDownLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12a10 10 0 1 1 10 10" ] [], S.path [ SA.d "m2 22 10-10" ] [], S.path [ SA.d "M8 22H2v-6" ] [] ]
 
 
-{-| circle-arrow-out-down-right
+{-| circle-arrow-down-right-exit
 -}
 circleArrowOutDownRightIcon : List (S.Attribute msg) -> H.Html msg
 circleArrowOutDownRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22a10 10 0 1 1 10-10" ] [], S.path [ SA.d "M22 22 12 12" ] [], S.path [ SA.d "M22 16v6h-6" ] [] ]
 
 
-{-| circle-arrow-out-up-left
+{-| circle-arrow-up-left-exit
 -}
 circleArrowOutUpLeftIcon : List (S.Attribute msg) -> H.Html msg
 circleArrowOutUpLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 8V2h6" ] [], S.path [ SA.d "m2 2 10 10" ] [], S.path [ SA.d "M12 2A10 10 0 1 1 2 12" ] [] ]
 
 
-{-| circle-arrow-out-up-right
+{-| circle-arrow-up-right-exit
 -}
 circleArrowOutUpRightIcon : List (S.Attribute msg) -> H.Html msg
 circleArrowOutUpRightIcon options =
@@ -3299,6 +3705,27 @@ circleArrowRightIcon options =
 circleArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 circleArrowUpIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "m16 12-4-4-4 4" ] [], S.path [ SA.d "M12 16V8" ] [] ]
+
+
+{-| circle-arrow-up-left-exit
+-}
+circleArrowUpLeftExitIcon : List (S.Attribute msg) -> H.Html msg
+circleArrowUpLeftExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 8V2h6" ] [], S.path [ SA.d "m2 2 10 10" ] [], S.path [ SA.d "M12 2A10 10 0 1 1 2 12" ] [] ]
+
+
+{-| circle-arrow-up-right-exit
+-}
+circleArrowUpRightExitIcon : List (S.Attribute msg) -> H.Html msg
+circleArrowUpRightExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12A10 10 0 1 1 12 2" ] [], S.path [ SA.d "M22 2 12 12" ] [], S.path [ SA.d "M16 2h6v6" ] [] ]
+
+
+{-| circle-bounce
+-}
+circleBounceIcon : List (S.Attribute msg) -> H.Html msg
+circleBounceIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 13c2.5.5 5 4 5 8 0-2.16 1.813-7.536 6-11.293" ] [], S.circle [ SA.cx "19", SA.cy "6", SA.r "3" ] [] ]
 
 
 {-| circle-check
@@ -3347,28 +3774,28 @@ circleChevronUpIcon options =
 -}
 circleChevronsDownIcon : List (S.Attribute msg) -> H.Html msg
 circleChevronsDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 14L12 17L15 14" ] [], S.path [ SA.d "M9 8L12 11L15 8" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m9 14 3 3 3-3" ] [], S.path [ SA.d "m9 8 3 3 3-3" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-chevrons-left
 -}
 circleChevronsLeftIcon : List (S.Attribute msg) -> H.Html msg
 circleChevronsLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 9L7 12L10 15" ] [], S.path [ SA.d "M16 9L13 12L16 15" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 9-3 3 3 3" ] [], S.path [ SA.d "m16 9-3 3 3 3" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-chevrons-right
 -}
 circleChevronsRightIcon : List (S.Attribute msg) -> H.Html msg
 circleChevronsRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 15L17 12L14 9" ] [], S.path [ SA.d "M8 15L11 12L8 9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14 15 3-3-3-3" ] [], S.path [ SA.d "m8 15 3-3-3-3" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-chevrons-up
 -}
 circleChevronsUpIcon : List (S.Attribute msg) -> H.Html msg
 circleChevronsUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10L12 7L9 10" ] [], S.path [ SA.d "M15 16L12 13L9 16" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 10-3-3-3 3" ] [], S.path [ SA.d "m15 16-3-3-3 3" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-dashed
@@ -3382,7 +3809,7 @@ circleDashedIcon options =
 -}
 circleDashedCheckIcon : List (S.Attribute msg) -> H.Html msg
 circleDashedCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.1 2.182a10 10 0 013.8 0" ] [], S.path [ SA.d "M13.9 21.818a10 10 0 01-3.8 0" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [], S.path [ SA.d "M17.609 3.721a10 10 0 012.69 2.7" ] [], S.path [ SA.d "M2.182 13.9a10 10 0 010-3.8" ] [], S.path [ SA.d "M20.279 17.609a10 10 0 01-2.7 2.69" ] [], S.path [ SA.d "M21.818 10.1a10 10 0 010 3.8" ] [], S.path [ SA.d "M3.721 6.391a10 10 0 012.7-2.69" ] [], S.path [ SA.d "M6.391 20.279a10 10 0 01-2.69-2.7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.1 2.182a10 10 0 0 1 3.8 0" ] [], S.path [ SA.d "M13.9 21.818a10 10 0 0 1-3.8 0" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [], S.path [ SA.d "M17.609 3.721a10 10 0 0 1 2.69 2.7" ] [], S.path [ SA.d "M2.182 13.9a10 10 0 0 1 0-3.8" ] [], S.path [ SA.d "M20.279 17.609a10 10 0 0 1-2.7 2.69" ] [], S.path [ SA.d "M21.818 10.1a10 10 0 0 1 0 3.8" ] [], S.path [ SA.d "M3.721 6.391a10 10 0 0 1 2.7-2.69" ] [], S.path [ SA.d "M6.391 20.279a10 10 0 0 1-2.69-2.7" ] [] ]
 
 
 {-| circle-divide
@@ -3399,6 +3826,13 @@ circleDollarSignIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8" ] [], S.path [ SA.d "M12 18V6" ] [] ]
 
 
+{-| circle-dollar-sign-off
+-}
+circleDollarSignOffIcon : List (S.Attribute msg) -> H.Html msg
+circleDollarSignOffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18v-2" ] [], S.path [ SA.d "M12 6.344V6" ] [], S.path [ SA.d "M15.414 15.414A2 2 0 0 1 14 16H8" ] [], S.path [ SA.d "M16 8h-2.344" ] [], S.path [ SA.d "M19.071 19.071A1 1 0 0 1 4.93 4.93" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M8.357 2.687a10 10 0 0 1 12.956 12.956" ] [], S.path [ SA.d "M8.586 8.586A2 2 0 0 0 10 12h2" ] [] ]
+
+
 {-| circle-dot
 -}
 circleDotIcon : List (S.Attribute msg) -> H.Html msg
@@ -3410,7 +3844,7 @@ circleDotIcon options =
 -}
 circleDotDashedIcon : List (S.Attribute msg) -> H.Html msg
 circleDotDashedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.1 2.18a9.93 9.93 0 0 1 3.8 0" ] [], S.path [ SA.d "M17.6 3.71a9.95 9.95 0 0 1 2.69 2.7" ] [], S.path [ SA.d "M21.82 10.1a9.93 9.93 0 0 1 0 3.8" ] [], S.path [ SA.d "M20.29 17.6a9.95 9.95 0 0 1-2.7 2.69" ] [], S.path [ SA.d "M13.9 21.82a9.94 9.94 0 0 1-3.8 0" ] [], S.path [ SA.d "M6.4 20.29a9.95 9.95 0 0 1-2.69-2.7" ] [], S.path [ SA.d "M2.18 13.9a9.93 9.93 0 0 1 0-3.8" ] [], S.path [ SA.d "M3.71 6.4a9.95 9.95 0 0 1 2.7-2.69" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.1 2.18a9.9 9.9 0 0 1 3.8 0" ] [], S.path [ SA.d "M17.6 3.71a10 10 0 0 1 2.69 2.7" ] [], S.path [ SA.d "M21.82 10.1a9.9 9.9 0 0 1 0 3.8" ] [], S.path [ SA.d "M20.29 17.6a10 10 0 0 1-2.7 2.69" ] [], S.path [ SA.d "M13.9 21.82a9.9 9.9 0 0 1-3.8 0" ] [], S.path [ SA.d "M6.4 20.29a10 10 0 0 1-2.69-2.7" ] [], S.path [ SA.d "M2.18 13.9a9.9 9.9 0 0 1 0-3.8" ] [], S.path [ SA.d "M3.71 6.4a10 10 0 0 1 2.7-2.69" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "1" ] [] ]
 
 
 {-| circle-ellipsis
@@ -3452,7 +3886,7 @@ circleFadingArrowUpIcon options =
 -}
 circleFadingCheckIcon : List (S.Attribute msg) -> H.Html msg
 circleFadingCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2a10 10 0 017.38 16.75" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [], S.path [ SA.d "M2.5 8.875a10 10 0 00-.5 3" ] [], S.path [ SA.d "M2.83 16a10 10 0 002.43 3.4" ] [], S.path [ SA.d "M4.636 5.235a10 10 0 01.891-.857" ] [], S.path [ SA.d "M8.644 21.42a10 10 0 007.631-.38" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2a10 10 0 0 1 7.38 16.75" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [], S.path [ SA.d "M2.5 8.875a10 10 0 0 0-.5 3" ] [], S.path [ SA.d "M2.83 16a10 10 0 0 0 2.43 3.4" ] [], S.path [ SA.d "M4.636 5.235a10 10 0 0 1 .891-.857" ] [], S.path [ SA.d "M8.644 21.42a10 10 0 0 0 7.631-.38" ] [] ]
 
 
 {-| circle-fading-play
@@ -3480,7 +3914,7 @@ circleGaugeIcon options =
 -}
 circleHelpIcon : List (S.Attribute msg) -> H.Html msg
 circleHelpIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| circle-letter-a
@@ -3494,7 +3928,7 @@ circleLetterAIcon options =
 -}
 circleLetterBIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterBIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 12h4.846a2.24 2.24 0 011.523.586 2 2 0 01.001 2.828 2.24 2.24 0 01-1.524.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 12h4.846a2.24 2.24 0 0 1 1.523.586 2 2 0 0 1 .001 2.828 2.24 2.24 0 0 1-1.524.586H9.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H13a2 2 0 0 1 0 4" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-letter-c
@@ -3508,7 +3942,7 @@ circleLetterCIcon options =
 -}
 circleLetterDIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterDIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8a4 4 0 010 8H9.412A.41.41 0 019 15.588V8.412A.41.41 0 019.412 8z" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8a4 4 0 0 1 0 8H9.412A.41.41 0 0 1 9 15.588V8.412A.41.41 0 0 1 9.412 8z" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-letter-e
@@ -3529,7 +3963,7 @@ circleLetterFIcon options =
 -}
 circleLetterGIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterGIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 12H15v2.268a.88.88 0 01-.263.65A4 4 0 1112 8h2.5" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 12H15v2.268a.88.88 0 0 1-.263.65A4 4 0 1 1 12 8h2.5" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-letter-h
@@ -3550,7 +3984,7 @@ circleLetterIIcon options =
 -}
 circleLetterJIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterJIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 8v5.5a1 1 0 01-5 0V13" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 8v5.5a1 1 0 0 1-5 0V13" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-letter-k
@@ -3578,7 +4012,7 @@ circleLetterMIcon options =
 -}
 circleLetterNIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterNIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 16V8.576a.496.496 0 01.937-.243l4.126 7.43A.496.496 0 0015 15.52V8" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 16V8.576a.496.496 0 0 1 .937-.243l4.126 7.43A.496.496 0 0 0 15 15.52V8" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-letter-o
@@ -3599,7 +4033,7 @@ circleLetterPIcon options =
 -}
 circleLetterPOffIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterPOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" ] [], S.path [ SA.d "M15.652 21.31A10 10 0 012.691 8.348" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M4.929 4.929a10 10 0 0116.729 4.483 10 10 0 01-2.588 9.658" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" ] [], S.path [ SA.d "M15.652 21.31A10 10 0 0 1 2.691 8.348" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M4.929 4.929a10 10 0 0 1 16.729 4.483 10 10 0 0 1-2.588 9.658" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
 
 
 {-| circle-letter-q
@@ -3620,7 +4054,7 @@ circleLetterRIcon options =
 -}
 circleLetterSIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterSIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-letter-t
@@ -3648,7 +4082,7 @@ circleLetterVIcon options =
 -}
 circleLetterWIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterWIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 8-1.591 7.598a.497.497 0 01-.97.038l-.96-3.276a.5.5 0 00-.959 0l-.96 3.276a.496.496 0 01-.969-.038L8 8" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 8-1.591 7.598a.497.497 0 0 1-.97.038l-.96-3.276a.5.5 0 0 0-.959 0l-.96 3.276a.496.496 0 0 1-.969-.038L8 8" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| circle-letter-x
@@ -3670,6 +4104,13 @@ circleLetterYIcon options =
 circleLetterZIcon : List (S.Attribute msg) -> H.Html msg
 circleLetterZIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 8h5.501a.5.5 0 0 1 .37.836L9.13 15.164A.5.5 0 0 0 9.5 16H15" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+
+
+{-| circle-list
+-}
+circleListIcon : List (S.Attribute msg) -> H.Html msg
+circleListIcon options =
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M12 12h4" ] [], S.path [ SA.d "M12 16h4" ] [], S.path [ SA.d "M12 8h4" ] [], S.path [ SA.d "M8 12h.01" ] [], S.path [ SA.d "M8 16h.01" ] [], S.path [ SA.d "M8 8h.01" ] [] ]
 
 
 {-| circle-minus
@@ -3697,7 +4138,7 @@ circleParkingIcon options =
 -}
 circleParkingOffIcon : List (S.Attribute msg) -> H.Html msg
 circleParkingOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" ] [], S.path [ SA.d "M15.652 21.31A10 10 0 012.691 8.348" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M4.929 4.929a10 10 0 0116.729 4.483 10 10 0 01-2.588 9.658" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" ] [], S.path [ SA.d "M15.652 21.31A10 10 0 0 1 2.691 8.348" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M4.929 4.929a10 10 0 0 1 16.729 4.483 10 10 0 0 1-2.588 9.658" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
 
 
 {-| circle-pause
@@ -3712,6 +4153,13 @@ circlePauseIcon options =
 circlePercentIcon : List (S.Attribute msg) -> H.Html msg
 circlePercentIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "m15 9-6 6" ] [], S.path [ SA.d "M9 9h.01" ] [], S.path [ SA.d "M15 15h.01" ] [] ]
+
+
+{-| circle-person-arms-spread
+-}
+circlePersonArmsSpreadIcon : List (S.Attribute msg) -> H.Html msg
+circlePersonArmsSpreadIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 17-3-3" ] [], S.path [ SA.d "M8 10s2 1 4 1 4-1 4-1" ] [], S.path [ SA.d "m9 17 3-3v-3" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.circle [ SA.cx "12", SA.cy "7", SA.r ".5", SA.fill "currentColor" ] [] ]
 
 
 {-| circle-pile
@@ -3753,7 +4201,7 @@ circlePowerIcon options =
 -}
 circleQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
 circleQuestionMarkIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| circle-slash
@@ -3782,6 +4230,20 @@ circleSlashedIcon options =
 circleSmallIcon : List (S.Attribute msg) -> H.Html msg
 circleSmallIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "6" ] [] ]
+
+
+{-| circle-small-off
+-}
+circleSmallOffIcon : List (S.Attribute msg) -> H.Html msg
+circleSmallOffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.666 6.01A6 6 0 0 1 18 12" ] [], S.path [ SA.d "M16.243 16.243a6 6 0 0 1-8.486-8.486" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
+
+
+{-| circle-speed-lines
+-}
+circleSpeedLinesIcon : List (S.Attribute msg) -> H.Html msg
+circleSpeedLinesIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12H2" ] [], S.path [ SA.d "M7.338 17H4" ] [], S.path [ SA.d "M7.338 7H3.5" ] [], S.circle [ SA.cx "16", SA.cy "12", SA.r "6" ] [] ]
 
 
 {-| circle-star
@@ -3817,6 +4279,13 @@ circleUserRoundIcon options =
 circleXIcon : List (S.Attribute msg) -> H.Html msg
 circleXIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "m15 9-6 6" ] [], S.path [ SA.d "m9 9 6 6" ] [] ]
+
+
+{-| circles-small
+-}
+circlesSmallIcon : List (S.Attribute msg) -> H.Html msg
+circlesSmallIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.563 18.896a6 6 0 1 1-8.459-8.459" ] [], S.circle [ SA.cx "15", SA.cy "9", SA.r "6" ] [] ]
 
 
 {-| circuit-board
@@ -3879,14 +4348,14 @@ clipboardCheckIcon options =
 -}
 clipboardClockIcon : List (S.Attribute msg) -> H.Html msg
 clipboardClockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 14v2.2l1.6 1" ] [], S.path [ SA.d "M16 4h2a2 2 0 0 1 2 2v.832" ] [], S.path [ SA.d "M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h2" ] [], S.circle [ SA.cx "16", SA.cy "16", SA.r "6" ] [], S.rect [ SA.x "8", SA.y "2", SA.width "8", SA.height "4", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 4h2a2 2 0 0 1 2 2v2.512" ] [], S.path [ SA.d "M17 15.5v1.7l1 .625" ] [], S.path [ SA.d "M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.516" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "5" ] [], S.rect [ SA.x "8", SA.y "2", SA.width "8", SA.height "4", SA.rx "1" ] [] ]
 
 
 {-| clipboard-copy
 -}
 clipboardCopyIcon : List (S.Attribute msg) -> H.Html msg
 clipboardCopyIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "8", SA.height "4", SA.x "8", SA.y "2", SA.rx "1", SA.ry "1" ] [], S.path [ SA.d "M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" ] [], S.path [ SA.d "M16 4h2a2 2 0 0 1 2 2v4" ] [], S.path [ SA.d "M21 14H11" ] [], S.path [ SA.d "m15 10-4 4 4 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 11-3 3 3 3" ] [], S.path [ SA.d "M16 4h2a2 2 0 0 1 2 2v4" ] [], S.path [ SA.d "M20 14h-8" ] [], S.path [ SA.d "M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" ] [], S.rect [ SA.x "8", SA.y "2", SA.width "8", SA.height "4", SA.rx "1" ] [] ]
 
 
 {-| clipboard-pen
@@ -3914,7 +4383,7 @@ clipboardMinusIcon options =
 -}
 clipboardPasteIcon : List (S.Attribute msg) -> H.Html msg
 clipboardPasteIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 14h10" ] [], S.path [ SA.d "M16 4h2a2 2 0 0 1 2 2v1.344" ] [], S.path [ SA.d "m17 18 4-4-4-4" ] [], S.path [ SA.d "M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113" ] [], S.rect [ SA.x "8", SA.y "2", SA.width "8", SA.height "4", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14h8" ] [], S.path [ SA.d "M16 4h2a2 2 0 0 1 2 2v2.37" ] [], S.path [ SA.d "m17 17 3-3-3-3" ] [], S.path [ SA.d "M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.37" ] [], S.rect [ SA.x "8", SA.y "2", SA.width "8", SA.height "4", SA.rx "1" ] [] ]
 
 
 {-| clipboard-pen
@@ -4061,28 +4530,28 @@ clockAlertIcon options =
 -}
 clockArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 clockArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l2 1" ] [], S.path [ SA.d "M12.337 21.994a10 10 0 1 1 9.588-8.767" ] [], S.path [ SA.d "m14 18 4 4 4-4" ] [], S.path [ SA.d "M18 14v8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l2.422 1.211" ] [], S.path [ SA.d "m18 21-3-3" ] [], S.path [ SA.d "m21 18-3 3v-6" ] [], S.path [ SA.d "M21.83 13.849a10 10 0 1 0-8.565 8.073" ] [] ]
 
 
 {-| clock-arrow-left
 -}
 clockArrowLeftIcon : List (S.Attribute msg) -> H.Html msg
 clockArrowLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l1.5.8" ] [], S.path [ SA.d "M12.338 21.994a10 10 0 1 1 9.587-8.767" ] [], S.path [ SA.d "M14 18h8" ] [], S.path [ SA.d "m18 22-4-4 4-4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l2.229 1.114" ] [], S.path [ SA.d "M13.265 21.92a10 10 0 1 1 8.565-8.073" ] [], S.path [ SA.d "M15 18h6" ] [], S.path [ SA.d "m18 15-3 3 3 3" ] [] ]
 
 
 {-| clock-arrow-right
 -}
 clockArrowRightIcon : List (S.Attribute msg) -> H.Html msg
 clockArrowRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l2 1" ] [], S.path [ SA.d "M13.5 21.885A10 10 0 1 1 22 12" ] [], S.path [ SA.d "M14 18h8" ] [], S.path [ SA.d "m18 22 4-4-4-4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l2.422 1.211" ] [], S.path [ SA.d "M13.85 21.83a10 10 0 1 1 8.07-8.566" ] [], S.path [ SA.d "m18 15 3 3-3 3" ] [], S.path [ SA.d "M21 18h-6" ] [] ]
 
 
 {-| clock-arrow-up
 -}
 clockArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 clockArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l1.56.78" ] [], S.path [ SA.d "M13.227 21.925a10 10 0 1 1 8.767-9.588" ] [], S.path [ SA.d "m14 18 4-4 4 4" ] [], S.path [ SA.d "M18 22v-8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l2.229 1.114" ] [], S.path [ SA.d "M18 15v6" ] [], S.path [ SA.d "m21 18-3-3-3 3" ] [], S.path [ SA.d "M21.92 13.265a10 10 0 1 0-8.073 8.565" ] [] ]
 
 
 {-| clock-check
@@ -4113,6 +4582,13 @@ clockPlusIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l3.644 1.822" ] [], S.path [ SA.d "M16 19h6" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M21.92 13.267a10 10 0 1 0-8.653 8.653" ] [] ]
 
 
+{-| clock-x
+-}
+clockXIcon : List (S.Attribute msg) -> H.Html msg
+clockXIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v6l3.034 1.517" ] [], S.path [ SA.d "M13 21.95A10 10 0 1 1 21.95 13" ] [], S.path [ SA.d "m17 17 5 5" ] [], S.path [ SA.d "m22 17-5 5" ] [] ]
+
+
 {-| closed-caption
 -}
 closedCaptionIcon : List (S.Attribute msg) -> H.Html msg
@@ -4124,7 +4600,7 @@ closedCaptionIcon options =
 -}
 cloudIcon : List (S.Attribute msg) -> H.Html msg
 cloudIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9" ] [] ]
 
 
 {-| cloud-exclamation-point
@@ -4159,7 +4635,7 @@ cloudCogIcon options =
 -}
 cloudDownloadIcon : List (S.Attribute msg) -> H.Html msg
 cloudDownloadIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8l-4-4" ] [], S.path [ SA.d "m12 21 4-4" ] [], S.path [ SA.d "M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 21v-8" ] [], S.path [ SA.d "M5 16.748A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742" ] [], S.path [ SA.d "m9 18 3 3 3-3" ] [] ]
 
 
 {-| cloud-drizzle
@@ -4243,7 +4719,7 @@ cloudSnowIcon options =
 -}
 cloudSunIcon : List (S.Attribute msg) -> H.Html msg
 cloudSunIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "m4.93 4.93 1.41 1.41" ] [], S.path [ SA.d "M20 12h2" ] [], S.path [ SA.d "m19.07 4.93-1.41 1.41" ] [], S.path [ SA.d "M15.947 12.65a4 4 0 0 0-5.925-4.128" ] [], S.path [ SA.d "M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "m4.93 4.93 1.41 1.41" ] [], S.path [ SA.d "M20 12h2" ] [], S.path [ SA.d "m19.07 4.93-1.41 1.41" ] [], S.path [ SA.d "M15.947 12.65a4 4 0 0 0-5.925-4.128" ] [], S.path [ SA.d "M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6" ] [] ]
 
 
 {-| cloud-sun-rain
@@ -4264,7 +4740,7 @@ cloudSyncIcon options =
 -}
 cloudUploadIcon : List (S.Attribute msg) -> H.Html msg
 cloudUploadIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8" ] [], S.path [ SA.d "M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" ] [], S.path [ SA.d "m8 17 4-4 4 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8" ] [], S.path [ SA.d "M5 16.75A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742" ] [], S.path [ SA.d "m9 16 3-3 3 3" ] [] ]
 
 
 {-| cloudy
@@ -4285,7 +4761,7 @@ cloverIcon options =
 -}
 clubIcon : List (S.Attribute msg) -> H.Html msg
 clubIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.28 9.05a5.5 5.5 0 1 0-10.56 0A5.5 5.5 0 1 0 12 17.66a5.5 5.5 0 1 0 5.28-8.6Z" ] [], S.path [ SA.d "M12 17.66L12 22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.28 9.05a5.5 5.5 0 1 0-10.56 0A5.5 5.5 0 1 0 12 17.66a5.5 5.5 0 1 0 5.28-8.6Z" ] [], S.path [ SA.d "M12 17.66V22" ] [] ]
 
 
 {-| code
@@ -4351,6 +4827,20 @@ columns2Icon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M12 3v18" ] [] ]
 
 
+{-| columns-2-plus-left
+-}
+columns2PlusLeftIcon : List (S.Attribute msg) -> H.Html msg
+columns2PlusLeftIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v18" ] [], S.path [ SA.d "M3 5.536V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-.535" ] [], S.path [ SA.d "M5 15V9" ] [], S.path [ SA.d "M8 12H2" ] [] ]
+
+
+{-| columns-2-plus-right
+-}
+columns2PlusRightIcon : List (S.Attribute msg) -> H.Html msg
+columns2PlusRightIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v18" ] [], S.path [ SA.d "M16 12h6" ] [], S.path [ SA.d "M19 15V9" ] [], S.path [ SA.d "M21 5.536V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-.535" ] [] ]
+
+
 {-| columns-3
 -}
 columns3Icon : List (S.Attribute msg) -> H.Html msg
@@ -4362,7 +4852,7 @@ columns3Icon options =
 -}
 columns3CogIcon : List (S.Attribute msg) -> H.Html msg
 columns3CogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "M15 3v7.6" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 3v18" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.6 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.6" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "M15 3v7.6" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 3v18" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
 
 
 {-| columns-4
@@ -4376,7 +4866,7 @@ columns4Icon options =
 -}
 columnsSettingsIcon : List (S.Attribute msg) -> H.Html msg
 columnsSettingsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "M15 3v7.6" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 3v18" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.6 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.6" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "M15 3v7.6" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 3v18" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
 
 
 {-| combine
@@ -4439,21 +4929,21 @@ constructionIcon options =
 -}
 contactIcon : List (S.Attribute msg) -> H.Html msg
 contactIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v2" ] [], S.path [ SA.d "M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2" ] [], S.path [ SA.d "M8 2v2" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v2" ] [], S.path [ SA.d "M7 21v-2a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2" ] [], S.path [ SA.d "M8 2v2" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| contact-round
 -}
 contact2Icon : List (S.Attribute msg) -> H.Html msg
 contact2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v2" ] [], S.path [ SA.d "M17.915 21a6 6 0 10-12 0" ] [], S.path [ SA.d "M8 2v2" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "4" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v2" ] [], S.path [ SA.d "M17.915 21a6 6 0 1 0-12 0" ] [], S.path [ SA.d "M8 2v2" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "4" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| contact-round
 -}
 contactRoundIcon : List (S.Attribute msg) -> H.Html msg
 contactRoundIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v2" ] [], S.path [ SA.d "M17.915 21a6 6 0 10-12 0" ] [], S.path [ SA.d "M8 2v2" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "4" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 2v2" ] [], S.path [ SA.d "M17.915 21a6 6 0 1 0-12 0" ] [], S.path [ SA.d "M8 2v2" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "4" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| container
@@ -4467,14 +4957,14 @@ containerIcon options =
 -}
 contrastIcon : List (S.Attribute msg) -> H.Html msg
 contrastIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M12 18a6 6 0 0 0 0-12v12z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M12 18a6 6 0 0 0 0-12z" ] [] ]
 
 
 {-| cookie
 -}
 cookieIcon : List (S.Attribute msg) -> H.Html msg
 cookieIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 17h.01" ] [], S.path [ SA.d "M11.496 2c.324-.016.558.292.529.615a4 4 0 004.235 4.368.713.713 0 01.758.757 4 4 0 004.366 4.237c.323-.03.63.204.614.527a10 10 0 01-2.915 6.566A1 1 0 114.93 4.918 10 10 0 0111.496 2" ] [], S.path [ SA.d "M12 12h.01" ] [], S.path [ SA.d "M16 16h.01" ] [], S.path [ SA.d "M16 3h.01" ] [], S.path [ SA.d "M21 4h.01" ] [], S.path [ SA.d "M21 8h.01" ] [], S.path [ SA.d "M7 14h.01" ] [], S.path [ SA.d "M9 8h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 17h.01" ] [], S.path [ SA.d "M11.496 2c.324-.016.558.292.529.615a4 4 0 0 0 4.235 4.368.713.713 0 0 1 .758.757 4 4 0 0 0 4.366 4.237c.323-.03.63.204.614.527a10 10 0 0 1-2.915 6.566A1 1 0 1 1 4.93 4.918 10 10 0 0 1 11.496 2" ] [], S.path [ SA.d "M12 12h.01" ] [], S.path [ SA.d "M16 16h.01" ] [], S.path [ SA.d "M16 3h.01" ] [], S.path [ SA.d "M21 4h.01" ] [], S.path [ SA.d "M21 8h.01" ] [], S.path [ SA.d "M7 14h.01" ] [], S.path [ SA.d "M9 8h.01" ] [] ]
 
 
 {-| cooking-pot
@@ -4607,7 +5097,7 @@ cpuIcon options =
 -}
 cpuAiIcon : List (S.Attribute msg) -> H.Html msg
 cpuAiIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M16 9v6" ] [], S.path [ SA.d "M17 20v2" ] [], S.path [ SA.d "M17 2v2" ] [], S.path [ SA.d "M2 12h2" ] [], S.path [ SA.d "M2 17h2" ] [], S.path [ SA.d "M2 7h2" ] [], S.path [ SA.d "M20 12h2" ] [], S.path [ SA.d "M20 17h2" ] [], S.path [ SA.d "M20 7h2" ] [], S.path [ SA.d "M7 20v2" ] [], S.path [ SA.d "M7 2v2" ] [], S.path [ SA.d "M8 13h4" ] [], S.path [ SA.d "M8 15v-4a2 2 0 014 0v4" ] [], S.rect [ SA.x "4", SA.y "4", SA.width "16", SA.height "16", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M16 9v6" ] [], S.path [ SA.d "M17 20v2" ] [], S.path [ SA.d "M17 2v2" ] [], S.path [ SA.d "M2 12h2" ] [], S.path [ SA.d "M2 17h2" ] [], S.path [ SA.d "M2 7h2" ] [], S.path [ SA.d "M20 12h2" ] [], S.path [ SA.d "M20 17h2" ] [], S.path [ SA.d "M20 7h2" ] [], S.path [ SA.d "M7 20v2" ] [], S.path [ SA.d "M7 2v2" ] [], S.path [ SA.d "M8 13h4" ] [], S.path [ SA.d "M8 15v-4a2 2 0 0 1 4 0v4" ] [], S.rect [ SA.x "4", SA.y "4", SA.width "16", SA.height "16", SA.rx "2" ] [] ]
 
 
 {-| creative-commons
@@ -4628,35 +5118,35 @@ creditCardIcon options =
 -}
 creditCardCheckIcon : List (S.Attribute msg) -> H.Html msg
 creditCardCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 19H4a2 2 0 01-2-2V7a2 2 0 012-2h16a2 2 0 012 2v4" ] [], S.path [ SA.d "M2 10h20" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "m16 17 2 2 4-4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4" ] [], S.path [ SA.d "M2 10h20" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "m16 17 2 2 4-4" ] [] ]
 
 
 {-| credit-card-minus
 -}
 creditCardMinusIcon : List (S.Attribute msg) -> H.Html msg
 creditCardMinusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 13V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.536" ] [], S.path [ SA.d "M22 10H2" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "M16 17h6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 13V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8.536" ] [], S.path [ SA.d "M22 10H2" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "M16 17h6" ] [] ]
 
 
 {-| credit-card-plus
 -}
 creditCardPlusIcon : List (S.Attribute msg) -> H.Html msg
 creditCardPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 11.354V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.536" ] [], S.path [ SA.d "M22 10H2" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M19 14v6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 11.354V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8.536" ] [], S.path [ SA.d "M22 10H2" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M19 14v6" ] [] ]
 
 
 {-| credit-card-reader
 -}
 creditCardReaderIcon : List (S.Attribute msg) -> H.Html msg
 creditCardReaderIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 16v1" ] [], S.path [ SA.d "M16.963 7.734A1 1 0 0015.999 7H8.003a1 1 0 00-.964.734L4.073 18.467A2 2 0 006 21h12a2 2 0 001.927-2.532z" ] [], S.path [ SA.d "M2.678 8.5A2 2 0 012 7V5a2 2 0 012-2h16a2 2 0 012 2v2a2 2 0 01-.676 1.499" ] [], S.path [ SA.d "m9 21 2-14" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 16v1" ] [], S.path [ SA.d "M16.963 7.734A1 1 0 0 0 15.999 7H8.003a1 1 0 0 0-.964.734L4.073 18.467A2 2 0 0 0 6 21h12a2 2 0 0 0 1.927-2.532z" ] [], S.path [ SA.d "M2.678 8.5A2 2 0 0 1 2 7V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2a2 2 0 0 1-.676 1.499" ] [], S.path [ SA.d "m9 21 2-14" ] [] ]
 
 
 {-| credit-card-x
 -}
 creditCardXIcon : List (S.Attribute msg) -> H.Html msg
 creditCardXIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 19H4a2 2 0 01-2-2V7a2 2 0 012-2h16a2 2 0 012 2v3.5" ] [], S.path [ SA.d "M2 10h20" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "m16.5 14.5 5 5" ] [], S.path [ SA.d "m21.5 14.5-5 5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3.5" ] [], S.path [ SA.d "M2 10h20" ] [], S.path [ SA.d "M6 14h2" ] [], S.path [ SA.d "m16.5 14.5 5 5" ] [], S.path [ SA.d "m21.5 14.5-5 5" ] [] ]
 
 
 {-| croissant
@@ -4712,7 +5202,7 @@ cupSodaIcon options =
 -}
 cupcakeIcon : List (S.Attribute msg) -> H.Html msg
 cupcakeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-9" ] [], S.path [ SA.d "M14 4h1a3 3 0 013 3l-.004.125A4 4 0 0121 11v2" ] [], S.path [ SA.d "m15.5 22 1.5-9" ] [], S.path [ SA.d "M21 13a1 1 0 01.919 1.394l-2.74 6.394A2 2 0 0117.34 22H6.659a2 2 0 01-1.838-1.212l-2.74-6.394A1 1 0 013 13z" ] [], S.path [ SA.d "M3 13v-2a4 4 0 013.003-3.875L6 7a3 3 0 013-3h1" ] [], S.path [ SA.d "M8.5 22 7 13" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-9" ] [], S.path [ SA.d "M14 4h1a3 3 0 0 1 3 3l-.004.125A4 4 0 0 1 21 11v2" ] [], S.path [ SA.d "m15.5 22 1.5-9" ] [], S.path [ SA.d "M21 13a1 1 0 0 1 .919 1.394l-2.74 6.394A2 2 0 0 1 17.34 22H6.659a2 2 0 0 1-1.838-1.212l-2.74-6.394A1 1 0 0 1 3 13z" ] [], S.path [ SA.d "M3 13v-2a4 4 0 0 1 3.003-3.875L6 7a3 3 0 0 1 3-3h1" ] [], S.path [ SA.d "M8.5 22 7 13" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "2" ] [] ]
 
 
 {-| braces
@@ -4747,21 +5237,21 @@ damIcon options =
 -}
 databaseIcon : List (S.Attribute msg) -> H.Html msg
 databaseIcon options =
-    S.svg (baseOptions ++ options) [ S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 21 19V5" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 21 12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 18 0V5" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 18 0" ] [] ]
 
 
 {-| database-arrow-down
 -}
 databaseArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 databaseArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 19 3 3 3-3" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M21 12.536V5" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 15.182 14.806" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 13.318 21.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 19 3 3 3-3" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M21 12.536V5" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 12.182 2.806" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 10.318 2.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
 
 
 {-| database-arrow-up
 -}
 databaseArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 databaseArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 22v-6" ] [], S.path [ SA.d "M21 12.536V5" ] [], S.path [ SA.d "m22 19-3-3-3 3" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 14.457 14.886" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 13.318 21.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 22v-6" ] [], S.path [ SA.d "M21 12.536V5" ] [], S.path [ SA.d "m22 19-3-3-3 3" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 11.457 2.886" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 10.318 2.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
 
 
 {-| database-backup
@@ -4775,7 +5265,7 @@ databaseBackupIcon options =
 -}
 databaseCheckIcon : List (S.Attribute msg) -> H.Html msg
 databaseCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 19 2 2 4-4" ] [], S.path [ SA.d "M21 13.127V5" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 21 12" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 13.318 21.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 19 2 2 4-4" ] [], S.path [ SA.d "M21 13.127V5" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 18 0" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 10.318 2.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
 
 
 {-| database-cog
@@ -4789,14 +5279,14 @@ databaseCogIcon options =
 -}
 databaseMinusIcon : List (S.Attribute msg) -> H.Html msg
 databaseMinusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 15V5" ] [], S.path [ SA.d "M22 19h-6" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 21 12" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 13.318 21.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 15V5" ] [], S.path [ SA.d "M22 19h-6" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 18 0" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 10.318 2.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
 
 
 {-| database-plus
 -}
 databasePlusIcon : List (S.Attribute msg) -> H.Html msg
 databasePlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M21 12.536V5" ] [], S.path [ SA.d "M22 19h-6" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 15.1824 14.8061" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 13.318 21.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M21 12.536V5" ] [], S.path [ SA.d "M22 19h-6" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 12.182 2.806" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 10.318 2.968" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
 
 
 {-| database-search
@@ -4810,14 +5300,14 @@ databaseSearchIcon options =
 -}
 databaseXIcon : List (S.Attribute msg) -> H.Html msg
 databaseXIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 17 5 5" ] [], S.path [ SA.d "M19.323 13.744A9 3 0 0 0 21 12" ] [], S.path [ SA.d "M21 13.127V5" ] [], S.path [ SA.d "m22 17-5 5" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 13.563 14.954" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 13 21.981" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 17 5 5" ] [], S.path [ SA.d "M19.323 13.744A9 3 0 0 0 21 12" ] [], S.path [ SA.d "M21 13.127V5" ] [], S.path [ SA.d "m22 17-5 5" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 10.563 2.954" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 10 2.981" ] [], S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [] ]
 
 
 {-| database-zap
 -}
 databaseZapIcon : List (S.Attribute msg) -> H.Html msg
 databaseZapIcon options =
-    S.svg (baseOptions ++ options) [ S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [], S.path [ SA.d "M3 5V19A9 3 0 0 0 15 21.84" ] [], S.path [ SA.d "M21 5V8" ] [], S.path [ SA.d "M21 12L18 17H22L19 22" ] [], S.path [ SA.d "M3 12A9 3 0 0 0 14.59 14.87" ] [] ]
+    S.svg (baseOptions ++ options) [ S.ellipse [ SA.cx "12", SA.cy "5", SA.rx "9", SA.ry "3" ] [], S.path [ SA.d "M3 5v14a9 3 0 0 0 12 2.84" ] [], S.path [ SA.d "M21 5v3" ] [], S.path [ SA.d "m21 12-3 5h4l-3 5" ] [], S.path [ SA.d "M3 12a9 3 0 0 0 11.59 2.87" ] [] ]
 
 
 {-| decimals-arrow-left
@@ -4852,14 +5342,21 @@ dessertIcon options =
 -}
 diagramFlowHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 diagramFlowHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 12h.5a3.5 3.5 0 013.5 3.5 3.5 3.5 0 003.5 3.5h.5" ] [], S.path [ SA.d "M8.5 12A3.5 3.5 0 0012 8.5 3.5 3.5 0 0115.5 5h.5" ] [], S.rect [ SA.x "16", SA.y "16", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "16", SA.y "2", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "2", SA.y "9", SA.width "6", SA.height "6", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 12h.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 0 3.5 3.5h.5" ] [], S.path [ SA.d "M8.5 12A3.5 3.5 0 0 0 12 8.5 3.5 3.5 0 0 1 15.5 5h.5" ] [], S.rect [ SA.x "16", SA.y "16", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "16", SA.y "2", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "2", SA.y "9", SA.width "6", SA.height "6", SA.rx "1" ] [] ]
 
 
 {-| diagram-flow-vertical
 -}
 diagramFlowVerticalIcon : List (S.Attribute msg) -> H.Html msg
 diagramFlowVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8.5a3.5 3.5 0 003.5 3.5 3.5 3.5 0 013.5 3.5v.5" ] [], S.path [ SA.d "M12 8v.5A3.5 3.5 0 018.5 12 3.5 3.5 0 005 15.5v.5" ] [], S.rect [ SA.x "16", SA.y "16", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "2", SA.y "16", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "9", SA.y "2", SA.width "6", SA.height "6", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8.5a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 1 3.5 3.5v.5" ] [], S.path [ SA.d "M12 8v.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 0 5 15.5v.5" ] [], S.rect [ SA.x "16", SA.y "16", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "2", SA.y "16", SA.width "6", SA.height "6", SA.rx "1" ] [], S.rect [ SA.x "9", SA.y "2", SA.width "6", SA.height "6", SA.rx "1" ] [] ]
+
+
+{-| diagram-sankey
+-}
+diagramSankeyIcon : List (S.Attribute msg) -> H.Html msg
+diagramSankeyIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 12c-2.534 0-4.058-.492-5.093-1.08-1.065-.606-1.823-1.425-2.736-2.52-.85-1.02-1.97-2.472-3.557-3.557C7.914 3.68 5.814 3 3 3a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c1.935 0 3.023.444 3.792.97.881.602 1.512 1.4 2.537 2.63.7.84 1.548 1.827 2.691 2.718" ] [], S.path [ SA.d "M3 16a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1c10 0 10-4 18-4a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1c-8 0-8 4-18 4" ] [], S.path [ SA.d "M3 3h18a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-8.036" ] [] ]
 
 
 {-| diameter
@@ -4873,7 +5370,7 @@ diameterIcon options =
 -}
 diamondIcon : List (S.Attribute msg) -> H.Html msg
 diamondIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41l-7.59-7.59a2.41 2.41 0 0 0-3.41 0Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.7 10.3a2.41 2.41 0 0 0 0 3.41l7.59 7.59a2.41 2.41 0 0 0 3.41 0l7.59-7.59a2.41 2.41 0 0 0 0-3.41L13.7 2.71a2.41 2.41 0 0 0-3.41 0Z" ] [] ]
 
 
 {-| diamond-minus
@@ -4981,6 +5478,13 @@ discAlbumIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "5" ] [], S.path [ SA.d "M12 12h.01" ] [] ]
 
 
+{-| display-port
+-}
+displayPortIcon : List (S.Attribute msg) -> H.Html msg
+displayPortIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12.167a2 2 0 0 0 .59 1.421" ] [], S.path [ SA.d "m2.708 13.706 1.588 1.588" ] [], S.path [ SA.d "M4.414 15.412a2 2 0 0 0 1.42.588" ] [], S.path [ SA.d "M6 16h15a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M7 12h10" ] [] ]
+
+
 {-| divide
 -}
 divideIcon : List (S.Attribute msg) -> H.Html msg
@@ -5027,21 +5531,28 @@ dockIcon options =
 -}
 dogIcon : List (S.Attribute msg) -> H.Html msg
 dogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.25 16.25h1.5L12 17z" ] [], S.path [ SA.d "M16 14v.5" ] [], S.path [ SA.d "M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.702 11.702 0 0 0-.493-3.309" ] [], S.path [ SA.d "M8 14v.5" ] [], S.path [ SA.d "M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.497 7.497 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.25 16.25h1.5L12 17z" ] [], S.path [ SA.d "M16 14v.5" ] [], S.path [ SA.d "M4.42 11.247A13.2 13.2 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.7 11.7 0 0 0-.493-3.309" ] [], S.path [ SA.d "M8 14v.5" ] [], S.path [ SA.d "M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.5 7.5 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5" ] [] ]
+
+
+{-| doghouse
+-}
+doghouseIcon : List (S.Attribute msg) -> H.Html msg
+doghouseIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 9.718 8.82-6.333a2 2 0 0 1 2.36 0L22 9.718" ] [], S.path [ SA.d "m20 8.282-1.007 10.902A2 2 0 0 1 17 21H7a2 2 0 0 1-1.992-1.816L4 8.282" ] [], S.path [ SA.d "M8.5 9.938a7 7 0 0 1 7 0" ] [], S.path [ SA.d "M9 21v-5a3 3 0 0 1 6 0v5" ] [] ]
 
 
 {-| dollar-sign
 -}
 dollarSignIcon : List (S.Attribute msg) -> H.Html msg
 dollarSignIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v18" ] [], S.path [ SA.d "M17 5H9.5a1 1 0 000 7h5a1 1 0 010 7H6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v18" ] [], S.path [ SA.d "M17 5H9.5a1 1 0 0 0 0 7h5a1 1 0 0 1 0 7H6" ] [] ]
 
 
 {-| dome
 -}
 domeIcon : List (S.Attribute msg) -> H.Html msg
 domeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 21v-3a2 2 0 014 0v3" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M18 12v9" ] [], S.path [ SA.d "M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2v-6a1 1 0 011-1h18a1 1 0 011 1z" ] [], S.path [ SA.d "M4 12a8 8 0 0116 0" ] [], S.path [ SA.d "M6 12v9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 21v-3a2 2 0 0 1 4 0v3" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M18 12v9" ] [], S.path [ SA.d "M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1z" ] [], S.path [ SA.d "M4 12a8 8 0 0 1 16 0" ] [], S.path [ SA.d "M6 12v9" ] [] ]
 
 
 {-| donut
@@ -5055,42 +5566,42 @@ donutIcon options =
 -}
 doorClosedIcon : List (S.Attribute msg) -> H.Html msg
 doorClosedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" ] [], S.path [ SA.d "M2 21h20" ] [], S.path [ SA.d "M9 12h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "M2 21h20" ] [], S.path [ SA.d "M9 12h.01" ] [] ]
 
 
 {-| door-closed-cog
 -}
 doorClosedCogIcon : List (S.Attribute msg) -> H.Html msg
 doorClosedCogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.773-.383.924" ] [], S.path [ SA.d "M19 10.35V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.697-.382-.924" ] [], S.path [ SA.d "M2 21h8.58" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 12h.01" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.773-.383.924" ] [], S.path [ SA.d "M19 10.35V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.697-.382-.924" ] [], S.path [ SA.d "M2 21h8.58" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 12h.01" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
 
 
 {-| door-closed-locked
 -}
 doorClosedLockedIcon : List (S.Attribute msg) -> H.Html msg
 doorClosedLockedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 8V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" ] [], S.path [ SA.d "M2 21h8" ] [], S.path [ SA.d "M20 16v-2a2 2 0 00-4 0v2" ] [], S.path [ SA.d "M9 12h.01" ] [], S.rect [ SA.x "14", SA.y "16", SA.width "8", SA.height "5", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 8V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "M2 21h8" ] [], S.path [ SA.d "M20 16v-2a2 2 0 0 0-4 0v2" ] [], S.path [ SA.d "M9 12h.01" ] [], S.rect [ SA.x "14", SA.y "16", SA.width "8", SA.height "5", SA.rx "1" ] [] ]
 
 
 {-| door-closed-package
 -}
 doorClosedPackageIcon : List (S.Attribute msg) -> H.Html msg
 doorClosedPackageIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 13v3" ] [], S.path [ SA.d "M19 9V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" ] [], S.path [ SA.d "M2 21h8" ] [], S.path [ SA.d "M9 12h.01" ] [], S.rect [ SA.x "14", SA.y "13", SA.width "8", SA.height "8", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 13v3" ] [], S.path [ SA.d "M19 9V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "M2 21h8" ] [], S.path [ SA.d "M9 12h.01" ] [], S.rect [ SA.x "14", SA.y "13", SA.width "8", SA.height "8", SA.rx "1" ] [] ]
 
 
 {-| door-open
 -}
 doorOpenIcon : List (S.Attribute msg) -> H.Html msg
 doorOpenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 21H2" ] [], S.path [ SA.d "M10 3H7a2 2 0 00-2 2v16" ] [], S.path [ SA.d "M14 12h.01" ] [], S.path [ SA.d "M19 21V5a2 2 0 00-1.675-1.974l-6.163-1.013A1 1 0 0010 3v18a1 1 0 001.124.992z" ] [], S.path [ SA.d "M22 21h-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 21H2" ] [], S.path [ SA.d "M10 3H7a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "M14 12h.01" ] [], S.path [ SA.d "M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z" ] [], S.path [ SA.d "M22 21h-3" ] [] ]
 
 
 {-| door-stairwell
 -}
 doorStairwellIcon : List (S.Attribute msg) -> H.Html msg
 doorStairwellIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v-3a1 1 0 011-1h6" ] [], S.path [ SA.d "M19 17h-9a1 1 0 00-1 1v3" ] [], S.path [ SA.d "M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16" ] [], S.path [ SA.d "M19 9h-3a1 1 0 00-1 1v3" ] [], S.path [ SA.d "M22 21H2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v-3a1 1 0 0 1 1-1h6" ] [], S.path [ SA.d "M19 17h-9a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "M19 9h-3a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M22 21H2" ] [] ]
 
 
 {-| dot
@@ -5118,7 +5629,7 @@ downloadIcon options =
 -}
 downloadCloudIcon : List (S.Attribute msg) -> H.Html msg
 downloadCloudIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8l-4-4" ] [], S.path [ SA.d "m12 21 4-4" ] [], S.path [ SA.d "M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 21v-8" ] [], S.path [ SA.d "M5 16.748A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742" ] [], S.path [ SA.d "m9 18 3 3 3-3" ] [] ]
 
 
 {-| drafting-compass
@@ -5132,7 +5643,7 @@ draftingCompassIcon options =
 -}
 dramaIcon : List (S.Attribute msg) -> H.Html msg
 dramaIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11h.01" ] [], S.path [ SA.d "M14 6h.01" ] [], S.path [ SA.d "M18 6h.01" ] [], S.path [ SA.d "M6.5 13.1h.01" ] [], S.path [ SA.d "M22 5c0 9-4 12-6 12s-6-3-6-12c0-2 2-3 6-3s6 1 6 3" ] [], S.path [ SA.d "M17.4 9.9c-.8.8-2 .8-2.8 0" ] [], S.path [ SA.d "M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" ] [], S.path [ SA.d "M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11h.01" ] [], S.path [ SA.d "M14 6h.01" ] [], S.path [ SA.d "M18 6h.01" ] [], S.path [ SA.d "M6.5 13.1h.01" ] [], S.path [ SA.d "M22 5c0 9-4 12-6 12s-6-3-6-12q0-3 6-3c6 0 6 1 6 3" ] [], S.path [ SA.d "M17.4 9.9c-.8.8-2 .8-2.8 0" ] [], S.path [ SA.d "M10.1 7.1C9 7.2 7.7 7.7 6 8.6c-3.5 2-4.7 3.9-3.7 5.6 4.5 7.8 9.5 8.4 11.2 7.4.9-.5 1.9-2.1 1.9-4.7" ] [], S.path [ SA.d "M9.1 16.5c.3-1.1 1.4-1.7 2.4-1.4" ] [] ]
 
 
 {-| drill
@@ -5153,7 +5664,7 @@ droneIcon options =
 -}
 dropletIcon : List (S.Attribute msg) -> H.Html msg
 dropletIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7" ] [] ]
 
 
 {-| droplet-off
@@ -5167,7 +5678,7 @@ dropletOffIcon options =
 -}
 dropletsIcon : List (S.Attribute msg) -> H.Html msg
 dropletsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z" ] [], S.path [ SA.d "M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05" ] [], S.path [ SA.d "M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97" ] [] ]
 
 
 {-| drum
@@ -5182,6 +5693,13 @@ drumIcon options =
 drumstickIcon : List (S.Attribute msg) -> H.Html msg
 drumstickIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.4 15.63a7.875 6 135 1 1 6.23-6.23 4.5 3.43 135 0 0-6.23 6.23" ] [], S.path [ SA.d "m8.29 12.71-2.6 2.6a2.5 2.5 0 1 0-1.65 4.65A2.5 2.5 0 1 0 8.7 18.3l2.59-2.59" ] [] ]
+
+
+{-| duck
+-}
+duckIcon : List (S.Attribute msg) -> H.Html msg
+duckIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 7.5h.01" ] [], S.path [ SA.d "M17.744 6H20a2 2 0 0 1 0 4h-2.758" ] [], S.path [ SA.d "M9 18H7a5 5 0 0 1-5-5 1 1 0 0 1 1-1h7.5a.5.5 0 0 0 .3-.9 4.5 4.5 0 1 1 5.117.197A4.75 4.75 0 0 1 20 16a8 6 0 0 1-15.87 1.1" ] [] ]
 
 
 {-| dumbbell
@@ -5209,21 +5727,21 @@ earOffIcon options =
 -}
 earbudsIcon : List (S.Attribute msg) -> H.Html msg
 earbudsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 3a4 4 90 00-4 4v12a2 2 90 004 0v-8a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3" ] [], S.path [ SA.d "M6 3a4 4 0 014 4v12a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661A5 5 0 016 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 3a4 4 90 0 0-4 4v12a2 2 90 0 0 4 0v-8a5 5 90 0 0 3.75-1.693 1 1 90 0 0 .25-.661V5.354a1 1 90 0 0-.25-.661A5 5 90 0 0 18 3" ] [], S.path [ SA.d "M6 3a4 4 0 0 1 4 4v12a2 2 0 0 1-4 0v-8a5 5 0 0 1-3.75-1.693A1 1 0 0 1 2 8.646V5.354a1 1 0 0 1 .25-.661A5 5 0 0 1 6 3" ] [] ]
 
 
 {-| earbuds-off
 -}
 earbudsOffIcon : List (S.Attribute msg) -> H.Html msg
 earbudsOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10v9a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661 5 5 0 011.359-1.084" ] [], S.path [ SA.d "M14 14v5a2 2 90 004 0v-1" ] [], S.path [ SA.d "M18 12.343V11a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3a4 4 90 00-4 4v1.343" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10v9a2 2 0 0 1-4 0v-8a5 5 0 0 1-3.75-1.693A1 1 0 0 1 2 8.646V5.354a1 1 0 0 1 .25-.661 5 5 0 0 1 1.359-1.084" ] [], S.path [ SA.d "M14 14v5a2 2 90 0 0 4 0v-1" ] [], S.path [ SA.d "M18 12.343V11a5 5 90 0 0 3.75-1.693 1 1 90 0 0 .25-.661V5.354a1 1 90 0 0-.25-.661A5 5 90 0 0 18 3a4 4 90 0 0-4 4v1.343" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
 
 
 {-| earth
 -}
 earthIcon : List (S.Attribute msg) -> H.Html msg
 earthIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21.54 15H17a2 2 0 0 0-2 2v4.54" ] [], S.path [ SA.d "M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" ] [], S.path [ SA.d "M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21.54 15H17a2 2 0 0 0-2 2v4.54" ] [], S.path [ SA.d "M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" ] [], S.path [ SA.d "M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| earth-lock
@@ -5272,7 +5790,7 @@ eggIcon options =
 -}
 eggFriedIcon : List (S.Attribute msg) -> H.Html msg
 eggFriedIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "11.5", SA.cy "12.5", SA.r "3.5" ] [], S.path [ SA.d "M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "11.5", SA.cy "12.5", SA.r "3.5" ] [], S.path [ SA.d "M3 8c0-3.5 2.5-6 6.5-6 5 0 4.83 3 7.5 5s5 2 5 6c0 4.5-2.5 6.5-7 6.5-2.5 0-2.5 2.5-6 2.5s-7-2-7-5.5c0-3 1.5-3 1.5-5C3.5 10 3 9 3 8" ] [] ]
 
 
 {-| egg-off
@@ -5301,6 +5819,13 @@ eighthNotesIcon options =
 ejectIcon : List (S.Attribute msg) -> H.Html msg
 ejectIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 13a1 1 0 0 1-.72-1.695l7.257-7.668a2 2 0 0 1 2.926 0l7.256 7.668A1 1 0 0 1 20 13z" ] [], S.rect [ SA.x "3", SA.y "17", SA.width "18", SA.height "4", SA.rx "1" ] [] ]
+
+
+{-| elevator
+-}
+elevatorIcon : List (S.Attribute msg) -> H.Html msg
+elevatorIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m18 10 2-2 2 2" ] [], S.path [ SA.d "m18 14 2 2 2-2" ] [], S.path [ SA.d "M2 19h14" ] [], S.path [ SA.d "M4 19V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v12" ] [], S.path [ SA.d "M9 5v14" ] [] ]
 
 
 {-| ellipse
@@ -5335,7 +5860,7 @@ emiratiDirhamIcon options =
 -}
 engineIcon : List (S.Attribute msg) -> H.Html msg
 engineIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 3h6" ] [], S.path [ SA.d "M13 3v4" ] [], S.path [ SA.d "M2 10v6" ] [], S.path [ SA.d "M2 13h4" ] [], S.path [ SA.d "M6 16a2 2 0 002 2h1a2 2 0 011.6.8l.3.4a2 2 0 001.6.8h2.264a2 2 0 001.789-1.106l1.67-3.341a1 1 0 01.895-.553H21a1 1 0 001-1v-4a1 1 0 00-1-1h-3.5a1 1 0 01-.8-.4l-.9-1.2A1 1 0 0015 7h-4a1 1 0 00-.8.4l-.9 1.2a1 1 0 01-.8.4H7a1 1 0 00-1 1z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 3h6" ] [], S.path [ SA.d "M13 3v4" ] [], S.path [ SA.d "M2 10v6" ] [], S.path [ SA.d "M2 13h4" ] [], S.path [ SA.d "M6 16a2 2 0 0 0 2 2h1a2 2 0 0 1 1.6.8l.3.4a2 2 0 0 0 1.6.8h2.264a2 2 0 0 0 1.789-1.106l1.67-3.341a1 1 0 0 1 .895-.553H21a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1h-3.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 7h-4a1 1 0 0 0-.8.4l-.9 1.2a1 1 0 0 1-.8.4H7a1 1 0 0 0-1 1z" ] [] ]
 
 
 {-| equal
@@ -5384,7 +5909,7 @@ eraserIcon options =
 -}
 ethernetPortIcon : List (S.Attribute msg) -> H.Html msg
 ethernetPortIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 8v1" ] [], S.path [ SA.d "M14 8v1" ] [], S.path [ SA.d "M18 8v1" ] [], S.path [ SA.d "M19 17a2 2 0 00-1.765 1.059l-.47.882A2 2 0 0115 20H9a2 2 0 01-1.765-1.059l-.47-.882A2 2 0 005 17H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v9a2 2 0 01-2 2z" ] [], S.path [ SA.d "M6 8v1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 8v1" ] [], S.path [ SA.d "M14 8v1" ] [], S.path [ SA.d "M18 8v1" ] [], S.path [ SA.d "M19 17a2 2 0 0 0-1.765 1.059l-.47.882A2 2 0 0 1 15 20H9a2 2 0 0 1-1.765-1.059l-.47-.882A2 2 0 0 0 5 17H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M6 8v1" ] [] ]
 
 
 {-| euro
@@ -5399,6 +5924,13 @@ euroIcon options =
 evChargerIcon : List (S.Attribute msg) -> H.Html msg
 evChargerIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0v-6.998a2 2 0 0 0-.59-1.42L18 5" ] [], S.path [ SA.d "M14 21V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16" ] [], S.path [ SA.d "M2 21h13" ] [], S.path [ SA.d "M3 7h11" ] [], S.path [ SA.d "m9 11-2 3h3l-2 3" ] [] ]
+
+
+{-| exclamation-mark
+-}
+exclamationMarkIcon : List (S.Attribute msg) -> H.Html msg
+exclamationMarkIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 15V4" ] [], S.path [ SA.d "M12 20h.01" ] [] ]
 
 
 {-| expand
@@ -5440,14 +5972,14 @@ eyeDashedIcon options =
 -}
 eyeOffIcon : List (S.Attribute msg) -> H.Html msg
 eyeOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" ] [], S.path [ SA.d "M14.084 14.158a3 3 0 0 1-4.242-4.242" ] [], S.path [ SA.d "M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49" ] [], S.path [ SA.d "M14.084 14.158a3 3 0 0 1-4.242-4.242" ] [], S.path [ SA.d "M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
 
 
 {-| face-angry
 -}
 faceAngryIcon : List (S.Attribute msg) -> H.Html msg
 faceAngryIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 12v-1.584" ] [], S.path [ SA.d "M17 10a5 5 0 00-3 1" ] [], S.path [ SA.d "M7 10a5 5 0 013 1" ] [], S.path [ SA.d "M9 12v-1.584" ] [], S.path [ SA.d "M9 17a5 5 0 016.001 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 12v-1.584" ] [], S.path [ SA.d "M17 10a5 5 0 0 0-3 1" ] [], S.path [ SA.d "M7 10a5 5 0 0 1 3 1" ] [], S.path [ SA.d "M9 12v-1.584" ] [], S.path [ SA.d "M9 17a5 5 0 0 1 6.001 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| face-expressionless
@@ -5461,7 +5993,7 @@ faceExpressionlessIcon options =
 -}
 faceGrinningIcon : List (S.Attribute msg) -> H.Html msg
 faceGrinningIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M7.084 14.302a5.12 5.12 0 009.833 0 .24.24 0 00-.235-.302H7.32a.24.24 0 00-.235.302" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M7.084 14.302a5.12 5.12 0 0 0 9.833 0 .24.24 0 0 0-.235-.302H7.32a.24.24 0 0 0-.235.302" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| face-neutral
@@ -5475,21 +6007,21 @@ faceNeutralIcon options =
 -}
 faceSlightlyFrowningIcon : List (S.Attribute msg) -> H.Html msg
 faceSlightlyFrowningIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M9 10V9" ] [], S.path [ SA.d "M9 16a5 5 0 016 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M9 10V9" ] [], S.path [ SA.d "M9 16a5 5 0 0 1 6 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| face-slightly-smiling
 -}
 faceSlightlySmilingIcon : List (S.Attribute msg) -> H.Html msg
 faceSlightlySmilingIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16.472 15a6 6 0 01-8.943 0" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16.472 15a6 6 0 0 1-8.943 0" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| face-slightly-smiling-plus
 -}
 faceSlightlySmilingPlusIcon : List (S.Attribute msg) -> H.Html msg
 faceSlightlySmilingPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.267 2.08a10 10 0 108.653 8.653" ] [], S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "M16.472 15a6 6 0 01-8.943 0" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "M9 10V9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.267 2.08a10 10 0 1 0 8.653 8.653" ] [], S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "M16.472 15a6 6 0 0 1-8.943 0" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "M9 10V9" ] [] ]
 
 
 {-| factory
@@ -5503,7 +6035,7 @@ factoryIcon options =
 -}
 fanIcon : List (S.Attribute msg) -> H.Html msg
 fanIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618l1.45-5.412Z" ] [], S.path [ SA.d "M12 12v.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618z" ] [], S.path [ SA.d "M12 12v.01" ] [] ]
 
 
 {-| fast-forward
@@ -5517,14 +6049,14 @@ fastForwardIcon options =
 -}
 faucetIcon : List (S.Attribute msg) -> H.Html msg
 faucetIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.083 5.428 5.57 4.083a2 2 0 10.001 3.834l4.512-1.345" ] [], S.path [ SA.d "M12 8v3" ] [], S.path [ SA.d "m13.917 5.428 4.511-1.345a2 2 0 110 3.834l-4.51-1.345" ] [], S.path [ SA.d "M18 17v-4.006" ] [], S.path [ SA.d "M22 11v8" ] [], S.path [ SA.d "M22 12h-3a1 1 0 00-1 .994h-2.539a4 4 0 00-6.915-.012L7 13a5 5 0 00-5 5v1a1 1 0 001 1h2a1 1 0 001-1v-1a1 1 0 01.995-1l1.552.018a4 4 0 006.907 0L18 17a1 1 0 001 1h3" ] [], S.circle [ SA.cx "12", SA.cy "6", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.083 5.428 5.57 4.083a2 2 0 1 0 .001 3.834l4.512-1.345" ] [], S.path [ SA.d "M12 8v3" ] [], S.path [ SA.d "m13.917 5.428 4.511-1.345a2 2 0 1 1 0 3.834l-4.51-1.345" ] [], S.path [ SA.d "M18 17v-4.006" ] [], S.path [ SA.d "M22 11v8" ] [], S.path [ SA.d "M22 12h-3a1 1 0 0 0-1 .994h-2.539a4 4 0 0 0-6.915-.012L7 13a5 5 0 0 0-5 5v1a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-1a1 1 0 0 1 .995-1l1.552.018a4 4 0 0 0 6.907 0L18 17a1 1 0 0 0 1 1h3" ] [], S.circle [ SA.cx "12", SA.cy "6", SA.r "2" ] [] ]
 
 
 {-| feather
 -}
 featherIcon : List (S.Attribute msg) -> H.Html msg
 featherIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.086 18.412A2 2 0 0112.67 19H5v-7.672a2 2 0 01.586-1.414L11.75 3.75a6 6 0 118.49 8.49z" ] [], S.path [ SA.d "M16 8 2 22" ] [], S.path [ SA.d "M17.488 15H9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.086 18.412A2 2 0 0 1 12.67 19H5v-7.672a2 2 0 0 1 .586-1.414L11.75 3.75a6 6 0 1 1 8.49 8.49z" ] [], S.path [ SA.d "M16 8 2 22" ] [], S.path [ SA.d "M17.488 15H9" ] [] ]
 
 
 {-| fence
@@ -5615,7 +6147,7 @@ fileBarChart2Icon options =
 -}
 fileBoxIcon : List (S.Attribute msg) -> H.Html msg
 fileBoxIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 2v5a1 1 0 001 1h5" ] [], S.path [ SA.d "M14.692 22H18a2 2 0 002-2V8a2.4 2.4 0 00-.706-1.706l-3.588-3.588A2.4 2.4 0 0014 2H6a2 2 0 00-2 2v3.804" ] [], S.path [ SA.d "M2.264 13.752 7 16.5l4.737-2.748" ] [], S.path [ SA.d "M2.995 13.014A2 2 0 002 14.744v3.516a2 2 0 00.996 1.73l3 1.74a2 2 0 002.008 0l3-1.74A2 2 0 0012 18.26v-3.517a2 2 0 00-.995-1.73l-3-1.742a2 2 0 00-1.892-.064z" ] [], S.path [ SA.d "M7 16.5V22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M14.692 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.804" ] [], S.path [ SA.d "M2.264 13.752 7 16.5l4.737-2.748" ] [], S.path [ SA.d "M2.995 13.014A2 2 0 0 0 2 14.744v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 12 18.26v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z" ] [], S.path [ SA.d "M7 16.5V22" ] [] ]
 
 
 {-| file-braces
@@ -5685,7 +6217,7 @@ fileCheckCornerIcon options =
 -}
 fileClockIcon : List (S.Attribute msg) -> H.Html msg
 fileClockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 22h2a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v2.85" ] [], S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M8 14v2.2l1.6 1" ] [], S.circle [ SA.cx "8", SA.cy "16", SA.r "6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M14.5 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v4.512" ] [], S.path [ SA.d "M7 15.5v1.7l1 .625" ] [], S.circle [ SA.cx "7", SA.cy "17", SA.r "5" ] [] ]
 
 
 {-| file-code
@@ -5727,7 +6259,7 @@ fileCog2Icon options =
 -}
 fileDatabaseIcon : List (S.Attribute msg) -> H.Html msg
 fileDatabaseIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12v8a5 2 0 01-10 0v-8" ] [], S.path [ SA.d "M12 16a5 2 0 01-10 0" ] [], S.path [ SA.d "M14 2v5a1 1 0 001 1h5" ] [], S.path [ SA.d "M4 6.3V4a2 2 0 012-2h8a2.4 2.4 0 011.706.706l3.588 3.588A2.4 2.4 0 0120 8v12a2 2 0 01-2 2h-2.43" ] [], S.ellipse [ SA.cx "7", SA.cy "12", SA.rx "5", SA.ry "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12v8a5 2 0 0 1-10 0v-8" ] [], S.path [ SA.d "M12 16a5 2 0 0 1-10 0" ] [], S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M4 6.3V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-2.43" ] [], S.ellipse [ SA.cx "7", SA.cy "12", SA.rx "5", SA.ry "2" ] [] ]
 
 
 {-| file-diff
@@ -5790,7 +6322,7 @@ fileImageIcon options =
 -}
 fileInputIcon : List (S.Attribute msg) -> H.Html msg
 fileInputIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1" ] [], S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M2 15h10" ] [], S.path [ SA.d "m9 18 3-3-3-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1" ] [], S.path [ SA.d "M4 15h8" ] [], S.path [ SA.d "m9 18 3-3-3-3" ] [] ]
 
 
 {-| file-braces
@@ -5874,7 +6406,7 @@ fileMusicIcon options =
 -}
 fileOutputIcon : List (S.Attribute msg) -> H.Html msg
 fileOutputIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4.226 20.925A2 2 0 0 0 6 22h12a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.127" ] [], S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "m5 11-3 3" ] [], S.path [ SA.d "m5 17-3-3h10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M4 9.344V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-1.821-1.172" ] [], S.path [ SA.d "m7 12-3 3" ] [], S.path [ SA.d "m7 18-3-3h8" ] [] ]
 
 
 {-| file-pen
@@ -5930,14 +6462,14 @@ filePlusCornerIcon options =
 -}
 fileQuestionIcon : List (S.Attribute msg) -> H.Html msg
 fileQuestionIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M12 17h.01" ] [], S.path [ SA.d "M9.1 9a3 3 0 0 1 5.82 1c0 2-3 3-3 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| file-question-mark
 -}
 fileQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
 fileQuestionMarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M12 17h.01" ] [], S.path [ SA.d "M9.1 9a3 3 0 0 1 5.82 1c0 2-3 3-3 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| file-scan
@@ -6022,6 +6554,13 @@ fileTerminalIcon options =
 fileTextIcon : List (S.Attribute msg) -> H.Html msg
 fileTextIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" ] [], S.path [ SA.d "M14 2v5a1 1 0 0 0 1 1h5" ] [], S.path [ SA.d "M10 9H8" ] [], S.path [ SA.d "M16 13H8" ] [], S.path [ SA.d "M16 17H8" ] [] ]
+
+
+{-| file-text-sparkles
+-}
+fileTextSparklesIcon : List (S.Attribute msg) -> H.Html msg
+fileTextSparklesIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 9H8" ] [], S.path [ SA.d "M12.536 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8" ] [], S.path [ SA.d "M13.5 17H8" ] [], S.path [ SA.d "M15 8a1 1 0 0 1-1-1V2a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8z" ] [], S.path [ SA.d "M16 13H8" ] [], S.path [ SA.d "M18 22v-4" ] [], S.path [ SA.d "M20 20h-4" ] [], S.path [ SA.d "M20 8v1.127" ] [], S.path [ SA.d "M21 13v2" ] [], S.path [ SA.d "M22 14h-2" ] [] ]
 
 
 {-| file-type
@@ -6175,14 +6714,14 @@ fireExtinguisherIcon options =
 -}
 fishIcon : List (S.Attribute msg) -> H.Html msg
 fishIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z" ] [], S.path [ SA.d "M18 12v.5" ] [], S.path [ SA.d "M16 17.93a9.77 9.77 0 0 1 0-11.86" ] [], S.path [ SA.d "M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" ] [], S.path [ SA.d "M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" ] [], S.path [ SA.d "m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6.5 12c.94-3.46 4.94-6 8.5-6s6.06 2.54 7 6c-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6" ] [], S.path [ SA.d "M18 12v.5" ] [], S.path [ SA.d "M16 17.93a9.77 9.77 0 0 1 0-11.86" ] [], S.path [ SA.d "M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33" ] [], S.path [ SA.d "M10.46 7.26C10.2 5.88 9.17 4.24 8 3h5.8a2 2 0 0 1 1.98 1.67l.23 1.4" ] [], S.path [ SA.d "m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98" ] [] ]
 
 
 {-| fish-off
 -}
 fishOffIcon : List (S.Attribute msg) -> H.Html msg
 fishOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 12.47v.03m0-.5v.47m-.475 5.056A6.744 6.744 0 0 1 15 18c-3.56 0-7.56-2.53-8.5-6 .348-1.28 1.114-2.433 2.121-3.38m3.444-2.088A8.802 8.802 0 0 1 15 6c3.56 0 6.06 2.54 7 6-.309 1.14-.786 2.177-1.413 3.058" ] [], S.path [ SA.d "M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33m7.48-4.372A9.77 9.77 0 0 1 16 6.07m0 11.86a9.77 9.77 0 0 1-1.728-3.618" ] [], S.path [ SA.d "m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98M8.53 3h5.27a2 2 0 0 1 1.98 1.67l.23 1.4M2 2l20 20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 12.47v.03m0-.5v.47m-.475 5.056A6.7 6.7 0 0 1 15 18c-3.56 0-7.56-2.53-8.5-6 .348-1.28 1.114-2.433 2.121-3.38m3.444-2.088A8.8 8.8 0 0 1 15 6c3.56 0 6.06 2.54 7 6-.309 1.14-.786 2.177-1.413 3.058" ] [], S.path [ SA.d "M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33m7.48-4.372A9.8 9.8 0 0 1 16 6.07m0 11.86a9.8 9.8 0 0 1-1.728-3.618" ] [], S.path [ SA.d "m16.01 17.93-.23 1.4A2 2 0 0 1 13.8 21H9.5a5.96 5.96 0 0 0 1.49-3.98M8.53 3h5.27a2 2 0 0 1 1.98 1.67l.23 1.4M2 2l20 20" ] [] ]
 
 
 {-| fish-symbol
@@ -6245,14 +6784,14 @@ flameIcon options =
 -}
 flameKindlingIcon : List (S.Attribute msg) -> H.Html msg
 flameKindlingIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2Z" ] [], S.path [ SA.d "m5 22 14-4" ] [], S.path [ SA.d "m5 18 14 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 17 10a5 5 0 1 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C8 4.5 11 2 12 2" ] [], S.path [ SA.d "m5 22 14-4" ] [], S.path [ SA.d "m5 18 14 4" ] [] ]
 
 
 {-| flashlight
 -}
 flashlightIcon : List (S.Attribute msg) -> H.Html msg
 flashlightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v1" ] [], S.path [ SA.d "M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z" ] [], S.path [ SA.d "M6 6h12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v1" ] [], S.path [ SA.d "M17 2a1 1 0 0 1 1 1v4a3 3 0 0 1-.6 1.8l-.6.8A4 4 0 0 0 16 12v8a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-8a4 4 0 0 0-.8-2.4l-.6-.8A3 3 0 0 1 6 7V3a1 1 0 0 1 1-1z" ] [], S.path [ SA.d "M6 6h12" ] [] ]
 
 
 {-| flashlight-off
@@ -6283,32 +6822,32 @@ flaskRoundIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2v6.292a7 7 0 1 0 4 0V2" ] [], S.path [ SA.d "M5 15h14" ] [], S.path [ SA.d "M8.5 2h7" ] [] ]
 
 
-{-| square-centerline-dashed-horizontal
+{-| square-axis-dashed-vertical
 -}
 flipHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 flipHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h3" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M12 2v2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" ] [] ]
 
 
-{-| triangles-centerline-dashed-horizontal
+{-| carets-to-axis-dashed-horizontal
 -}
 flipHorizontal2Icon : List (S.Attribute msg) -> H.Html msg
 flipHorizontal2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M7.298 20.288A1 1 0 008 22h8a1 1 0 00.703-1.712l-3.991-3.99a1 1 0 00-1.424-.001z" ] [], S.path [ SA.d "M7.298 3.712A1 1 0 018 2h8a1 1 0 01.703 1.712l-3.991 3.99a1 1 0 01-1.424.001z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M7.298 20.288A1 1 0 0 0 8 22h8a1 1 0 0 0 .703-1.712l-3.991-3.99a1 1 0 0 0-1.424-.001z" ] [], S.path [ SA.d "M7.298 3.712A1 1 0 0 1 8 2h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z" ] [] ]
 
 
-{-| square-centerline-dashed-vertical
+{-| square-axis-dashed-horizontal
 -}
 flipVerticalIcon : List (S.Attribute msg) -> H.Html msg
 flipVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [] ]
 
 
-{-| triangles-centerline-dashed-vertical
+{-| carets-to-axis-dashed-vertical
 -}
 flipVertical2Icon : List (S.Attribute msg) -> H.Html msg
 flipVertical2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M20.288 16.703A1 1 0 0022 16V8a1 1 0 00-1.712-.703l-3.99 3.991a1 1 0 00-.001 1.424z" ] [], S.path [ SA.d "M3.712 16.703A1 1 0 012 16V8a1 1 0 011.712-.703l3.99 3.991a1 1 0 01.001 1.424z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M20.288 16.703A1 1 0 0 0 22 16V8a1 1 0 0 0-1.712-.703l-3.99 3.991a1 1 0 0 0-.001 1.424z" ] [], S.path [ SA.d "M3.712 16.703A1 1 0 0 1 2 16V8a1 1 0 0 1 1.712-.703l3.99 3.991a1 1 0 0 1 .001 1.424z" ] [] ]
 
 
 {-| flower
@@ -6322,7 +6861,7 @@ flowerIcon options =
 -}
 flower2Icon : List (S.Attribute msg) -> H.Html msg
 flower2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" ] [], S.circle [ SA.cx "12", SA.cy "8", SA.r "2" ] [], S.path [ SA.d "M12 10v12" ] [], S.path [ SA.d "M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5Z" ] [], S.path [ SA.d "M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" ] [], S.circle [ SA.cx "12", SA.cy "8", SA.r "2" ] [], S.path [ SA.d "M12 10v12" ] [], S.path [ SA.d "M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" ] [], S.path [ SA.d "M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" ] [] ]
 
 
 {-| focus
@@ -6332,18 +6871,18 @@ focusIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "3" ] [], S.path [ SA.d "M3 7V5a2 2 0 0 1 2-2h2" ] [], S.path [ SA.d "M17 3h2a2 2 0 0 1 2 2v2" ] [], S.path [ SA.d "M21 17v2a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M7 21H5a2 2 0 0 1-2-2v-2" ] [] ]
 
 
-{-| fold-horizontal
+{-| arrows-to-axis-dashed-vertical
 -}
 foldHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 foldHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12h6" ] [], S.path [ SA.d "M22 12h-6" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "m19 9-3 3 3 3" ] [], S.path [ SA.d "m5 15 3-3-3-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10V8" ] [], S.path [ SA.d "M12 16v-2" ] [], S.path [ SA.d "M12 22v-2" ] [], S.path [ SA.d "M12 4V2" ] [], S.path [ SA.d "M16 12h6" ] [], S.path [ SA.d "m19 15-3-3 3-3" ] [], S.path [ SA.d "M2 12h6" ] [], S.path [ SA.d "m5 15 3-3-3-3" ] [] ]
 
 
-{-| fold-vertical
+{-| arrows-to-axis-dashed-horizontal
 -}
 foldVerticalIcon : List (S.Attribute msg) -> H.Html msg
 foldVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-6" ] [], S.path [ SA.d "M12 8V2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "m15 19-3-3-3 3" ] [], S.path [ SA.d "m15 5-3 3-3-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M12 22v-6" ] [], S.path [ SA.d "M12 8V2" ] [], S.path [ SA.d "m15 19-3-3-3 3" ] [], S.path [ SA.d "m15 5-3 3-3-3" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [] ]
 
 
 {-| folder
@@ -6364,7 +6903,14 @@ folderArchiveIcon options =
 -}
 folderBookmarkIcon : List (S.Attribute msg) -> H.Html msg
 folderBookmarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V6" ] [], S.path [ SA.d "M20 20a2 2 0 002-2V8a2 2 0 00-2-2h-7.9a2 2 0 01-1.69-.9L9.6 3.9A2 2 0 007.93 3H4a2 2 0 00-2 2v13a2 2 0 002 2z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 6v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V6" ] [], S.path [ SA.d "M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z" ] [] ]
+
+
+{-| folder-box
+-}
+folderBoxIcon : List (S.Attribute msg) -> H.Html msg
+folderBoxIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8.25 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.95" ] [], S.path [ SA.d "M12.264 13.752 17 16.5l4.737-2.748" ] [], S.path [ SA.d "M12.995 13.014a2 2 0 0 0-.995 1.73v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 22 18.26v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z" ] [], S.path [ SA.d "M17 16.5V22" ] [] ]
 
 
 {-| folder-check
@@ -6378,7 +6924,7 @@ folderCheckIcon options =
 -}
 folderClockIcon : List (S.Attribute msg) -> H.Html msg
 folderClockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 14v2.2l1.6 1" ] [], S.path [ SA.d "M7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2" ] [], S.circle [ SA.cx "16", SA.cy "16", SA.r "6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 15.5v1.7l1 .625" ] [], S.path [ SA.d "M8.512 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.516" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "5" ] [] ]
 
 
 {-| folder-closed
@@ -6413,7 +6959,7 @@ folderCog2Icon options =
 -}
 folderDotIcon : List (S.Attribute msg) -> H.Html msg
 folderDotIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" ] [], S.circle [ SA.cx "12", SA.cy "13", SA.r "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2" ] [], S.circle [ SA.cx "12", SA.cy "13", SA.r "1" ] [] ]
 
 
 {-| folder-down
@@ -6455,14 +7001,14 @@ folderHeartIcon options =
 -}
 folderInputIcon : List (S.Attribute msg) -> H.Html msg
 folderInputIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1" ] [], S.path [ SA.d "M2 13h10" ] [], S.path [ SA.d "m9 16 3-3-3-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 13h8" ] [], S.path [ SA.d "M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1" ] [], S.path [ SA.d "m7 16 3-3-3-3" ] [] ]
 
 
 {-| folder-kanban
 -}
 folderKanbanIcon : List (S.Attribute msg) -> H.Html msg
 folderKanbanIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" ] [], S.path [ SA.d "M8 10v4" ] [], S.path [ SA.d "M12 10v2" ] [], S.path [ SA.d "M16 10v6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2" ] [], S.path [ SA.d "M8 10v4" ] [], S.path [ SA.d "M12 10v2" ] [], S.path [ SA.d "M16 10v6" ] [] ]
 
 
 {-| folder-key
@@ -6486,6 +7032,13 @@ folderMinusIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 13h6" ] [], S.path [ SA.d "M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" ] [] ]
 
 
+{-| folder-network
+-}
+folderNetworkIcon : List (S.Attribute msg) -> H.Html msg
+folderNetworkIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v4" ] [], S.path [ SA.d "M17 4a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z" ] [], S.path [ SA.d "M21 20h-7" ] [], S.path [ SA.d "M3 20h7" ] [], S.circle [ SA.cx "12", SA.cy "20", SA.r "2" ] [] ]
+
+
 {-| folder-open
 -}
 folderOpenIcon : List (S.Attribute msg) -> H.Html msg
@@ -6504,7 +7057,7 @@ folderOpenDotIcon options =
 -}
 folderOutputIcon : List (S.Attribute msg) -> H.Html msg
 folderOutputIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 7.5V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-1.5" ] [], S.path [ SA.d "M2 13h10" ] [], S.path [ SA.d "m5 10-3 3 3 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 13h8" ] [], S.path [ SA.d "M2 7.37V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-1.796-1" ] [], S.path [ SA.d "m5 10-3 3 3 3" ] [] ]
 
 
 {-| folder-pen
@@ -6521,11 +7074,18 @@ folderPlusIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10v6" ] [], S.path [ SA.d "M9 13h6" ] [], S.path [ SA.d "M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" ] [] ]
 
 
+{-| folder-plus-corner
+-}
+folderPlusCornerIcon : List (S.Attribute msg) -> H.Html msg
+folderPlusCornerIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 17h6" ] [], S.path [ SA.d "M19 14v6" ] [], S.path [ SA.d "M22 11.354V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9.354" ] [] ]
+
+
 {-| folder-root
 -}
 folderRootIcon : List (S.Attribute msg) -> H.Html msg
 folderRootIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z" ] [], S.circle [ SA.cx "12", SA.cy "13", SA.r "2" ] [], S.path [ SA.d "M12 15v5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2" ] [], S.circle [ SA.cx "12", SA.cy "13", SA.r "2" ] [], S.path [ SA.d "M12 15v5" ] [] ]
 
 
 {-| folder-search
@@ -6574,14 +7134,14 @@ folderUpIcon options =
 -}
 folderUserIcon : List (S.Attribute msg) -> H.Html msg
 folderUserIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.255" ] [], S.path [ SA.d "M22 22a4 4 0 0 0-8 0" ] [], S.circle [ SA.cx "18", SA.cy "15", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.255" ] [], S.path [ SA.d "M22 22a4 4 0 0 0-8 0" ] [], S.circle [ SA.cx "18", SA.cy "15", SA.r "3" ] [] ]
 
 
 {-| folder-users
 -}
 folderUsersIcon : List (S.Attribute msg) -> H.Html msg
 folderUsersIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.255" ] [], S.circle [ SA.cx "13", SA.cy "15", SA.r "3" ] [], S.path [ SA.d "M17 22a4 4 0 0 0-8 0" ] [], S.path [ SA.d "M22 22A4 4 0 0 0 20.24 18.686 1 1 0 0 1 20.1 17.143 3 3 0 0 0 19.5 12.402" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v1.255" ] [], S.circle [ SA.cx "13", SA.cy "15", SA.r "3" ] [], S.path [ SA.d "M17 22a4 4 0 0 0-8 0" ] [], S.path [ SA.d "M22 22a4 4 0 0 0-1.76-3.314 1 1 0 0 1-.14-1.543 3 3 0 0 0-.6-4.741" ] [] ]
 
 
 {-| folder-x
@@ -6598,25 +7158,39 @@ foldersIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 5a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z" ] [], S.path [ SA.d "M3 8.268a2 2 0 0 0-1 1.738V19a2 2 0 0 0 2 2h11a2 2 0 0 0 1.732-1" ] [] ]
 
 
+{-| football
+-}
+footballIcon : List (S.Attribute msg) -> H.Html msg
+footballIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12 7.055-4.703 3.417-2.905-.944" ] [], S.path [ SA.d "m15.651 21.312 1.051-2.84-1.795-2.471 1.797-5.53L12 7.056V4" ] [], S.path [ SA.d "m16.702 18.472 3.026-.122" ] [], S.path [ SA.d "m16.704 10.472 2.905-.944.819-2.915" ] [], S.path [ SA.d "m19.609 9.528 2.376 1.877" ] [], S.path [ SA.d "m3.573 6.612.819 2.916-2.376 1.877" ] [], S.path [ SA.d "M7.297 10.472 9.094 16h5.813" ] [], S.path [ SA.d "m8.35 21.312-1.052-2.84-3.026-.122" ] [], S.path [ SA.d "m9.094 16-1.796 2.472" ] [], S.path [ SA.d "M9.48 2.32 12 4l2.52-1.68" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+
+
+{-| football-helmet
+-}
+footballHelmetIcon : List (S.Attribute msg) -> H.Html msg
+footballHelmetIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 13a3 3 0 0 1 3-3h6.577c.632 0 1.107-.582.906-1.181A10 10 0 1 0 4.797 18.936 3.63 3.63 0 0 0 11 16.368z" ] [], S.path [ SA.d "M11 14h9a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2 5 5 0 0 1-5-5v-3" ] [], S.path [ SA.d "M22 18H10.7" ] [], S.path [ SA.d "M7 14h.01" ] [] ]
+
+
 {-| footprints
 -}
 footprintsIcon : List (S.Attribute msg) -> H.Html msg
 footprintsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" ] [], S.path [ SA.d "M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" ] [], S.path [ SA.d "M16 17h4" ] [], S.path [ SA.d "M4 13h4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0" ] [], S.path [ SA.d "M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0" ] [], S.path [ SA.d "M16 17h4" ] [], S.path [ SA.d "M4 13h4" ] [] ]
 
 
 {-| utensils
 -}
 forkKnifeIcon : List (S.Attribute msg) -> H.Html msg
 forkKnifeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" ] [], S.path [ SA.d "M7 2v20" ] [], S.path [ SA.d "M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" ] [], S.path [ SA.d "M7 2v20" ] [], S.path [ SA.d "M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" ] [] ]
 
 
 {-| utensils-crossed
 -}
 forkKnifeCrossedIcon : List (S.Attribute msg) -> H.Html msg
 forkKnifeCrossedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8" ] [], S.path [ SA.d "M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7" ] [], S.path [ SA.d "m2.1 21.8 6.4-6.3" ] [], S.path [ SA.d "m19 5-7 7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8" ] [], S.path [ SA.d "M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0zm0 0 7 7" ] [], S.path [ SA.d "m2.1 21.8 6.4-6.3" ] [], S.path [ SA.d "m19 5-7 7" ] [] ]
 
 
 {-| forklift
@@ -6658,7 +7232,7 @@ frameIcon options =
 -}
 frownIcon : List (S.Attribute msg) -> H.Html msg
 frownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M9 10V9" ] [], S.path [ SA.d "M9 16a5 5 0 016 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M9 10V9" ] [], S.path [ SA.d "M9 16a5 5 0 0 1 6 0" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| fuel
@@ -6707,7 +7281,7 @@ funnelXIcon options =
 -}
 galaxyIcon : List (S.Attribute msg) -> H.Html msg
 galaxyIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.005 15.108a5.041 6.52 28.25 00-8.008-6.217 5.041 6.52 28.25 008.008 6.217A11.884 7.288-60.76 014.029 7.001" ] [], S.path [ SA.d "M17 21h.01" ] [], S.path [ SA.d "M7 3h.01" ] [], S.path [ SA.d "M7.997 8.891a11.885 7.288-60.756 0111.977 8.107" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "1", SA.fill "currentColor" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.005 15.108a5.041 6.52 28.25 0 0-8.008-6.217 5.041 6.52 28.25 0 0 8.008 6.217A11.884 7.288-60.76 0 1 4.029 7.001" ] [], S.path [ SA.d "M17 21h.01" ] [], S.path [ SA.d "M7 3h.01" ] [], S.path [ SA.d "M7.997 8.891a11.885 7.288-60.756 0 1 11.977 8.107" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "1", SA.fill "currentColor" ] [] ]
 
 
 {-| gallery-horizontal
@@ -6756,7 +7330,7 @@ gamepadIcon options =
 -}
 gamepad2Icon : List (S.Attribute msg) -> H.Html msg
 gamepad2Icon options =
-    S.svg (baseOptions ++ options) [ S.line [ SA.x1 "6", SA.x2 "10", SA.y1 "11", SA.y2 "11" ] [], S.line [ SA.x1 "8", SA.x2 "8", SA.y1 "9", SA.y2 "13" ] [], S.line [ SA.x1 "15", SA.x2 "15.01", SA.y1 "12", SA.y2 "12" ] [], S.line [ SA.x1 "18", SA.x2 "18.01", SA.y1 "10", SA.y2 "10" ] [], S.path [ SA.d "M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.line [ SA.x1 "6", SA.x2 "10", SA.y1 "11", SA.y2 "11" ] [], S.line [ SA.x1 "8", SA.x2 "8", SA.y1 "9", SA.y2 "13" ] [], S.line [ SA.x1 "15", SA.x2 "15.01", SA.y1 "12", SA.y2 "12" ] [], S.line [ SA.x1 "18", SA.x2 "18.01", SA.y1 "10", SA.y2 "10" ] [], S.path [ SA.d "M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" ] [] ]
 
 
 {-| gamepad-directional
@@ -6826,28 +7400,28 @@ gemIcon options =
 -}
 georgianLariIcon : List (S.Attribute msg) -> H.Html msg
 georgianLariIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10V3" ] [], S.path [ SA.d "M14 10V3" ] [], S.path [ SA.d "M19 13a7 7 0 10-7 7" ] [], S.path [ SA.d "M5 20h14" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10V3" ] [], S.path [ SA.d "M14 10V3" ] [], S.path [ SA.d "M19 13a7 7 0 1 0-7 7" ] [], S.path [ SA.d "M5 20h14" ] [] ]
 
 
 {-| germ
 -}
 germIcon : List (S.Attribute msg) -> H.Html msg
 germIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 2 .925 1.848" ] [], S.path [ SA.d "M13 15h.01" ] [], S.path [ SA.d "m16 21-1-2.472" ] [], S.path [ SA.d "m19 2-1 1.804" ] [], S.path [ SA.d "m2 19 2.746-1.373" ] [], S.path [ SA.d "m22 16-2.474-2.13" ] [], S.path [ SA.d "m22 5-1.804 1" ] [], S.path [ SA.d "m3 10 2 2" ] [], S.path [ SA.d "M9 16h.01" ] [], S.path [ SA.d "M9 20v2" ] [], S.path [ SA.d "M9.33 7.035c-.51 1.478-1.786 2.93-3.09 3.794A5 5 0 009 20a12.1 12.1 0 0011.902-9.916A6 6 0 009.33 7.035" ] [], S.circle [ SA.cx "15", SA.cy "9", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 2 .925 1.848" ] [], S.path [ SA.d "M13 15h.01" ] [], S.path [ SA.d "m16 21-1-2.472" ] [], S.path [ SA.d "m19 2-1 1.804" ] [], S.path [ SA.d "m2 19 2.746-1.373" ] [], S.path [ SA.d "m22 16-2.474-2.13" ] [], S.path [ SA.d "m22 5-1.804 1" ] [], S.path [ SA.d "m3 10 2 2" ] [], S.path [ SA.d "M9 16h.01" ] [], S.path [ SA.d "M9 20v2" ] [], S.path [ SA.d "M9.33 7.035c-.51 1.478-1.786 2.93-3.09 3.794A5 5 0 0 0 9 20a12.1 12.1 0 0 0 11.902-9.916A6 6 0 0 0 9.33 7.035" ] [], S.circle [ SA.cx "15", SA.cy "9", SA.r "2" ] [] ]
 
 
 {-| germ-off
 -}
 germOffIcon : List (S.Attribute msg) -> H.Html msg
 germOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 2 .925 1.848" ] [], S.path [ SA.d "M13 15h.01" ] [], S.path [ SA.d "M13.424 7.768a2 2 0 112.808 2.808" ] [], S.path [ SA.d "m16 21-1-2.472" ] [], S.path [ SA.d "M16.988 16.988A12 12 0 019 20a5 5 0 01-2.759-9.171 8.8 8.8 0 002.307-2.28" ] [], S.path [ SA.d "m19 2-1 1.804" ] [], S.path [ SA.d "m2 19 2.746-1.373" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "m22 16-2.474-2.13a12 12 0 001.376-3.786 6 6 0 00-10.313-5.151" ] [], S.path [ SA.d "m22 5-1.804 1" ] [], S.path [ SA.d "m3 10 2 2" ] [], S.path [ SA.d "M9 16h.01" ] [], S.path [ SA.d "M9 20v2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 2 .925 1.848" ] [], S.path [ SA.d "M13 15h.01" ] [], S.path [ SA.d "M13.424 7.768a2 2 0 1 1 2.808 2.808" ] [], S.path [ SA.d "m16 21-1-2.472" ] [], S.path [ SA.d "M16.988 16.988A12 12 0 0 1 9 20a5 5 0 0 1-2.759-9.171 8.8 8.8 0 0 0 2.307-2.28" ] [], S.path [ SA.d "m19 2-1 1.804" ] [], S.path [ SA.d "m2 19 2.746-1.373" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "m22 16-2.474-2.13a12 12 0 0 0 1.376-3.786 6 6 0 0 0-10.313-5.151" ] [], S.path [ SA.d "m22 5-1.804 1" ] [], S.path [ SA.d "m3 10 2 2" ] [], S.path [ SA.d "M9 16h.01" ] [], S.path [ SA.d "M9 20v2" ] [] ]
 
 
 {-| ghost
 -}
 ghostIcon : List (S.Attribute msg) -> H.Html msg
 ghostIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10v1" ] [], S.path [ SA.d "M7.528 20.472a1.6 1.6 0 012.277 0l1.057 1.056a1.6 1.6 0 002.276 0l1.057-1.056a1.6 1.6 0 012.277 0l1.114 1.114a1.4 1.4 0 002.414-1V10a8 8 0 00-16 0v10.586a1.4 1.4 0 002.414 1z" ] [], S.path [ SA.d "M9 10v1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10v1" ] [], S.path [ SA.d "M7.528 20.472a1.6 1.6 0 0 1 2.277 0l1.057 1.056a1.6 1.6 0 0 0 2.276 0l1.057-1.056a1.6 1.6 0 0 1 2.277 0l1.114 1.114a1.4 1.4 0 0 0 2.414-1V10a8 8 0 0 0-16 0v10.586a1.4 1.4 0 0 0 2.414 1z" ] [], S.path [ SA.d "M9 10v1" ] [] ]
 
 
 {-| gift
@@ -6875,7 +7449,7 @@ gitBranchMinusIcon options =
 -}
 gitBranchPlusIcon : List (S.Attribute msg) -> H.Html msg
 gitBranchPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 3v12" ] [], S.path [ SA.d "M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" ] [], S.path [ SA.d "M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" ] [], S.path [ SA.d "M15 6a9 9 0 0 0-9 9" ] [], S.path [ SA.d "M18 15v6" ] [], S.path [ SA.d "M21 18h-6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 3v12" ] [], S.path [ SA.d "M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6" ] [], S.path [ SA.d "M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6" ] [], S.path [ SA.d "M15 6a9 9 0 0 0-9 9" ] [], S.path [ SA.d "M18 15v6" ] [], S.path [ SA.d "M21 18h-6" ] [] ]
 
 
 {-| git-commit-horizontal
@@ -7008,14 +7582,14 @@ globeIcon options =
 -}
 globe2Icon : List (S.Attribute msg) -> H.Html msg
 globe2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21.54 15H17a2 2 0 0 0-2 2v4.54" ] [], S.path [ SA.d "M7 3.34V5a3 3 0 0 0 3 3a2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" ] [], S.path [ SA.d "M11 21.95V18a2 2 0 0 0-2-2a2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21.54 15H17a2 2 0 0 0-2 2v4.54" ] [], S.path [ SA.d "M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" ] [], S.path [ SA.d "M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| globe-ban
 -}
 globeBanIcon : List (S.Attribute msg) -> H.Html msg
 globeBanIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22a14.48 14.48 0 01-4.008-10C7.993 9.136 9 5.258 11 2.05A10 10 0 0012 22" ] [], S.path [ SA.d "m15.172 3.172 5.656 5.656" ] [], S.path [ SA.d "M15.86 14a14.5 14.5 0 01-3.859 8 10 10 0 009.949-9" ] [], S.path [ SA.d "M2 12h10.5" ] [], S.circle [ SA.cx "18", SA.cy "6", SA.r "4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22a14.48 14.48 0 0 1-4.008-10C7.993 9.136 9 5.258 11 2.05A10 10 0 0 0 12 22" ] [], S.path [ SA.d "m15.172 3.172 5.656 5.656" ] [], S.path [ SA.d "M15.86 14a14.5 14.5 0 0 1-3.859 8 10 10 0 0 0 9.949-9" ] [], S.path [ SA.d "M2 12h10.5" ] [], S.circle [ SA.cx "18", SA.cy "6", SA.r "4" ] [] ]
 
 
 {-| globe-check
@@ -7025,11 +7599,18 @@ globeCheckIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 6 2 2 4-4" ] [], S.path [ SA.d "M2 12h20A10 10 0 1 1 12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 4-10" ] [] ]
 
 
+{-| globe-clock
+-}
+globeClockIcon : List (S.Attribute msg) -> H.Html msg
+globeClockIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.5 15.758A14.5 14.5 0 0 1 12.001 22 10 10 0 0 1 9.5 2.316" ] [], S.path [ SA.d "M17 5.5v1.7l1 .625" ] [], S.path [ SA.d "M2 12h7.5" ] [], S.path [ SA.d "M21.678 14.5a10 10 0 0 1-9.677 7.5 14.48 14.48 0 0 1-4.009-10 16 16 0 0 1 .307-3" ] [], S.circle [ SA.cx "17", SA.cy "7", SA.r "5" ] [] ]
+
+
 {-| globe-code
 -}
 globeCodeIcon : List (S.Attribute msg) -> H.Html msg
 globeCodeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.5 10 13 7.5 15.5 5" ] [], S.path [ SA.d "M15.861 14A14.5 14.5 0 0112 22a14.48 14.48 0 010-20 10 10 0 109.888 11.5" ] [], S.path [ SA.d "M19.5 5 22 7.5 19.5 10" ] [], S.path [ SA.d "M2 12h8.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.5 10 13 7.5 15.5 5" ] [], S.path [ SA.d "M15.861 14A14.5 14.5 0 0 1 12 22a14.48 14.48 0 0 1 0-20 10 10 0 1 0 9.888 11.5" ] [], S.path [ SA.d "M19.5 5 22 7.5 19.5 10" ] [], S.path [ SA.d "M2 12h8.5" ] [] ]
 
 
 {-| globe-lock
@@ -7050,7 +7631,7 @@ globeOffIcon options =
 -}
 globePlusIcon : List (S.Attribute msg) -> H.Html msg
 globePlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.929 10.563A14.5 14.5 0 0112 22a1 1 0 010-20 15 15 0 01.68.768" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "M21.92 10.734A10 10 0 0112 22a14.5 14.5 0 010-20 10 10 0 011.266.08" ] [], S.path [ SA.d "M22 12H2" ] [], S.path [ SA.d "M22 5h-6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.929 10.563A14.5 14.5 0 0 1 12 22a1 1 0 0 1 0-20 15 15 0 0 1 .68.768" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "M21.92 10.734A10 10 0 0 1 12 22a14.5 14.5 0 0 1 0-20 10 10 0 0 1 1.266.08" ] [], S.path [ SA.d "M22 12H2" ] [], S.path [ SA.d "M22 5h-6" ] [] ]
 
 
 {-| globe-x
@@ -7067,6 +7648,13 @@ goalIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13V2l8 4-8 4" ] [], S.path [ SA.d "M20.561 10.222a9 9 0 1 1-12.55-5.29" ] [], S.path [ SA.d "M8.002 9.997a5 5 0 1 0 8.9 2.02" ] [] ]
 
 
+{-| golf-ball
+-}
+golfBallIcon : List (S.Attribute msg) -> H.Html msg
+golfBallIcon options =
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M10 16h.01" ] [], S.path [ SA.d "M13 13h.01" ] [], S.path [ SA.d "M14 17h.01" ] [], S.path [ SA.d "M16 10h.01" ] [], S.path [ SA.d "M17 14h.01" ] [] ]
+
+
 {-| gpu
 -}
 gpuIcon : List (S.Attribute msg) -> H.Html msg
@@ -7078,7 +7666,7 @@ gpuIcon options =
 -}
 grabIcon : List (S.Attribute msg) -> H.Html msg
 grabIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 11.5V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4" ] [], S.path [ SA.d "M14 10V8a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M10 9.9V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v5" ] [], S.path [ SA.d "M6 14a2 2 0 0 0-2-2a2 2 0 0 0-2 2" ] [], S.path [ SA.d "M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4" ] [], S.path [ SA.d "M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5" ] [], S.path [ SA.d "M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2" ] [], S.path [ SA.d "M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0" ] [] ]
 
 
 {-| graduation-cap
@@ -7100,6 +7688,20 @@ grapeIcon options =
 graphHubIcon : List (S.Attribute msg) -> H.Html msg
 graphHubIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "7", SA.r "4" ] [], S.circle [ SA.cx "4", SA.cy "19", SA.r "2" ] [], S.circle [ SA.cx "12", SA.cy "19", SA.r "2" ] [], S.circle [ SA.cx "20", SA.cy "19", SA.r "2" ] [], S.path [ SA.d "M8 7a4 4 0 0 0-4 4v6" ] [], S.path [ SA.d "M12 11v6" ] [], S.path [ SA.d "M16 7a4 4 0 0 1 4 4v6" ] [] ]
+
+
+{-| graph-path
+-}
+graphPathIcon : List (S.Attribute msg) -> H.Html msg
+graphPathIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.628 11.163 3.744 2.674" ] [], S.path [ SA.d "m16.895 13.21 2.21-4.42" ] [], S.path [ SA.d "m5.163 15.372 2.674-3.744" ] [], S.circle [ SA.cx "16", SA.cy "15", SA.r "2" ] [], S.circle [ SA.cx "20", SA.cy "7", SA.r "2" ] [], S.circle [ SA.cx "4", SA.cy "17", SA.r "2" ] [], S.circle [ SA.cx "9", SA.cy "10", SA.r "2" ] [] ]
+
+
+{-| graph-ring
+-}
+graphRingIcon : List (S.Attribute msg) -> H.Html msg
+graphRingIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.006 19.241a8 8 0 0 1-10.011 0" ] [], S.path [ SA.d "M19.919 14.143a8 8 0 0 0-4.971-8.583" ] [], S.path [ SA.d "M4.081 14.143A8 8 0 0 1 9.052 5.56" ] [], S.circle [ SA.cx "12", SA.cy "5.001", SA.r "3" ] [], S.circle [ SA.cx "19", SA.cy "17", SA.r "3" ] [], S.circle [ SA.cx "5", SA.cy "17", SA.r "3" ] [] ]
 
 
 {-| graph-star
@@ -7172,11 +7774,25 @@ grid2x2XIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3" ] [], S.path [ SA.d "m16.5 16.5 5 5" ] [], S.path [ SA.d "m16.5 21.5 5-5" ] [] ]
 
 
+{-| grid-3x2
+-}
+grid3X2Icon : List (S.Attribute msg) -> H.Html msg
+grid3X2Icon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 3v18" ] [], S.path [ SA.d "M3 12h18" ] [], S.path [ SA.d "M9 3v18" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+
+
 {-| grid-3x3
 -}
 grid3X3Icon : List (S.Attribute msg) -> H.Html msg
 grid3X3Icon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M3 15h18" ] [], S.path [ SA.d "M9 3v18" ] [], S.path [ SA.d "M15 3v18" ] [] ]
+
+
+{-| grid-3x3-off
+-}
+grid3X3OffIcon : List (S.Attribute msg) -> H.Html msg
+grid3X3OffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 9.344V3" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20.414 20.414A2 2 0 0 1 19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 .586-1.414" ] [], S.path [ SA.d "M20.656 15H21" ] [], S.path [ SA.d "M21 9h-6.344" ] [], S.path [ SA.d "M3 15h12v6" ] [], S.path [ SA.d "M3 9h6v12" ] [], S.path [ SA.d "M8.656 3H19a2 2 0 0 1 2 2v10.343" ] [], S.path [ SA.d "M9 3v.344" ] [] ]
 
 
 {-| grid-3x2
@@ -7197,7 +7813,28 @@ grid3x3Icon options =
 -}
 grid3x3OffIcon : List (S.Attribute msg) -> H.Html msg
 grid3x3OffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 9.344V3" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20.414 20.414A2 2 0 0119 21H5a2 2 0 01-2-2V5a2 2 0 01.586-1.414" ] [], S.path [ SA.d "M20.656 15H21" ] [], S.path [ SA.d "M21 9h-6.344" ] [], S.path [ SA.d "M3 15h12v6" ] [], S.path [ SA.d "M3 9h6v12" ] [], S.path [ SA.d "M8.656 3H19a2 2 0 012 2v10.343" ] [], S.path [ SA.d "M9 3v.344" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 9.344V3" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20.414 20.414A2 2 0 0 1 19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 .586-1.414" ] [], S.path [ SA.d "M20.656 15H21" ] [], S.path [ SA.d "M21 9h-6.344" ] [], S.path [ SA.d "M3 15h12v6" ] [], S.path [ SA.d "M3 9h6v12" ] [], S.path [ SA.d "M8.656 3H19a2 2 0 0 1 2 2v10.343" ] [], S.path [ SA.d "M9 3v.344" ] [] ]
+
+
+{-| grid-lines
+-}
+gridLinesIcon : List (S.Attribute msg) -> H.Html msg
+gridLinesIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M3 15h18" ] [], S.path [ SA.d "M9 3v18" ] [], S.path [ SA.d "M15 3v18" ] [] ]
+
+
+{-| grid-lines-horizontal
+-}
+gridLinesHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+gridLinesHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M3 15h18" ] [] ]
+
+
+{-| grid-lines-vertical
+-}
+gridLinesVerticalIcon : List (S.Attribute msg) -> H.Html msg
+gridLinesVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 3v18" ] [], S.path [ SA.d "M15 3v18" ] [] ]
 
 
 {-| grip
@@ -7225,7 +7862,7 @@ gripVerticalIcon options =
 -}
 groceriesIcon : List (S.Attribute msg) -> H.Html msg
 groceriesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 15h4" ] [], S.path [ SA.d "M19.424 11.095a2.5 2.5 0 00.471-2.309 2 2 0 00.424-3.286 2 2 0 00-2.143-3.322 2 2 0 00-.676.502 2 2 0 00-3.287.424 2.5 2.5 0 00-3.189 2.06A3 3 0 0012 11l4-4" ] [], S.path [ SA.d "M4 12.006A1 1 0 014.994 11H19a1 1 0 011 1v7a2 2 0 01-2 2H6a2 2 0 01-2-2z" ] [], S.path [ SA.d "M7 11a4 4 0 01-4-4V5a1 1 0 011-1h2a4 4 0 013.584 2.222" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 15h4" ] [], S.path [ SA.d "M19.424 11.095a2.5 2.5 0 0 0 .471-2.309 2 2 0 0 0 .424-3.286 2 2 0 0 0-2.143-3.322 2 2 0 0 0-.676.502 2 2 0 0 0-3.287.424 2.5 2.5 0 0 0-3.189 2.06A3 3 0 0 0 12 11l4-4" ] [], S.path [ SA.d "M4 12.006A1 1 0 0 1 4.994 11H19a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" ] [], S.path [ SA.d "M7 11a4 4 0 0 1-4-4V5a1 1 0 0 1 1-1h2a4 4 0 0 1 3.584 2.222" ] [] ]
 
 
 {-| group
@@ -7246,7 +7883,7 @@ guitarIcon options =
 -}
 guitarElectricIcon : List (S.Attribute msg) -> H.Html msg
 guitarElectricIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12.172 11.828 4.242-4.242" ] [], S.path [ SA.d "M16.414 7.586A2 2 0 0017 6.172V5a2 2 0 011.177-1.823L20.59 2.09a1 1 0 011.32 1.32l-1.088 2.412A2 2 0 0119 7h-1a2 2 0 00-1.586.586" ] [], S.path [ SA.d "m6 16 2 2" ] [], S.path [ SA.d "M8.23 9.85a3 3 0 011.28-1.454 1 1 0 011.496.815 4 4 0 003.783 3.783 1 1 0 01.815 1.496 3 3 0 01-1.454 1.28l-.92.38A2 2 0 0012 18a4 4 0 01-4 4 6 6 0 01-6-6 4 4 0 014-4 2 2 0 001.85-1.23z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12.172 11.828 4.242-4.242" ] [], S.path [ SA.d "M16.414 7.586A2 2 0 0 0 17 6.172V5a2 2 0 0 1 1.177-1.823L20.59 2.09a1 1 0 0 1 1.32 1.32l-1.088 2.412A2 2 0 0 1 19 7h-1a2 2 0 0 0-1.586.586" ] [], S.path [ SA.d "m6 16 2 2" ] [], S.path [ SA.d "M8.23 9.85a3 3 0 0 1 1.28-1.454 1 1 0 0 1 1.496.815 4 4 0 0 0 3.783 3.783 1 1 0 0 1 .815 1.496 3 3 0 0 1-1.454 1.28l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z" ] [] ]
 
 
 {-| half-note
@@ -7267,7 +7904,7 @@ hamIcon options =
 -}
 hamburgerIcon : List (S.Attribute msg) -> H.Html msg
 hamburgerIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25" ] [], S.path [ SA.d "M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2" ] [], S.path [ SA.d "M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2q0 0 0 0" ] [], S.path [ SA.d "m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 16H4a2 2 0 1 1 0-4h16a2 2 0 1 1 0 4h-4.25" ] [], S.path [ SA.d "M5 12a2 2 0 0 1-2-2 9 7 0 0 1 18 0 2 2 0 0 1-2 2" ] [], S.path [ SA.d "M5 16a2 2 0 0 0-2 2 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 2 2 0 0 0-2-2" ] [], S.path [ SA.d "m6.67 12 6.13 4.6a2 2 0 0 0 2.8-.4l3.15-4.2" ] [] ]
 
 
 {-| hammer
@@ -7277,11 +7914,18 @@ hammerIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9" ] [], S.path [ SA.d "m18 15 4-4" ] [], S.path [ SA.d "m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5" ] [] ]
 
 
+{-| hammer-ball-peen
+-}
+hammerBallPeenIcon : List (S.Attribute msg) -> H.Html msg
+hammerBallPeenIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m13 14-3-3" ] [], S.path [ SA.d "m18 15 4-4" ] [], S.path [ SA.d "m21.5 11.5-2.207-2.207A1 1 0 0 1 19 8.586V8a4 4 0 0 0-4-4h-.586a1 1 0 0 1-.707-.293l-1.086-1.086a1 1 0 1 0-3 3l1.086 1.086a1 1 0 0 1 .293.707v2.172a1 1 0 0 1-.293.707l-8.086 8.086a1 1 0 0 0 3 3.002l9.027-9.028a1.205 1.205 0 0 1 1.704 0L18.5 14.5" ] [] ]
+
+
 {-| hand
 -}
 handIcon : List (S.Attribute msg) -> H.Html msg
 handIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2" ] [], S.path [ SA.d "M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8" ] [], S.path [ SA.d "M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" ] [], S.path [ SA.d "M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" ] [], S.path [ SA.d "M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" ] [] ]
 
 
 {-| hand-coins
@@ -7295,14 +7939,14 @@ handCoinsIcon options =
 -}
 handFistIcon : List (S.Attribute msg) -> H.Html msg
 handFistIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.035 17.012a3 3 0 0 0-3-3l-.311-.002a.72.72 0 0 1-.505-1.229l1.195-1.195A2 2 0 0 1 10.828 11H12a2 2 0 0 0 0-4H9.243a3 3 0 0 0-2.122.879l-2.707 2.707A4.83 4.83 0 0 0 3 14a8 8 0 0 0 8 8h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v2a2 2 0 1 0 4 0" ] [], S.path [ SA.d "M13.888 9.662A2 2 0 0 0 17 8V5A2 2 0 1 0 13 5" ] [], S.path [ SA.d "M9 5A2 2 0 1 0 5 5V10" ] [], S.path [ SA.d "M9 7V4A2 2 0 1 1 13 4V7.268" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.035 17.012a3 3 0 0 0-3-3l-.311-.002a.72.72 0 0 1-.505-1.229l1.195-1.195A2 2 0 0 1 10.828 11H12a2 2 0 0 0 0-4H9.243a3 3 0 0 0-2.122.879l-2.707 2.707A4.83 4.83 0 0 0 3 14a8 8 0 0 0 8 8h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v2a2 2 0 1 0 4 0" ] [], S.path [ SA.d "M13.888 9.662A2 2 0 0 0 17 8V5a2 2 0 1 0-4 0" ] [], S.path [ SA.d "M9 5a2 2 0 1 0-4 0v5" ] [], S.path [ SA.d "M9 7V4a2 2 0 1 1 4 0v3.268" ] [] ]
 
 
 {-| hand-grab
 -}
 handGrabIcon : List (S.Attribute msg) -> H.Html msg
 handGrabIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 11.5V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4" ] [], S.path [ SA.d "M14 10V8a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M10 9.9V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v5" ] [], S.path [ SA.d "M6 14a2 2 0 0 0-2-2a2 2 0 0 0-2 2" ] [], S.path [ SA.d "M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4" ] [], S.path [ SA.d "M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5" ] [], S.path [ SA.d "M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2" ] [], S.path [ SA.d "M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0" ] [] ]
 
 
 {-| hand-heart
@@ -7323,7 +7967,7 @@ handHelpingIcon options =
 -}
 handMetalIcon : List (S.Attribute msg) -> H.Html msg
 handMetalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 12.5V10a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4" ] [], S.path [ SA.d "M14 11V9a2 2 0 1 0-4 0v2" ] [], S.path [ SA.d "M10 10.5V5a2 2 0 1 0-4 0v9" ] [], S.path [ SA.d "m7 15-1.76-1.76a2 2 0 0 0-2.83 2.82l3.6 3.6C7.5 21.14 9.2 22 12 22h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 12.5V10a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4" ] [], S.path [ SA.d "M14 11V9a2 2 0 1 0-4 0v2" ] [], S.path [ SA.d "M10 10.5V5a2 2 0 1 0-4 0v9" ] [], S.path [ SA.d "m7 15-1.76-1.76a2 2 0 0 0-2.83 2.82l3.6 3.6C7.5 21.14 9.2 22 12 22h2a8 8 0 0 0 8-8V7a2 2 0 1 0-4 0v5" ] [] ]
 
 
 {-| hand-platter
@@ -7331,6 +7975,13 @@ handMetalIcon options =
 handPlatterIcon : List (S.Attribute msg) -> H.Html msg
 handPlatterIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3V2" ] [], S.path [ SA.d "m15.4 17.4 3.2-2.8a2 2 0 1 1 2.8 2.9l-3.6 3.3c-.7.8-1.7 1.2-2.8 1.2h-4c-1.1 0-2.1-.4-2.8-1.2l-1.302-1.464A1 1 0 0 0 6.151 19H5" ] [], S.path [ SA.d "M2 14h12a2 2 0 0 1 0 4h-2" ] [], S.path [ SA.d "M4 10h16" ] [], S.path [ SA.d "M5 10a7 7 0 0 1 14 0" ] [], S.path [ SA.d "M5 14v6a1 1 0 0 1-1 1H2" ] [] ]
+
+
+{-| hand-truck
+-}
+handTruckIcon : List (S.Attribute msg) -> H.Html msg
+handTruckIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.614 7.108-2.115-4.53a1 1 0 0 0-1.329-.484l-2.3 1.073a1 1 0 0 0-.484 1.33l4.783 10.247a1 1 0 0 0 1.329.483l5.925-2.765a1 1 0 0 0 .483-1.329l-2.245-4.81a1 1 0 0 0-1.329-.484l-6.831 3.188" ] [], S.path [ SA.d "M2 3.268a2 2 0 0 1 2.812.886l7 15a2 2 0 0 0 2.659.967L20 17.54" ] [], S.circle [ SA.cx "10", SA.cy "20", SA.r "2" ] [] ]
 
 
 {-| handbag
@@ -7345,6 +7996,13 @@ handbagIcon options =
 handleBottomRightIcon : List (S.Attribute msg) -> H.Html msg
 handleBottomRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 8 8 21" ] [], S.path [ SA.d "m21 15-6 6" ] [] ]
+
+
+{-| hands-folded
+-}
+handsFoldedIcon : List (S.Attribute msg) -> H.Html msg
+handsFoldedIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14V4a2 2 0 0 0-4 0v3c0 1.5-1 3-1 4v1c0 1-.667 1.667-1 2l-3.5 3.5" ] [], S.path [ SA.d "M12 4a2 2 0 0 1 4 0v3c0 1.5 1 3 1 4v1c0 1 .667 1.667 1 2l3.5 3.5" ] [], S.path [ SA.d "m17.5 21.5-4.328-4.328A4 4 0 0 1 12 14.343a4 4 0 0 1-1.172 2.829L6.5 21.5" ] [], S.path [ SA.d "m2 17 5 5" ] [], S.path [ SA.d "m22 17-5 5" ] [] ]
 
 
 {-| handshake
@@ -7365,14 +8023,14 @@ hardDriveIcon options =
 -}
 hardDriveDownloadIcon : List (S.Attribute msg) -> H.Html msg
 hardDriveDownloadIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v8" ] [], S.path [ SA.d "m16 6-4 4-4-4" ] [], S.rect [ SA.width "20", SA.height "8", SA.x "2", SA.y "14", SA.rx "2" ] [], S.path [ SA.d "M6 18h.01" ] [], S.path [ SA.d "M10 18h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 18h.01" ] [], S.path [ SA.d "M12 2v8" ] [], S.path [ SA.d "m15 7-3 3-3-3" ] [], S.path [ SA.d "M6 18h.01" ] [], S.rect [ SA.x "2", SA.y "14", SA.width "20", SA.height "8", SA.rx "2" ] [] ]
 
 
 {-| hard-drive-upload
 -}
 hardDriveUploadIcon : List (S.Attribute msg) -> H.Html msg
 hardDriveUploadIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 6-4-4-4 4" ] [], S.path [ SA.d "M12 2v8" ] [], S.rect [ SA.width "20", SA.height "8", SA.x "2", SA.y "14", SA.rx "2" ] [], S.path [ SA.d "M6 18h.01" ] [], S.path [ SA.d "M10 18h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 18h.01" ] [], S.path [ SA.d "M12 2v8" ] [], S.rect [ SA.x "2", SA.y "14", SA.width "20", SA.height "8", SA.rx "2" ] [], S.path [ SA.d "M6 18h.01" ] [], S.path [ SA.d "m15 5-3-3-3 3" ] [] ]
 
 
 {-| hard-hat
@@ -7414,14 +8072,14 @@ hdIcon options =
 -}
 hdmiPortIcon : List (S.Attribute msg) -> H.Html msg
 hdmiPortIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 9a1 1 0 00-1-1H3a1 1 0 00-1 1v4a1 1 0 001 1h.5a2 2 0 011.6.8l.3.4A2 2 0 007 16h10a2 2 0 001.6-.8l.3-.4a2 2 0 011.6-.8h.5a1 1 0 001-1z" ] [], S.path [ SA.d "M8 12h8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 9a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h.5a2 2 0 0 1 1.6.8l.3.4A2 2 0 0 0 7 16h10a2 2 0 0 0 1.6-.8l.3-.4a2 2 0 0 1 1.6-.8h.5a1 1 0 0 0 1-1z" ] [], S.path [ SA.d "M8 12h8" ] [] ]
 
 
 {-| letter-h
 -}
 headingIcon : List (S.Attribute msg) -> H.Html msg
 headingIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 20V4" ] [], S.path [ SA.d "M6 12H18" ] [], S.path [ SA.d "M6 20V4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 20V4" ] [], S.path [ SA.d "M6 12h12" ] [], S.path [ SA.d "M6 20V4" ] [] ]
 
 
 {-| heading-1
@@ -7484,7 +8142,7 @@ headphonesIcon options =
 -}
 headsetIcon : List (S.Attribute msg) -> H.Html msg
 headsetIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z" ] [], S.path [ SA.d "M21 16v2a4 4 0 0 1-4 4h-5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z" ] [], S.path [ SA.d "M21 16v2a4 4 0 0 1-4 4h-5" ] [] ]
 
 
 {-| heart
@@ -7561,7 +8219,7 @@ helicopterIcon options =
 -}
 helpCircleIcon : List (S.Attribute msg) -> H.Html msg
 helpCircleIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| hand-helping
@@ -7575,7 +8233,7 @@ helpingHandIcon options =
 -}
 hexagonIcon : List (S.Attribute msg) -> H.Html msg
 hexagonIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16" ] [] ]
 
 
 {-| highlighter
@@ -7589,7 +8247,7 @@ highlighterIcon options =
 -}
 hikingStickIcon : List (S.Attribute msg) -> H.Html msg
 hikingStickIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.5 10.5 2 22" ] [], S.path [ SA.d "M16.352 11.648a1.205 1.205 0 01-1.704 0l-2.296-2.296a1.205 1.205 0 010-1.704l.72-.72a2 2 0 011.022-.546l.599-.12a2 2 0 001.569-1.57l.12-.598a2 2 0 01.546-1.022l.72-.72a1.205 1.205 0 011.704 0l2.296 2.296a1.205 1.205 0 010 1.704l-6.02 6.02a1 1 0 103 3l.201-.201A7.4 7.4 0 0021 9.93V7" ] [], S.path [ SA.d "m6 21-3-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.5 10.5 2 22" ] [], S.path [ SA.d "M16.352 11.648a1.205 1.205 0 0 1-1.704 0l-2.296-2.296a1.205 1.205 0 0 1 0-1.704l.72-.72a2 2 0 0 1 1.022-.546l.599-.12a2 2 0 0 0 1.569-1.57l.12-.598a2 2 0 0 1 .546-1.022l.72-.72a1.205 1.205 0 0 1 1.704 0l2.296 2.296a1.205 1.205 0 0 1 0 1.704l-6.02 6.02a1 1 0 1 0 3 3l.201-.201A7.4 7.4 0 0 0 21 9.93V7" ] [], S.path [ SA.d "m6 21-3-3" ] [] ]
 
 
 {-| rotate-ccw-clock
@@ -7603,7 +8261,14 @@ historyIcon options =
 -}
 hockeyStickIcon : List (S.Attribute msg) -> H.Html msg
 hockeyStickIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 4v4c0 1.1-2.025 2-4.5 2S2 9.1 2 8V4" ] [], S.path [ SA.d "M18.21 3.106a2 2 0 013.579 1.789l-6.895 13.789A6 6 0 019.529 22H4.5a1 1 0 010-5h5.528a2 2 0 001.788-1.105z" ] [], S.path [ SA.d "m18.59 11.295-3.578-1.789" ] [], S.path [ SA.d "m20.79 6.895-3.578-1.789" ] [], S.path [ SA.d "M7 17v5" ] [], S.ellipse [ SA.cx "6.5", SA.cy "4", SA.rx "4.5", SA.ry "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 4v4c0 1.1-2.025 2-4.5 2S2 9.1 2 8V4" ] [], S.path [ SA.d "M18.21 3.106a2 2 0 0 1 3.579 1.789l-6.895 13.789A6 6 0 0 1 9.529 22H4.5a1 1 0 0 1 0-5h5.528a2 2 0 0 0 1.788-1.105z" ] [], S.path [ SA.d "m18.59 11.295-3.578-1.789" ] [], S.path [ SA.d "m20.79 6.895-3.578-1.789" ] [], S.path [ SA.d "M7 17v5" ] [], S.ellipse [ SA.cx "6.5", SA.cy "4", SA.rx "4.5", SA.ry "2" ] [] ]
+
+
+{-| hole
+-}
+holeIcon : List (S.Attribute msg) -> H.Html msg
+holeIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.57 14a10 6 0 0 1 18.86 0" ] [], S.ellipse [ SA.cx "12", SA.cy "12", SA.rx "10", SA.ry "6" ] [] ]
 
 
 {-| house
@@ -7617,14 +8282,14 @@ homeIcon options =
 -}
 hopIcon : List (S.Attribute msg) -> H.Html msg
 hopIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.82 16.12c1.69.6 3.91.79 5.18.85.55.03 1-.42.97-.97-.06-1.27-.26-3.5-.85-5.18" ] [], S.path [ SA.d "M11.5 6.5c1.64 0 5-.38 6.71-1.07.52-.2.55-.82.12-1.17A10 10 0 0 0 4.26 18.33c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.88.88 0 0 0 .73-.74c.3-2.14-.15-3.5-.61-4.88" ] [], S.path [ SA.d "M15.62 16.95c.2.85.62 2.76.5 4.28a.77.77 0 0 1-.9.7 16.64 16.64 0 0 1-4.08-1.36" ] [], S.path [ SA.d "M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .96-.96 17.68 17.68 0 0 0-.9-4.87" ] [], S.path [ SA.d "M16.94 15.62c.86.2 2.77.62 4.29.5a.77.77 0 0 0 .7-.9 16.64 16.64 0 0 0-1.36-4.08" ] [], S.path [ SA.d "M17.99 5.52a20.82 20.82 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-2.33.2-5.3-.32-8.27-1.57" ] [], S.path [ SA.d "M4.93 4.93 3 3a.7.7 0 0 1 0-1" ] [], S.path [ SA.d "M9.58 12.18c1.24 2.98 1.77 5.95 1.57 8.28a.8.8 0 0 1-1.13.68 20.82 20.82 0 0 1-4.5-3.15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.82 16.12c1.69.6 3.91.79 5.18.85.55.03 1-.42.97-.97-.06-1.27-.26-3.5-.85-5.18" ] [], S.path [ SA.d "M11.5 6.5c1.64 0 5-.38 6.71-1.07.52-.2.55-.82.12-1.17A10 10 0 0 0 4.26 18.33c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.88.88 0 0 0 .73-.74c.3-2.14-.15-3.5-.61-4.88" ] [], S.path [ SA.d "M15.62 16.95c.2.85.62 2.76.5 4.28a.77.77 0 0 1-.9.7 16.6 16.6 0 0 1-4.08-1.36" ] [], S.path [ SA.d "M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .96-.96 17.7 17.7 0 0 0-.9-4.87" ] [], S.path [ SA.d "M16.94 15.62c.86.2 2.77.62 4.29.5a.77.77 0 0 0 .7-.9 16.6 16.6 0 0 0-1.36-4.08" ] [], S.path [ SA.d "M17.99 5.52a20.8 20.8 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-2.33.2-5.3-.32-8.27-1.57" ] [], S.path [ SA.d "M4.93 4.93 3 3a.7.7 0 0 1 0-1" ] [], S.path [ SA.d "M9.58 12.18c1.24 2.98 1.77 5.95 1.57 8.28a.8.8 0 0 1-1.13.68 20.8 20.8 0 0 1-4.5-3.15" ] [] ]
 
 
 {-| hop-off
 -}
 hopOffIcon : List (S.Attribute msg) -> H.Html msg
 hopOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.82 16.12c1.69.6 3.91.79 5.18.85.28.01.53-.09.7-.27" ] [], S.path [ SA.d "M11.14 20.57c.52.24 2.44 1.12 4.08 1.37.46.06.86-.25.9-.71.12-1.52-.3-3.43-.5-4.28" ] [], S.path [ SA.d "M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .7-.26" ] [], S.path [ SA.d "M17.99 5.52a20.83 20.83 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-1.17.1-2.5.02-3.9-.25" ] [], S.path [ SA.d "M20.57 11.14c.24.52 1.12 2.44 1.37 4.08.04.3-.08.59-.31.75" ] [], S.path [ SA.d "M4.93 4.93a10 10 0 0 0-.67 13.4c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.85.85 0 0 0 .48-.24" ] [], S.path [ SA.d "M5.52 17.99c1.05.95 2.91 2.42 4.5 3.15a.8.8 0 0 0 1.13-.68c.2-2.34-.33-5.3-1.57-8.28" ] [], S.path [ SA.d "M8.35 2.68a10 10 0 0 1 9.98 1.58c.43.35.4.96-.12 1.17-1.5.6-4.3.98-6.07 1.05" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.82 16.12c1.69.6 3.91.79 5.18.85.28.01.53-.09.7-.27" ] [], S.path [ SA.d "M11.14 20.57c.52.24 2.44 1.12 4.08 1.37.46.06.86-.25.9-.71.12-1.52-.3-3.43-.5-4.28" ] [], S.path [ SA.d "M16.13 21.05c1.65.63 3.68.84 4.87.91a.9.9 0 0 0 .7-.26" ] [], S.path [ SA.d "M17.99 5.52a20.8 20.8 0 0 1 3.15 4.5.8.8 0 0 1-.68 1.13c-1.17.1-2.5.02-3.9-.25" ] [], S.path [ SA.d "M20.57 11.14c.24.52 1.12 2.44 1.37 4.08.04.3-.08.59-.31.75" ] [], S.path [ SA.d "M4.93 4.93a10 10 0 0 0-.67 13.4c.35.43.96.4 1.17-.12.69-1.71 1.07-5.07 1.07-6.71 1.34.45 3.1.9 4.88.62a.85.85 0 0 0 .48-.24" ] [], S.path [ SA.d "M5.52 17.99c1.05.95 2.91 2.42 4.5 3.15a.8.8 0 0 0 1.13-.68c.2-2.34-.33-5.3-1.57-8.28" ] [], S.path [ SA.d "M8.35 2.68a10 10 0 0 1 9.98 1.58c.43.35.4.96-.12 1.17-1.5.6-4.3.98-6.07 1.05" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
 
 
 {-| hospital
@@ -7669,11 +8334,32 @@ houseIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" ] [], S.path [ SA.d "M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" ] [] ]
 
 
+{-| house-arrow-left
+-}
+houseArrowLeftIcon : List (S.Attribute msg) -> H.Html msg
+houseArrowLeftIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.343 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v2.354" ] [], S.path [ SA.d "m18 15-3 3" ] [], S.path [ SA.d "M21 18h-6l3 3" ] [], S.path [ SA.d "M9 21v-8a1 1 0 0 1 1-.999h4a1 1 0 0 1 .857.485" ] [] ]
+
+
+{-| house-arrow-right
+-}
+houseArrowRightIcon : List (S.Attribute msg) -> H.Html msg
+houseArrowRightIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.353 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v2.344" ] [], S.path [ SA.d "M14.87 12.508A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8" ] [], S.path [ SA.d "m17.999 21 3-3h-6" ] [], S.path [ SA.d "m20.999 18-3-3" ] [] ]
+
+
 {-| house-cog
 -}
 houseCogIcon : List (S.Attribute msg) -> H.Html msg
 houseCogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.584 21H5a2 2 0 01-2-2v-9a2 2 0 01.709-1.527l7-6a2 2 0 012.582 0l7 6A2 2 0 0121 10.001v.583" ] [], S.path [ SA.d "M14 12H10a1 1 0 00-1 1v8" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.773-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.697-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.584 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.527l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10.001v.583" ] [], S.path [ SA.d "M14 12h-4a1 1 0 0 0-1 1v8" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.773-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.697-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+
+
+{-| house-crack-ground
+-}
+houseCrackGroundIcon : List (S.Attribute msg) -> H.Html msg
+houseCrackGroundIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12 16-2.766 1.76a.5.5 0 0 0-.067.793l1.625 1.464a.5.5 0 0 1-.051.784L9 22" ] [], S.path [ SA.d "m12.961 16.32 1.215-4.534a1 1 0 0 0-.709-1.228l-1.936-.52a1 1 0 0 0-1.227.71l-1.15 4.303" ] [], S.path [ SA.d "M17.084 17.34a2 2 0 0 1-1.158-.032" ] [], S.path [ SA.d "m18.213 17.033 1.851-6.914a1.6 1.6 0 0 0-.232-1.331L15.657 2.68a1.6 1.6 0 0 0-2.002-.538l-6.667 3.2a1.6 1.6 0 0 0-.865 1.036L3.816 15" ] [], S.path [ SA.d "M2 15h6.838a1 1 0 0 1 .316.051l6.772 2.257a2 2 0 0 0 1.158.033L22 16" ] [] ]
 
 
 {-| house-heart
@@ -7694,7 +8380,14 @@ housePlugIcon options =
 -}
 housePlusIcon : List (S.Attribute msg) -> H.Html msg
 housePlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35" ] [], S.path [ SA.d "M14.8 12.4A1 1 0 0 0 14 12h-4a1 1 0 0 0-1 1v8" ] [], S.path [ SA.d "M15 18h6" ] [], S.path [ SA.d "M18 15v6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.35 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .71-1.53l7-6a2 2 0 0 1 2.58 0l7 6A2 2 0 0 1 21 10v2.35" ] [], S.path [ SA.d "M14.8 12.4a1 1 0 0 0-.8-.4h-4a1 1 0 0 0-1 1v8" ] [], S.path [ SA.d "M15 18h6" ] [], S.path [ SA.d "M18 15v6" ] [] ]
+
+
+{-| house-plus-center
+-}
+housePlusCenterIcon : List (S.Attribute msg) -> H.Html msg
+housePlusCenterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" ] [], S.path [ SA.d "M12 10v6" ] [], S.path [ SA.d "M9 13h6" ] [] ]
 
 
 {-| house-wifi
@@ -7708,7 +8401,7 @@ houseWifiIcon options =
 -}
 housesIcon : List (S.Attribute msg) -> H.Html msg
 housesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12.681 4.24.834-.715a1.45 1.45 0 011.88 0l5.09 4.364A1.45 1.45 0 0121 9v6.546a1.45 1.45 0 01-1 1.381" ] [], S.path [ SA.d "M15.485 11.889A1.45 1.45 0 0116 13v6.546A1.454 1.454 0 0114.546 21H4.364a1.454 1.454 0 01-1.454-1.454V13a1.45 1.45 0 01.515-1.111l5.09-4.364a1.45 1.45 0 011.88 0z" ] [], S.path [ SA.d "M7.41 20.546v-4a1 1 0 011-1h2a1 1 0 011 1v4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12.681 4.24.834-.715a1.45 1.45 0 0 1 1.88 0l5.09 4.364A1.45 1.45 0 0 1 21 9v6.546a1.45 1.45 0 0 1-1 1.381" ] [], S.path [ SA.d "M15.485 11.889A1.45 1.45 0 0 1 16 13v6.546A1.454 1.454 0 0 1 14.546 21H4.364a1.454 1.454 0 0 1-1.454-1.454V13a1.45 1.45 0 0 1 .515-1.111l5.09-4.364a1.45 1.45 0 0 1 1.88 0z" ] [], S.path [ SA.d "M7.41 20.546v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4" ] [] ]
 
 
 {-| ice-cream-cone
@@ -7739,18 +8432,32 @@ iceCreamConeIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11" ] [], S.path [ SA.d "M17 7A5 5 0 0 0 7 7" ] [], S.path [ SA.d "M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4" ] [] ]
 
 
+{-| hockey-stick
+-}
+iceHockeyIcon : List (S.Attribute msg) -> H.Html msg
+iceHockeyIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 4v4c0 1.1-2.025 2-4.5 2S2 9.1 2 8V4" ] [], S.path [ SA.d "M18.21 3.106a2 2 0 0 1 3.579 1.789l-6.895 13.789A6 6 0 0 1 9.529 22H4.5a1 1 0 0 1 0-5h5.528a2 2 0 0 0 1.788-1.105z" ] [], S.path [ SA.d "m18.59 11.295-3.578-1.789" ] [], S.path [ SA.d "m20.79 6.895-3.578-1.789" ] [], S.path [ SA.d "M7 17v5" ] [], S.ellipse [ SA.cx "6.5", SA.cy "4", SA.rx "4.5", SA.ry "2" ] [] ]
+
+
+{-| ice-skate
+-}
+iceSkateIcon : List (S.Attribute msg) -> H.Html msg
+iceSkateIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3 6.45 4.585A2 2 0 0 0 5 6.51V16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2 3 3 0 0 0-1.8-2.8L12 11l-3 1" ] [], S.path [ SA.d "M12 2v9" ] [], S.path [ SA.d "M12 7 9 8" ] [], S.path [ SA.d "M16 18v4" ] [], S.path [ SA.d "M3 22h14c2.1 0 3.9-1.1 5-2.7" ] [], S.path [ SA.d "M8 18v4" ] [] ]
+
+
 {-| id-card
 -}
 idCardIcon : List (S.Attribute msg) -> H.Html msg
 idCardIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 19a4 4 0 00-8 0" ] [], S.path [ SA.d "M16 10h2" ] [], S.path [ SA.d "M16 14h2" ] [], S.circle [ SA.cx "9", SA.cy "12", SA.r "3" ] [], S.rect [ SA.x "2", SA.y "5", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 19a4 4 0 0 0-8 0" ] [], S.path [ SA.d "M16 10h2" ] [], S.path [ SA.d "M16 14h2" ] [], S.circle [ SA.cx "9", SA.cy "12", SA.r "3" ] [], S.rect [ SA.x "2", SA.y "5", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
 
 
 {-| id-card-lanyard
 -}
 idCardLanyardIcon : List (S.Attribute msg) -> H.Html msg
 idCardLanyardIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.5 8h-3" ] [], S.path [ SA.d "m15 2-1 2h3a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2h3" ] [], S.path [ SA.d "M16 22a4 4 0 00-8 0" ] [], S.path [ SA.d "m9 2 3 6" ] [], S.circle [ SA.cx "12", SA.cy "15", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.5 8h-3" ] [], S.path [ SA.d "m15 2-1 2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3" ] [], S.path [ SA.d "M16 22a4 4 0 0 0-8 0" ] [], S.path [ SA.d "m9 2 3 6" ] [], S.circle [ SA.cx "12", SA.cy "15", SA.r "3" ] [] ]
 
 
 {-| image
@@ -7767,6 +8474,13 @@ imageDownIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.3 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10l-3.1-3.1a2 2 0 0 0-2.814.014L6 21" ] [], S.path [ SA.d "m14 19 3 3v-5.5" ] [], S.path [ SA.d "m17 22 3-3" ] [], S.circle [ SA.cx "9", SA.cy "9", SA.r "2" ] [] ]
 
 
+{-| image-exclamation-point
+-}
+imageExclamationPointIcon : List (S.Attribute msg) -> H.Html msg
+imageExclamationPointIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.99 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4" ] [], S.path [ SA.d "M17.286 11.49a2 2 0 0 0-2.2.424L6 21" ] [], S.path [ SA.d "M20.99 13v4" ] [], S.path [ SA.d "M20.99 21H21" ] [], S.circle [ SA.cx "9", SA.cy "9", SA.r "2" ] [] ]
+
+
 {-| image-minus
 -}
 imageMinusIcon : List (S.Attribute msg) -> H.Html msg
@@ -7778,7 +8492,7 @@ imageMinusIcon options =
 -}
 imageOffIcon : List (S.Attribute msg) -> H.Html msg
 imageOffIcon options =
-    S.svg (baseOptions ++ options) [ S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [], S.path [ SA.d "M10.41 10.41a2 2 0 1 1-2.83-2.83" ] [], S.line [ SA.x1 "13.5", SA.x2 "6", SA.y1 "13.5", SA.y2 "21" ] [], S.line [ SA.x1 "18", SA.x2 "21", SA.y1 "12", SA.y2 "15" ] [], S.path [ SA.d "M3.59 3.59A1.99 1.99 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59" ] [], S.path [ SA.d "M21 15V5a2 2 0 0 0-2-2H9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [], S.path [ SA.d "M10.41 10.41a2 2 0 1 1-2.83-2.83" ] [], S.line [ SA.x1 "13.5", SA.x2 "6", SA.y1 "13.5", SA.y2 "21" ] [], S.line [ SA.x1 "18", SA.x2 "21", SA.y1 "12", SA.y2 "15" ] [], S.path [ SA.d "M3.59 3.59A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59" ] [], S.path [ SA.d "M21 15V5a2 2 0 0 0-2-2H9" ] [] ]
 
 
 {-| image-play
@@ -7793,6 +8507,13 @@ imagePlayIcon options =
 imagePlusIcon : List (S.Attribute msg) -> H.Html msg
 imagePlusIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5" ] [], S.path [ SA.d "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" ] [], S.circle [ SA.cx "9", SA.cy "9", SA.r "2" ] [] ]
+
+
+{-| image-sparkles
+-}
+imageSparklesIcon : List (S.Attribute msg) -> H.Html msg
+imageSparklesIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 3h2" ] [], S.path [ SA.d "M14 2v2" ] [], S.path [ SA.d "M18 6h4" ] [], S.path [ SA.d "M20 4v4" ] [], S.path [ SA.d "M21 11.873V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" ] [], S.path [ SA.d "m6 21 9.086-9.086a2 2 0 0 1 2.828 0L21 15" ] [], S.circle [ SA.cx "9", SA.cy "9", SA.r "2" ] [] ]
 
 
 {-| image-up
@@ -7827,7 +8548,7 @@ importIcon options =
 -}
 inboxIcon : List (S.Attribute msg) -> H.Html msg
 inboxIcon options =
-    S.svg (baseOptions ++ options) [ S.polyline [ SA.points "22 12 16 12 14 15 10 15 8 12 2 12" ] [], S.path [ SA.d "M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.polyline [ SA.points "22 12 16 12 14 15 10 15 8 12 2 12" ] [], S.path [ SA.d "M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11" ] [] ]
 
 
 {-| list-indent-increase
@@ -7911,7 +8632,14 @@ iterationCwIcon options =
 -}
 ivBagIcon : List (S.Attribute msg) -> H.Html msg
 ivBagIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18v2a2 2 0 002 2h6" ] [], S.path [ SA.d "M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1" ] [], S.path [ SA.d "M9.293 3c.453 0 .887-.18 1.207-.5s.754-.5 1.207-.5h.586c.453 0 .887.18 1.207.5s.754.5 1.207.5H16a2 2 0 012 2v11a2 2 0 01-2 2H8a2 2 0 01-2-2V5a2 2 0 012-2z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18v2a2 2 0 0 0 2 2h6" ] [], S.path [ SA.d "M6 11c.72.5 1.44 1 3 1 3 0 3-2 6-2 1.56 0 2.28.5 3 1" ] [], S.path [ SA.d "M9.293 3c.453 0 .887-.18 1.207-.5s.754-.5 1.207-.5h.586c.453 0 .887.18 1.207.5s.754.5 1.207.5H16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" ] [] ]
+
+
+{-| jacket
+-}
+jacketIcon : List (S.Attribute msg) -> H.Html msg
+jacketIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 2a3 3 0 0 0-3 3c0 2.6 4 4.4 4 7 0-2.6 4-4.4 4-7a3 3 0 0 0-3-3" ] [], S.path [ SA.d "M12 12v10" ] [], S.path [ SA.d "M18 10v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V10" ] [], S.path [ SA.d "M18 17h-2" ] [], S.path [ SA.d "M18 20h3a1 1 0 0 0 1-1V9a7 7 0 0 0-7-7H9a7 7 0 0 0-7 7v10a1 1 0 0 0 1 1h3" ] [], S.path [ SA.d "M6 17h2" ] [] ]
 
 
 {-| japanese-yen
@@ -7925,7 +8653,7 @@ japaneseYenIcon options =
 -}
 joystickIcon : List (S.Attribute msg) -> H.Html msg
 joystickIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2Z" ] [], S.path [ SA.d "M6 15v-2" ] [], S.path [ SA.d "M12 15V9" ] [], S.circle [ SA.cx "12", SA.cy "6", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z" ] [], S.path [ SA.d "M6 15v-2" ] [], S.path [ SA.d "M12 15V9" ] [], S.circle [ SA.cx "12", SA.cy "6", SA.r "3" ] [] ]
 
 
 {-| kanban
@@ -8002,14 +8730,14 @@ keyboardMusicIcon options =
 -}
 keyboardOffIcon : List (S.Attribute msg) -> H.Html msg
 keyboardOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M 20 4 A2 2 0 0 1 22 6" ] [], S.path [ SA.d "M 22 6 L 22 16.41" ] [], S.path [ SA.d "M 7 16 L 16 16" ] [], S.path [ SA.d "M 9.69 4 L 20 4" ] [], S.path [ SA.d "M14 8h.01" ] [], S.path [ SA.d "M18 8h.01" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2" ] [], S.path [ SA.d "M6 8h.01" ] [], S.path [ SA.d "M8 12h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 4a2 2 0 0 1 2 2" ] [], S.path [ SA.d "M22 6v10.41" ] [], S.path [ SA.d "M7 16h9" ] [], S.path [ SA.d "M9.69 4H20" ] [], S.path [ SA.d "M14 8h.01" ] [], S.path [ SA.d "M18 8h.01" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2" ] [], S.path [ SA.d "M6 8h.01" ] [], S.path [ SA.d "M8 12h.01" ] [] ]
 
 
 {-| lambda
 -}
 lambdaIcon : List (S.Attribute msg) -> H.Html msg
 lambdaIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.38 10 5 20" ] [], S.path [ SA.d "M19 18a2 2 0 01-2 2c-4.87-.003-5.052-16-10-16a2 2 0 00-2 2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.38 10 5 20" ] [], S.path [ SA.d "M19 18a2 2 0 0 1-2 2c-4.87-.003-5.052-16-10-16a2 2 0 0 0-2 2" ] [] ]
 
 
 {-| lamp
@@ -8121,28 +8849,28 @@ lassoIcon options =
 -}
 lassoSelectIcon : List (S.Attribute msg) -> H.Html msg
 lassoSelectIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 22a5 5 0 0 1-2-4" ] [], S.path [ SA.d "M7 16.93c.96.43 1.96.74 2.99.91" ] [], S.path [ SA.d "M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.19 7.19 0 0 1-.33 2" ] [], S.path [ SA.d "M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" ] [], S.path [ SA.d "M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 22a5 5 0 0 1-2-4" ] [], S.path [ SA.d "M7 16.93c.96.43 1.96.74 2.99.91" ] [], S.path [ SA.d "M3.34 14A6.8 6.8 0 0 1 2 10c0-4.42 4.48-8 10-8s10 3.58 10 8a7.2 7.2 0 0 1-.33 2" ] [], S.path [ SA.d "M5 18a2 2 0 1 0 0-4 2 2 0 0 0 0 4" ] [], S.path [ SA.d "M14.33 22h-.09a.35.35 0 0 1-.24-.32v-10a.34.34 0 0 1 .33-.34c.08 0 .15.03.21.08l7.34 6a.33.33 0 0 1-.21.59h-4.49l-2.57 3.85a.35.35 0 0 1-.28.14" ] [] ]
 
 
 {-| face-grinning
 -}
 laughIcon : List (S.Attribute msg) -> H.Html msg
 laughIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M7.084 14.302a5.12 5.12 0 009.833 0 .24.24 0 00-.235-.302H7.32a.24.24 0 00-.235.302" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M7.084 14.302a5.12 5.12 0 0 0 9.833 0 .24.24 0 0 0-.235-.302H7.32a.24.24 0 0 0-.235.302" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| layer-arrow-down
 -}
 layerArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 layerArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10v10" ] [], S.path [ SA.d "M22 10a1 1 0 01-.59.92l-5.077 2.308" ] [], S.path [ SA.d "M22.017 10.005a1 1 0 00-.597-.916l-8.59-3.91a2 2 0 00-1.66.001L2.6 9.08a1 1 0 00-.02 1.831l5.093 2.316" ] [], S.path [ SA.d "m9 17 3 3 3-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10v10" ] [], S.path [ SA.d "M22 10a1 1 0 0 1-.59.92l-5.077 2.308" ] [], S.path [ SA.d "M22.017 10.005a1 1 0 0 0-.597-.916l-8.59-3.91a2 2 0 0 0-1.66.001L2.6 9.08a1 1 0 0 0-.02 1.831l5.093 2.316" ] [], S.path [ SA.d "m9 17 3 3 3-3" ] [] ]
 
 
 {-| layer-arrow-up
 -}
 layerArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 layerArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14V4" ] [], S.path [ SA.d "M7.674 10.774 2.58 13.09a1 1 0 000 1.822l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92 1 1 0 00-.59-.922l-5.078-2.308" ] [], S.path [ SA.d "m9 7 3-3 3 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14V4" ] [], S.path [ SA.d "M7.674 10.774 2.58 13.09a1 1 0 0 0 0 1.822l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.078-2.308" ] [], S.path [ SA.d "m9 7 3-3 3 3" ] [] ]
 
 
 {-| layers
@@ -8170,14 +8898,14 @@ layers3Icon options =
 -}
 layersArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 layersArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 7v15" ] [], S.path [ SA.d "M2 12a1 1 0 00.58.91l5.093 2.316" ] [], S.path [ SA.d "M22 12a1 1 0 01-.59.92l-5.077 2.308" ] [], S.path [ SA.d "M8 10.37 2.6 7.91a1 1 0 010-1.831l8.57-3.9a2 2 0 011.66.001l8.59 3.91a1 1 0 010 1.831l-5.392 2.45" ] [], S.path [ SA.d "m9 19 3 3 3-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 7v15" ] [], S.path [ SA.d "M2 12a1 1 0 0 0 .58.91l5.093 2.316" ] [], S.path [ SA.d "M22 12a1 1 0 0 1-.59.92l-5.077 2.308" ] [], S.path [ SA.d "M8 10.37 2.6 7.91a1 1 0 0 1 0-1.831l8.57-3.9a2 2 0 0 1 1.66.001l8.59 3.91a1 1 0 0 1 0 1.831l-5.392 2.45" ] [], S.path [ SA.d "m9 19 3 3 3-3" ] [] ]
 
 
 {-| layers-arrow-up
 -}
 layersArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 layersArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12V2" ] [], S.path [ SA.d "M2 17.002a1 1 0 00.58.91l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92" ] [], S.path [ SA.d "M7.674 8.774 2.58 11.09a1 1 0 000 1.822l8.6 3.91a2 2 0 001.65 0l8.58-3.9a1 1 0 00.59-.92 1 1 0 00-.59-.922l-5.078-2.308" ] [], S.path [ SA.d "m9 5 3-3 3 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12V2" ] [], S.path [ SA.d "M2 17.002a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92" ] [], S.path [ SA.d "M7.674 8.774 2.58 11.09a1 1 0 0 0 0 1.822l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 .59-.92 1 1 0 0 0-.59-.922l-5.078-2.308" ] [], S.path [ SA.d "m9 5 3-3 3 3" ] [] ]
 
 
 {-| layers-minus
@@ -8243,6 +8971,13 @@ layoutGridCirclesIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "17.5", SA.cy "17.5", SA.r "3.5" ] [], S.circle [ SA.cx "17.5", SA.cy "6.5", SA.r "3.5" ] [], S.circle [ SA.cx "6.5", SA.cy "17.5", SA.r "3.5" ] [], S.circle [ SA.cx "6.5", SA.cy "6.5", SA.r "3.5" ] [] ]
 
 
+{-| layout-grid-plus
+-}
+layoutGridPlusIcon : List (S.Attribute msg) -> H.Html msg
+layoutGridPlusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 18h6" ] [], S.path [ SA.d "M18 15v6" ] [], S.rect [ SA.x "14", SA.y "3", SA.width "7", SA.height "7", SA.rx "1" ] [], S.rect [ SA.x "3", SA.y "14", SA.width "7", SA.height "7", SA.rx "1" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "7", SA.height "7", SA.rx "1" ] [] ]
+
+
 {-| layout-list
 -}
 layoutListIcon : List (S.Attribute msg) -> H.Html msg
@@ -8275,7 +9010,7 @@ layoutTemplateIcon options =
 -}
 leafIcon : List (S.Attribute msg) -> H.Html msg
 leafIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 20a10 10 0 0010-10 25.9 25.9 0 00-1.04-7.281 1 1 0 00-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0011 20" ] [], S.path [ SA.d "M2 21a5 5 0 012.911-4.544C7.613 15.212 8.351 15.24 11 13" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" ] [], S.path [ SA.d "M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" ] [] ]
 
 
 {-| leafy-green
@@ -8289,14 +9024,14 @@ leafyGreenIcon options =
 -}
 lecternIcon : List (S.Attribute msg) -> H.Html msg
 lecternIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 13h4a2 2 0 001.901-1.38l1.057-4.333A1 1 0 0021 6H3a1 1 0 00-.958 1.287L3.1 11.621A2 2 0 005.001 13h4" ] [], S.path [ SA.d "M15 22V11a1 1 0 00-1-1h-4a1 1 0 00-1 1v11" ] [], S.path [ SA.d "M18 22H6" ] [], S.path [ SA.d "M18 6V3a1 1 0 00-1-1h-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 13h4a2 2 0 0 0 1.901-1.38l1.057-4.333A1 1 0 0 0 21 6H3a1 1 0 0 0-.958 1.287L3.1 11.621A2 2 0 0 0 5.001 13h4" ] [], S.path [ SA.d "M15 22V11a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11" ] [], S.path [ SA.d "M18 22H6" ] [], S.path [ SA.d "M18 6V3a1 1 0 0 0-1-1h-3" ] [] ]
 
 
 {-| lens
 -}
 lensIcon : List (S.Attribute msg) -> H.Html msg
 lensIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.725 7.296h.01" ] [], S.path [ SA.d "M6 12a6 6 0 016-6" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.725 7.296h.01" ] [], S.path [ SA.d "M6 12a6 6 0 0 1 6-6" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| lens-concave
@@ -8317,56 +9052,56 @@ lensConvexIcon options =
 -}
 letterAIcon : List (S.Attribute msg) -> H.Html msg
 letterAIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.117 14H6.883" ] [], S.path [ SA.d "m4 20 7.55-15.712a.5.5 0 01.9 0L20 20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.117 14H6.883" ] [], S.path [ SA.d "m4 20 7.55-15.712a.5.5 0 0 1 .9 0L20 20" ] [] ]
 
 
 {-| letter-b
 -}
 letterBIcon : List (S.Attribute msg) -> H.Html msg
 letterBIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h9a4 4 0 010 8H7a1 1 0 01-1-1V5a1 1 0 011-1h7a4 4 0 010 8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8" ] [] ]
 
 
 {-| letter-c
 -}
 letterCIcon : List (S.Attribute msg) -> H.Html msg
 letterCIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 6.708a8 8 0 100 10.584" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 6.708a8 8 0 1 0 0 10.584" ] [] ]
 
 
 {-| letter-d
 -}
 letterDIcon : List (S.Attribute msg) -> H.Html msg
 letterDIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 4a8 8 0 010 16H6.406A.406.406 0 016 19.594V4.406A.406.406 0 016.406 4z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 4a8 8 0 0 1 0 16H6.406A.406.406 0 0 1 6 19.594V4.406A.406.406 0 0 1 6.406 4z" ] [] ]
 
 
 {-| letter-e
 -}
 letterEIcon : List (S.Attribute msg) -> H.Html msg
 letterEIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 4H7a1 1 0 00-1 1v14a1 1 0 001 1h11" ] [], S.path [ SA.d "M6 12h8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 4H7a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h11" ] [], S.path [ SA.d "M6 12h8" ] [] ]
 
 
 {-| letter-f
 -}
 letterFIcon : List (S.Attribute msg) -> H.Html msg
 letterFIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h8" ] [], S.path [ SA.d "M6 20V5a1 1 0 011-1h11" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h8" ] [], S.path [ SA.d "M6 20V5a1 1 0 0 1 1-1h11" ] [] ]
 
 
 {-| letter-g
 -}
 letterGIcon : List (S.Attribute msg) -> H.Html msg
 letterGIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 6.708a8 8 0 10-.526 11.126c.355-.333.526-.811.526-1.299V13a1 1 0 00-1-1h-4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 6.708a8 8 0 1 0-.526 11.126c.355-.333.526-.811.526-1.299V13a1 1 0 0 0-1-1h-4" ] [] ]
 
 
 {-| letter-h
 -}
 letterHIcon : List (S.Attribute msg) -> H.Html msg
 letterHIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 20V4" ] [], S.path [ SA.d "M6 12H18" ] [], S.path [ SA.d "M6 20V4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 20V4" ] [], S.path [ SA.d "M6 12h12" ] [], S.path [ SA.d "M6 20V4" ] [] ]
 
 
 {-| letter-i
@@ -8380,7 +9115,7 @@ letterIIcon options =
 -}
 letterJIcon : List (S.Attribute msg) -> H.Html msg
 letterJIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 4v11a5 5 0 01-10 0" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 4v11a5 5 0 0 1-10 0" ] [] ]
 
 
 {-| letter-k
@@ -8394,21 +9129,21 @@ letterKIcon options =
 -}
 letterLIcon : List (S.Attribute msg) -> H.Html msg
 letterLIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 4v15a1 1 0 001 1h11" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 4v15a1 1 0 0 0 1 1h11" ] [] ]
 
 
 {-| letter-m
 -}
 letterMIcon : List (S.Attribute msg) -> H.Html msg
 letterMIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20V4.253a.25.25 0 01.454-.144l6.727 9.467a1 1 0 001.63 0l6.735-9.468a.25.25 0 01.454.145V20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 20V4.253a.25.25 0 0 1 .454-.144l6.727 9.467a1 1 0 0 0 1.63 0l6.735-9.468a.25.25 0 0 1 .454.145V20" ] [] ]
 
 
 {-| letter-n
 -}
 letterNIcon : List (S.Attribute msg) -> H.Html msg
 letterNIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 20V4.25a.25.25 0 01.455-.143l11.09 15.786a.25.25 0 00.455-.144V4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 20V4.25a.25.25 0 0 1 .455-.143l11.09 15.786a.25.25 0 0 0 .455-.144V4" ] [] ]
 
 
 {-| letter-o
@@ -8422,35 +9157,35 @@ letterOIcon options =
 -}
 letterPIcon : List (S.Attribute msg) -> H.Html msg
 letterPIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h8a4 4 0 000-8H7a1 1 0 00-1 1v15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 12h8a4 4 0 0 0 0-8H7a1 1 0 0 0-1 1v15" ] [] ]
 
 
 {-| letter-q
 -}
 letterQIcon : List (S.Attribute msg) -> H.Html msg
 letterQIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "8" ] [], S.path [ SA.d "M20 20L15 15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "8" ] [], S.path [ SA.d "m20 20-5-5" ] [] ]
 
 
 {-| letter-r
 -}
 letterRIcon : List (S.Attribute msg) -> H.Html msg
 letterRIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 12 8 8" ] [], S.path [ SA.d "M6 12h8a4 4 0 000-8H7a1 1 0 00-1 1v15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 12 8 8" ] [], S.path [ SA.d "M6 12h8a4 4 0 0 0 0-8H7a1 1 0 0 0-1 1v15" ] [] ]
 
 
 {-| letter-s
 -}
 letterSIcon : List (S.Attribute msg) -> H.Html msg
 letterSIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 4h-7a4 4 0 000 8h4a4 4 0 010 8H6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 4h-7a4 4 0 0 0 0 8h4a4 4 0 0 1 0 8H6" ] [] ]
 
 
 {-| letter-spacing
 -}
 letterSpacingIcon : List (S.Attribute msg) -> H.Html msg
 letterSpacingIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 14H9" ] [], S.path [ SA.d "M21 3v18" ] [], S.path [ SA.d "M3 3v18" ] [], S.path [ SA.d "m8 16 3.453-7.648a.6.6 0 011.094.001L16 16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 14H9" ] [], S.path [ SA.d "M21 3v18" ] [], S.path [ SA.d "M3 3v18" ] [], S.path [ SA.d "m8 16 3.453-7.648a.6.6 0 0 1 1.094.001L16 16" ] [] ]
 
 
 {-| letter-t
@@ -8471,21 +9206,21 @@ letterTextIcon options =
 -}
 letterUIcon : List (S.Attribute msg) -> H.Html msg
 letterUIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 4v10a6 6 0 0012 0V4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 4v10a6 6 0 0 0 12 0V4" ] [] ]
 
 
 {-| letter-v
 -}
 letterVIcon : List (S.Attribute msg) -> H.Html msg
 letterVIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m6 4 5.765 15.835a.25.25 0 00.47 0L18 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m6 4 5.765 15.835a.25.25 0 0 0 .47 0L18 4" ] [] ]
 
 
 {-| letter-w
 -}
 letterWIcon : List (S.Attribute msg) -> H.Html msg
 letterWIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m21 4-4.794 15.821a.25.25 0 01-.471.021l-3.503-8.685a.25.25 0 00-.464 0l-3.503 8.685a.25.25 0 01-.47-.021L3 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m21 4-4.794 15.821a.25.25 0 0 1-.471.021l-3.503-8.685a.25.25 0 0 0-.464 0l-3.503 8.685a.25.25 0 0 1-.47-.021L3 4" ] [] ]
 
 
 {-| letter-x
@@ -8506,14 +9241,14 @@ letterYIcon options =
 -}
 letterZIcon : List (S.Attribute msg) -> H.Html msg
 letterZIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 4h11.5a.5.5 0 01.387.817L6.114 19.183a.5.5 0 00.387.817H18" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 4h11.5a.5.5 0 0 1 .387.817L6.114 19.183a.5.5 0 0 0 .387.817H18" ] [] ]
 
 
 {-| letters
 -}
 lettersIcon : List (S.Attribute msg) -> H.Html msg
 lettersIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 8H9" ] [], S.path [ SA.d "M21 15.354a4 4 0 100 5.292" ] [], S.path [ SA.d "M3 18h4a2 2 0 010 4H3.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H6a2 2 0 010 4" ] [], S.path [ SA.d "m8 10 3.453-7.648a.6.6 0 011.094 0L16 10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 8H9" ] [], S.path [ SA.d "M21 15.354a4 4 0 1 0 0 5.292" ] [], S.path [ SA.d "M3 18h4a2 2 0 0 1 0 4H3.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H6a2 2 0 0 1 0 4" ] [], S.path [ SA.d "m8 10 3.453-7.648a.6.6 0 0 1 1.094 0L16 10" ] [] ]
 
 
 {-| library
@@ -8569,7 +9304,7 @@ lightbulbOffIcon options =
 -}
 lighthouseIcon : List (S.Attribute msg) -> H.Html msg
 lighthouseIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3V2" ] [], S.path [ SA.d "M16.066 16.865 7 22l2-11V6a3 3 0 016 0v5l2 11" ] [], S.path [ SA.d "m19.792 4.5.866-.5" ] [], S.path [ SA.d "m19.797 13.5.866.5" ] [], S.path [ SA.d "M21 9h1" ] [], S.path [ SA.d "M3 9H2" ] [], S.path [ SA.d "m4.203 13.5-.866.5" ] [], S.path [ SA.d "M4.208 4.5 3.342 4" ] [], S.path [ SA.d "M5.5 22h13" ] [], S.path [ SA.d "m7.932 16.875 7.377-4.178" ] [], S.path [ SA.d "M8 11h8" ] [], S.path [ SA.d "M8 7h8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3V2" ] [], S.path [ SA.d "M16.066 16.865 7 22l2-11V6a3 3 0 0 1 6 0v5l2 11" ] [], S.path [ SA.d "m19.792 4.5.866-.5" ] [], S.path [ SA.d "m19.797 13.5.866.5" ] [], S.path [ SA.d "M21 9h1" ] [], S.path [ SA.d "M3 9H2" ] [], S.path [ SA.d "m4.203 13.5-.866.5" ] [], S.path [ SA.d "M4.208 4.5 3.342 4" ] [], S.path [ SA.d "M5.5 22h13" ] [], S.path [ SA.d "m7.932 16.875 7.377-4.178" ] [], S.path [ SA.d "M8 11h8" ] [], S.path [ SA.d "M8 7h8" ] [] ]
 
 
 {-| chart-line
@@ -8597,7 +9332,7 @@ lineDotLeftHorizontalIcon options =
 -}
 lineDotRightHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 lineDotRightHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M 3 12 L 15 12" ] [], S.circle [ SA.cx "18", SA.cy "12", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 12h12" ] [], S.circle [ SA.cx "18", SA.cy "12", SA.r "3" ] [] ]
 
 
 {-| line-dot-top-vertical
@@ -8611,7 +9346,7 @@ lineDotTopVerticalIcon options =
 -}
 lineHeightIcon : List (S.Attribute msg) -> H.Html msg
 lineHeightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 14H9" ] [], S.path [ SA.d "M21 21H3" ] [], S.path [ SA.d "M21 3H3" ] [], S.path [ SA.d "m8 16 3.453-7.648a.6.6 0 011.094.001L16 16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 14H9" ] [], S.path [ SA.d "M21 21H3" ] [], S.path [ SA.d "M21 3H3" ] [], S.path [ SA.d "m8 16 3.453-7.648a.6.6 0 0 1 1.094.001L16 16" ] [] ]
 
 
 {-| line-squiggle
@@ -8632,21 +9367,63 @@ lineStyleIcon options =
 -}
 linkIcon : List (S.Attribute msg) -> H.Html msg
 linkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" ] [], S.path [ SA.d "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" ] [], S.path [ SA.d "m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" ] [], S.path [ SA.d "m9 15 6-6" ] [] ]
 
 
-{-| link-2
+{-| link-horizontal
 -}
 link2Icon : List (S.Attribute msg) -> H.Html msg
 link2Icon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 17H7A5 5 0 0 1 7 7h2" ] [], S.path [ SA.d "M15 7h2a5 5 0 1 1 0 10h-2" ] [], S.line [ SA.x1 "8", SA.x2 "16", SA.y1 "12", SA.y2 "12" ] [] ]
 
 
-{-| link-2-off
+{-| link-horizontal-off
 -}
 link2OffIcon : List (S.Attribute msg) -> H.Html msg
 link2OffIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 17H7A5 5 0 0 1 7 7" ] [], S.path [ SA.d "M15 7h2a5 5 0 0 1 4 8" ] [], S.line [ SA.x1 "8", SA.x2 "12", SA.y1 "12", SA.y2 "12" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+
+
+{-| link-broken
+-}
+linkBrokenIcon : List (S.Attribute msg) -> H.Html msg
+linkBrokenIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" ] [], S.path [ SA.d "m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" ] [], S.path [ SA.d "M17 20v2" ] [], S.path [ SA.d "M2 7h2" ] [], S.path [ SA.d "M20 17h2" ] [], S.path [ SA.d "M7 2v2" ] [] ]
+
+
+{-| link-horizontal
+-}
+linkHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+linkHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 17H7A5 5 0 0 1 7 7h2" ] [], S.path [ SA.d "M15 7h2a5 5 0 1 1 0 10h-2" ] [], S.line [ SA.x1 "8", SA.x2 "16", SA.y1 "12", SA.y2 "12" ] [] ]
+
+
+{-| link-horizontal-broken
+-}
+linkHorizontalBrokenIcon : List (S.Attribute msg) -> H.Html msg
+linkHorizontalBrokenIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 7h2a5 5 0 0 1 0 10h-2m-6 0H7A5 5 0 0 1 7 7h2" ] [] ]
+
+
+{-| link-horizontal-off
+-}
+linkHorizontalOffIcon : List (S.Attribute msg) -> H.Html msg
+linkHorizontalOffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 17H7A5 5 0 0 1 7 7" ] [], S.path [ SA.d "M15 7h2a5 5 0 0 1 4 8" ] [], S.line [ SA.x1 "8", SA.x2 "12", SA.y1 "12", SA.y2 "12" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+
+
+{-| link-interlocked
+-}
+linkInterlockedIcon : List (S.Attribute msg) -> H.Html msg
+linkInterlockedIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 13a5 5 0 0 0 7.54.54l2-2a5 5 0 0 0-7.07-7.07l-.72.71" ] [], S.path [ SA.d "M14 11a5 5 0 0 0-7.54-.54l-2 2a5 5 0 0 0 7.07 7.07l.71-.71" ] [] ]
+
+
+{-| link-off
+-}
+linkOffIcon : List (S.Attribute msg) -> H.Html msg
+linkOffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.328 5.672 12.5 4.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5l-1.172 1.172" ] [], S.path [ SA.d "m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" ] [], S.path [ SA.d "M14.828 9.172 15 9" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "m9 15 3-3" ] [] ]
 
 
 {-| list
@@ -8688,7 +9465,7 @@ listChevronsUpDownIcon options =
 -}
 listClockIcon : List (S.Attribute msg) -> H.Html msg
 listClockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 13v2.2l1.6 1" ] [], S.path [ SA.d "M3 12h3.458" ] [], S.path [ SA.d "M3 19h3.832" ] [], S.path [ SA.d "M3 5h18" ] [], S.circle [ SA.cx "16", SA.cy "15", SA.r "6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 13.5v1.7l1 .625" ] [], S.path [ SA.d "M3 12h5.341" ] [], S.path [ SA.d "M3 19h5.462" ] [], S.path [ SA.d "M3 5h18" ] [], S.circle [ SA.cx "17", SA.cy "15", SA.r "5" ] [] ]
 
 
 {-| list-collapse
@@ -8817,6 +9594,13 @@ listXIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 5H3" ] [], S.path [ SA.d "M11 12H3" ] [], S.path [ SA.d "M16 19H3" ] [], S.path [ SA.d "m15.5 9.5 5 5" ] [], S.path [ SA.d "m20.5 9.5-5 5" ] [] ]
 
 
+{-| list-x-corner
+-}
+listXCornerIcon : List (S.Attribute msg) -> H.Html msg
+listXCornerIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 16 5 5" ] [], S.path [ SA.d "M16 12H3" ] [], S.path [ SA.d "M16 5H3" ] [], S.path [ SA.d "m20 16-5 5" ] [], S.path [ SA.d "M3 19h8.5" ] [] ]
+
+
 {-| loader
 -}
 loaderIcon : List (S.Attribute msg) -> H.Html msg
@@ -8842,7 +9626,7 @@ loaderCircleIcon options =
 -}
 loaderPinwheelIcon : List (S.Attribute msg) -> H.Html msg
 loaderPinwheelIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12a1 1 0 0 1-10 0 1 1 0 0 0-10 0" ] [], S.path [ SA.d "M7 20.7a1 1 0 1 1 5-8.7 1 1 0 1 0 5-8.6" ] [], S.path [ SA.d "M7 3.3a1 1 0 1 1 5 8.6 1 1 0 1 0 5 8.6" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 3.34A5 5 0 1 1 12 12a5 5 0 1 0-5 8.66" ] [], S.path [ SA.d "M22 12a5 5 0 0 1-10 0 5 5 0 0 0-10 0" ] [], S.path [ SA.d "M7 3.34A5 5 0 1 1 12 12a5 5 0 1 0 5 8.66" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| locate
@@ -8982,7 +9766,7 @@ mailCheckIcon options =
 -}
 mailClockIcon : List (S.Attribute msg) -> H.Html msg
 mailClockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 14v2.2l1.6 1" ] [], S.path [ SA.d "m22 7-.759.484" ] [], S.path [ SA.d "M6.835 20H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v2" ] [], S.path [ SA.d "M7.605 10.567 2 7" ] [], S.circle [ SA.cx "16", SA.cy "16", SA.r "6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 15.5v1.7l1 .625" ] [], S.path [ SA.d "m22 7-2.244 1.43" ] [], S.path [ SA.d "M22 9.516V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4.512" ] [], S.path [ SA.d "M9.62 11.848 2 7" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "5" ] [] ]
 
 
 {-| mail-dot
@@ -9010,14 +9794,14 @@ mailMinusIcon options =
 -}
 mailOpenIcon : List (S.Attribute msg) -> H.Html msg
 mailOpenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6Z" ] [], S.path [ SA.d "m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0z" ] [], S.path [ SA.d "m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10" ] [] ]
 
 
 {-| mail-pen
 -}
 mailPenIcon : List (S.Attribute msg) -> H.Html msg
 mailPenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.363 17.634a2 2 0 00-.506.854l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.854-.506l3.013-3.009a1 1 0 10-3.004-3.004z" ] [], S.path [ SA.d "M22 10.38V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h6.25" ] [], S.path [ SA.d "m22 7-8.991 5.727a2 2 0 01-2.009 0L2 7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.363 17.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l3.013-3.009a1 1 0 1 0-3.004-3.004z" ] [], S.path [ SA.d "M22 10.38V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.25" ] [], S.path [ SA.d "m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" ] [] ]
 
 
 {-| mail-plus
@@ -9031,21 +9815,28 @@ mailPlusIcon options =
 -}
 mailQuestionIcon : List (S.Attribute msg) -> H.Html msg
 mailQuestionIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 10.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h12.5" ] [], S.path [ SA.d "m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" ] [], S.path [ SA.d "M18 15.28c.2-.4.5-.8.9-1a2.1 2.1 0 0 1 2.6.4c.3.4.5.8.5 1.3 0 1.3-2 2-2 2" ] [], S.path [ SA.d "M20 22v.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 10.35V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12.3" ] [], S.path [ SA.d "m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7" ] [], S.path [ SA.d "M20 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" ] [], S.path [ SA.d "M20 22h.01" ] [] ]
 
 
 {-| mail-question-mark
 -}
 mailQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
 mailQuestionMarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 10.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h12.5" ] [], S.path [ SA.d "m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" ] [], S.path [ SA.d "M18 15.28c.2-.4.5-.8.9-1a2.1 2.1 0 0 1 2.6.4c.3.4.5.8.5 1.3 0 1.3-2 2-2 2" ] [], S.path [ SA.d "M20 22v.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 10.35V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12.3" ] [], S.path [ SA.d "m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7" ] [], S.path [ SA.d "M20 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" ] [], S.path [ SA.d "M20 22h.01" ] [] ]
 
 
 {-| mail-search
 -}
 mailSearchIcon : List (S.Attribute msg) -> H.Html msg
 mailSearchIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5" ] [], S.path [ SA.d "m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" ] [], S.path [ SA.d "M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [], S.path [ SA.d "m22 22-1.5-1.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h7.5" ] [], S.path [ SA.d "m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" ] [], S.path [ SA.d "M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [], S.path [ SA.d "m22 22-1.5-1.5" ] [] ]
+
+
+{-| mail-send
+-}
+mailSendIcon : List (S.Attribute msg) -> H.Html msg
+mailSendIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21.317 14.035a.5.5 0 0 1 .649.647l-2.75 7a.5.5 0 0 1-.928.01l-1.012-2.428a1 1 0 0 0-.54-.54l-2.427-1.008a.5.5 0 0 1 .008-.927z" ] [], S.path [ SA.d "M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.93" ] [], S.path [ SA.d "m22 7-8.97 5.7a2 2 0 0 1-2.06 0L2 7" ] [] ]
 
 
 {-| mail-exclamation-point
@@ -9066,7 +9857,7 @@ mailXIcon options =
 -}
 mailboxIcon : List (S.Attribute msg) -> H.Html msg
 mailboxIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4v8Z" ] [], S.polyline [ SA.points "15,9 18,9 18,11" ] [], S.path [ SA.d "M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2" ] [], S.line [ SA.x1 "6", SA.x2 "7", SA.y1 "10", SA.y2 "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9.5C2 7 4 5 6.5 5H18c2.2 0 4 1.8 4 4z" ] [], S.polyline [ SA.points "15,9 18,9 18,11" ] [], S.path [ SA.d "M6.5 5C9 5 11 7 11 9.5V17a2 2 0 0 1-2 2" ] [], S.line [ SA.x1 "6", SA.x2 "7", SA.y1 "10", SA.y2 "10" ] [] ]
 
 
 {-| mails
@@ -9080,7 +9871,7 @@ mailsIcon options =
 -}
 mangoIcon : List (S.Attribute msg) -> H.Html msg
 mangoIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 6 3-3" ] [], S.path [ SA.d "M7 22a4 4 0 01-2.62-7.023A2 2 0 005 13.383V10a8 8 0 1116 0A12 12 0 019 22z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 6 3-3" ] [], S.path [ SA.d "M7 22a4 4 0 0 1-2.62-7.023A2 2 0 0 0 5 13.383V10a8 8 0 1 1 16 0A12 12 0 0 1 9 22z" ] [] ]
 
 
 {-| map
@@ -9108,7 +9899,7 @@ mapPinIcon options =
 -}
 mapPinCheckIcon : List (S.Attribute msg) -> H.Html msg
 mapPinCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.43 12.935c.357-.967.57-1.955.57-2.935a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32.197 32.197 0 0 0 .813-.728" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.path [ SA.d "m16 18 2 2 4-4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.43 12.935c.357-.967.57-1.955.57-2.935a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32 32 0 0 0 .813-.728" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.path [ SA.d "m16 18 2 2 4-4" ] [] ]
 
 
 {-| map-pin-check-inside
@@ -9157,7 +9948,7 @@ mapPinPenIcon options =
 -}
 mapPinPlusIcon : List (S.Attribute msg) -> H.Html msg
 mapPinPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.914 11.105A7.298 7.298 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32 32 0 0 0 .824-.738" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.path [ SA.d "M16 18h6" ] [], S.path [ SA.d "M19 15v6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.914 11.105A7 7 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 32 32 0 0 0 .824-.738" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.path [ SA.d "M16 18h6" ] [], S.path [ SA.d "M19 15v6" ] [] ]
 
 
 {-| map-pin-plus-inside
@@ -9171,14 +9962,14 @@ mapPinPlusInsideIcon options =
 -}
 mapPinSearchIcon : List (S.Attribute msg) -> H.Html msg
 mapPinSearchIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M 12.248 21.969 a 1 1 0 0 1 -0.849 -0.17 C 9.539 20.193 4 14.993 4 10 a 8 8 0 0 1 16 0 C 20 10.42 19.961 10.841 19.888 11.262" ] [], S.path [ SA.d "m22 22-1.88-1.88" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.248 21.969a1 1 0 0 1-.849-.17C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0q-.001.63-.112 1.262" ] [], S.path [ SA.d "m22 22-1.88-1.88" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
 
 
 {-| map-pin-x
 -}
 mapPinXIcon : List (S.Attribute msg) -> H.Html msg
 mapPinXIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.752 11.901A7.78 7.78 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0 19 19 0 0 0 .09-.077" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.path [ SA.d "m21.5 15.5-5 5" ] [], S.path [ SA.d "m21.5 20.5-5-5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.752 11.901A7.8 7.8 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0l.09-.077" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "3" ] [], S.path [ SA.d "m21.5 15.5-5 5" ] [], S.path [ SA.d "m21.5 20.5-5-5" ] [] ]
 
 
 {-| map-pin-x-inside
@@ -9192,7 +9983,7 @@ mapPinXInsideIcon options =
 -}
 mapPinnedIcon : List (S.Attribute msg) -> H.Html msg
 mapPinnedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 01-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0112 0" ] [], S.path [ SA.d "M4.474 15h-.197a1 1 0 00-.969.753l-1.097 4.35a1.5 1.5 0 001.444 1.898L20.344 22a1.5 1.5 0 001.446-1.897l-1.098-4.35a1 1 0 00-.969-.753h-.197" ] [], S.circle [ SA.cx "12", SA.cy "8", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0" ] [], S.path [ SA.d "M4.474 15h-.197a1 1 0 0 0-.969.753l-1.097 4.35a1.5 1.5 0 0 0 1.444 1.898L20.344 22a1.5 1.5 0 0 0 1.446-1.897l-1.098-4.35a1 1 0 0 0-.969-.753h-.197" ] [], S.circle [ SA.cx "12", SA.cy "8", SA.r "2" ] [] ]
 
 
 {-| map-plus
@@ -9381,7 +10172,7 @@ messageCircleDashedIcon options =
 -}
 messageCircleDashedCheckIcon : List (S.Attribute msg) -> H.Html msg
 messageCircleDashedCheckIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.1 2.182a10 10 0 013.8 0" ] [], S.path [ SA.d "M13.9 21.818a10 10 0 01-3.8 0" ] [], S.path [ SA.d "M17.609 3.72a10 10 0 012.69 2.7" ] [], S.path [ SA.d "M2.182 13.9a10 10 0 010-3.8" ] [], S.path [ SA.d "M20.28 17.61a10 10 0 01-2.7 2.69" ] [], S.path [ SA.d "M21.818 10.1a10 10 0 010 3.8" ] [], S.path [ SA.d "M3.721 6.391a10 10 0 012.7-2.69" ] [], S.path [ SA.d "m6.163 21.117-2.906.85a1 1 0 01-1.236-1.169l.965-2.98" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.1 2.182a10 10 0 0 1 3.8 0" ] [], S.path [ SA.d "M13.9 21.818a10 10 0 0 1-3.8 0" ] [], S.path [ SA.d "M17.609 3.72a10 10 0 0 1 2.69 2.7" ] [], S.path [ SA.d "M2.182 13.9a10 10 0 0 1 0-3.8" ] [], S.path [ SA.d "M20.28 17.61a10 10 0 0 1-2.7 2.69" ] [], S.path [ SA.d "M21.818 10.1a10 10 0 0 1 0 3.8" ] [], S.path [ SA.d "M3.721 6.391a10 10 0 0 1 2.7-2.69" ] [], S.path [ SA.d "m6.163 21.117-2.906.85a1 1 0 0 1-1.236-1.169l.965-2.98" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [] ]
 
 
 {-| message-circle-exclamation-point
@@ -9423,28 +10214,28 @@ messageCirclePlusIcon options =
 -}
 messageCircleQuestionIcon : List (S.Attribute msg) -> H.Html msg
 messageCircleQuestionIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" ] [], S.path [ SA.d "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| message-circle-question-mark
 -}
 messageCircleQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
 messageCircleQuestionMarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" ] [], S.path [ SA.d "M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| message-circle-reply
 -}
 messageCircleReplyIcon : List (S.Attribute msg) -> H.Html msg
 messageCircleReplyIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" ] [], S.path [ SA.d "m10 15-3-3 3-3" ] [], S.path [ SA.d "M7 12h8a2 2 0 0 1 2 2v1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" ] [], S.path [ SA.d "M8 12h6a2 2 0 0 1 2 2v1" ] [], S.path [ SA.d "m11 15-3-3 3-3" ] [] ]
 
 
 {-| message-circle-text
 -}
 messageCircleTextIcon : List (S.Attribute msg) -> H.Html msg
 messageCircleTextIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.086 17.509a2 2 0 00-.094-1.167 10 10 0 114.777 4.719 2 2 0 00-1.099-.092l-3.413.998a1 1 0 01-1.236-1.168z" ] [], S.path [ SA.d "M8 12h9" ] [], S.path [ SA.d "M8 16h5" ] [], S.path [ SA.d "M8 8h7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.086 17.509a2 2 0 0 0-.094-1.167 10 10 0 1 1 4.777 4.719 2 2 0 0 0-1.099-.092l-3.413.998a1 1 0 0 1-1.236-1.168z" ] [], S.path [ SA.d "M8 12h9" ] [], S.path [ SA.d "M8 16h5" ] [], S.path [ SA.d "M8 8h7" ] [] ]
 
 
 {-| message-circle-exclamation-point
@@ -9563,7 +10354,7 @@ messageSquareQuoteIcon options =
 -}
 messageSquareReplyIcon : List (S.Attribute msg) -> H.Html msg
 messageSquareReplyIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" ] [], S.path [ SA.d "m10 8-3 3 3 3" ] [], S.path [ SA.d "M17 14v-1a2 2 0 0 0-2-2H7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.7.7 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" ] [], S.path [ SA.d "M16 14v-1a2 2 0 0 0-2-2H8" ] [], S.path [ SA.d "m11 8-3 3 3 3" ] [] ]
 
 
 {-| message-square-share
@@ -9598,7 +10389,7 @@ messageSquareXIcon options =
 -}
 messagesCircleIcon : List (S.Attribute msg) -> H.Html msg
 messagesCircleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.95 10.05a7 7 0 011.412 7.872 1 1 0 00-.058.787l.675 2.089a1 1 0 01-1.236 1.168l-2.155-.631a1 1 0 00-.745.06 7 7 0 01-7.793-1.445" ] [], S.path [ SA.d "M2.696 12.708a1 1 0 00-.058-.785 7 7 0 113.518 3.473 1 1 0 00-.744-.061l-2.155.63a1 1 0 01-1.236-1.167z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.95 10.05a7 7 0 0 1 1.412 7.872 1 1 0 0 0-.058.787l.675 2.089a1 1 0 0 1-1.236 1.168l-2.155-.631a1 1 0 0 0-.745.06 7 7 0 0 1-7.793-1.445" ] [], S.path [ SA.d "M2.696 12.708a1 1 0 0 0-.058-.785 7 7 0 1 1 3.518 3.473 1 1 0 0 0-.744-.061l-2.155.63a1 1 0 0 1-1.236-1.167z" ] [] ]
 
 
 {-| messages-square
@@ -9626,7 +10417,7 @@ micIcon options =
 -}
 mic2Icon : List (S.Attribute msg) -> H.Html msg
 mic2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" ] [], S.path [ SA.d "M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5" ] [], S.circle [ SA.cx "16", SA.cy "7", SA.r "5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" ] [], S.path [ SA.d "M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2s-2.775-3.369-1.5-4.5" ] [], S.circle [ SA.cx "16", SA.cy "7", SA.r "5" ] [] ]
 
 
 {-| mic-audio-lines
@@ -9647,14 +10438,14 @@ micOffIcon options =
 -}
 micSignalIcon : List (S.Attribute msg) -> H.Html msg
 micSignalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v4" ] [], S.path [ SA.d "M18 11a6 6 0 00-3-5.197" ] [], S.path [ SA.d "M2 11a10 10 0 015-8.662" ] [], S.path [ SA.d "M22 11a10 10 0 00-5-8.662" ] [], S.path [ SA.d "M6 11a6 6 0 013-5.197" ] [], S.path [ SA.d "M9 21h6" ] [], S.rect [ SA.x "10", SA.y "9", SA.width "4", SA.height "8", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v4" ] [], S.path [ SA.d "M18 11a6 6 0 0 0-3-5.197" ] [], S.path [ SA.d "M2 11a10 10 0 0 1 5-8.662" ] [], S.path [ SA.d "M22 11a10 10 0 0 0-5-8.662" ] [], S.path [ SA.d "M6 11a6 6 0 0 1 3-5.197" ] [], S.path [ SA.d "M9 21h6" ] [], S.rect [ SA.x "10", SA.y "9", SA.width "4", SA.height "8", SA.rx "2" ] [] ]
 
 
 {-| mic-vocal
 -}
 micVocalIcon : List (S.Attribute msg) -> H.Html msg
 micVocalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" ] [], S.path [ SA.d "M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5" ] [], S.circle [ SA.cx "16", SA.cy "7", SA.r "5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12" ] [], S.path [ SA.d "M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2s-2.775-3.369-1.5-4.5" ] [], S.circle [ SA.cx "16", SA.cy "7", SA.r "5" ] [] ]
 
 
 {-| microchip
@@ -9682,7 +10473,7 @@ microwaveIcon options =
 -}
 midiPortIcon : List (S.Attribute msg) -> H.Html msg
 midiPortIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18h.01" ] [], S.path [ SA.d "M15 2.458V5a1 1 0 01-1 1h-4a1 1 0 01-1-1V2.458" ] [], S.path [ SA.d "M16 16h.01" ] [], S.path [ SA.d "M18 12h.01" ] [], S.path [ SA.d "M6 12h.01" ] [], S.path [ SA.d "M8 16h.01" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 18h.01" ] [], S.path [ SA.d "M15 2.458V5a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1V2.458" ] [], S.path [ SA.d "M16 16h.01" ] [], S.path [ SA.d "M18 12h.01" ] [], S.path [ SA.d "M6 12h.01" ] [], S.path [ SA.d "M8 16h.01" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| milestone
@@ -9696,14 +10487,14 @@ milestoneIcon options =
 -}
 milkIcon : List (S.Attribute msg) -> H.Html msg
 milkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 2h8" ] [], S.path [ SA.d "M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2" ] [], S.path [ SA.d "M7 15a6.472 6.472 0 0 1 5 0 6.47 6.47 0 0 0 5 0" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 2h8" ] [], S.path [ SA.d "M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2" ] [], S.path [ SA.d "M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0" ] [] ]
 
 
 {-| milk-off
 -}
 milkOffIcon : List (S.Attribute msg) -> H.Html msg
 milkOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 2h8" ] [], S.path [ SA.d "M9 2v1.343M15 2v2.789a4 4 0 0 0 .672 2.219l.656.984a4 4 0 0 1 .672 2.22v1.131M7.8 7.8l-.128.192A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3" ] [], S.path [ SA.d "M7 15a6.47 6.47 0 0 1 5 0 6.472 6.472 0 0 0 3.435.435" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 2h8" ] [], S.path [ SA.d "M9 2v1.343M15 2v2.789a4 4 0 0 0 .672 2.219l.656.984a4 4 0 0 1 .672 2.22v1.131M7.8 7.8l-.128.192A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3" ] [], S.path [ SA.d "M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 3.435.435" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
 
 
 {-| minimize
@@ -9766,7 +10557,7 @@ monitorIcon options =
 -}
 monitorActivityIcon : List (S.Attribute msg) -> H.Html msg
 monitorActivityIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v4" ] [], S.path [ SA.d "M18 10h-2.315a1 1 0 00-.932.64l-.787 2.034a.5.5 0 01-.932 0l-2.068-5.348a.5.5 0 00-.932 0l-.787 2.035a1 1 0 01-.932.639H6" ] [], S.path [ SA.d "M8 21h8" ] [], S.rect [ SA.x "2", SA.y "3", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v4" ] [], S.path [ SA.d "M18 10h-2.315a1 1 0 0 0-.932.64l-.787 2.034a.5.5 0 0 1-.932 0l-2.068-5.348a.5.5 0 0 0-.932 0l-.787 2.035a1 1 0 0 1-.932.639H6" ] [], S.path [ SA.d "M8 21h8" ] [], S.rect [ SA.x "2", SA.y "3", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
 
 
 {-| monitor-check
@@ -9822,7 +10613,7 @@ monitorPauseIcon options =
 -}
 monitorPcIcon : List (S.Attribute msg) -> H.Html msg
 monitorPcIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6" ] [], S.path [ SA.d "M10 19H5" ] [], S.path [ SA.d "M14 11h8" ] [], S.path [ SA.d "M14 7h8" ] [], S.path [ SA.d "M18 17h.01" ] [], S.path [ SA.d "M9 19v-4" ] [], S.rect [ SA.x "14", SA.y "3", SA.width "8", SA.height "18", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 15H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6" ] [], S.path [ SA.d "M10 19H5" ] [], S.path [ SA.d "M14 11h8" ] [], S.path [ SA.d "M14 7h8" ] [], S.path [ SA.d "M18 17h.01" ] [], S.path [ SA.d "M9 19v-4" ] [], S.rect [ SA.x "14", SA.y "3", SA.width "8", SA.height "18", SA.rx "1" ] [] ]
 
 
 {-| monitor-play
@@ -9836,7 +10627,7 @@ monitorPlayIcon options =
 -}
 monitorSmartphoneIcon : List (S.Attribute msg) -> H.Html msg
 monitorSmartphoneIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8" ] [], S.path [ SA.d "M10 19v-3.96 3.15" ] [], S.path [ SA.d "M7 19h5" ] [], S.rect [ SA.width "6", SA.height "10", SA.x "16", SA.y "12", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 14v4" ] [], S.path [ SA.d "M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7" ] [], S.path [ SA.d "M7 18h4" ] [], S.rect [ SA.x "15", SA.y "9", SA.width "7", SA.height "12", SA.rx "2" ] [] ]
 
 
 {-| monitor-speaker
@@ -9885,14 +10676,14 @@ moonStarIcon options =
 -}
 mopIcon : List (S.Attribute msg) -> H.Html msg
 mopIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a1 1 0 100 9za3 3 0 01-3-3" ] [], S.path [ SA.d "M12.5 11.5 22 2" ] [], S.path [ SA.d "m6.98 13.02 2.665-2.664a1.21 1.21 0 011.71 0l2.29 2.288a1.21 1.21 0 010 1.712l-2.088 2.087" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a1 1 0 1 0 0 9za3 3 0 0 1-3-3" ] [], S.path [ SA.d "M12.5 11.5 22 2" ] [], S.path [ SA.d "m6.98 13.02 2.665-2.664a1.21 1.21 0 0 1 1.71 0l2.29 2.288a1.21 1.21 0 0 1 0 1.712l-2.088 2.087" ] [] ]
 
 
 {-| mop-sparkles
 -}
 mopSparklesIcon : List (S.Attribute msg) -> H.Html msg
 mopSparklesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 22a3 3 0 01-3-3" ] [], S.path [ SA.d "M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a4.501 4.501 0 000 9z" ] [], S.path [ SA.d "M10 3H8" ] [], S.path [ SA.d "M12.5 11.5 22 2" ] [], S.path [ SA.d "M20 13v4" ] [], S.path [ SA.d "M22 15h-4" ] [], S.path [ SA.d "M4 5v4" ] [], S.path [ SA.d "M6 7H2" ] [], S.path [ SA.d "m6.98 13.02 2.665-2.664a1.21 1.21 0 011.71 0l2.29 2.288a1.21 1.21 0 010 1.712l-2.088 2.087" ] [], S.path [ SA.d "M9 2v2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 22a3 3 0 0 1-3-3" ] [], S.path [ SA.d "M10 22c2.761 0 5-1.79 5-4-4.42 0-4.08-5-8.5-5a4.501 4.501 0 0 0 0 9z" ] [], S.path [ SA.d "M10 3H8" ] [], S.path [ SA.d "M12.5 11.5 22 2" ] [], S.path [ SA.d "M20 13v4" ] [], S.path [ SA.d "M22 15h-4" ] [], S.path [ SA.d "M4 5v4" ] [], S.path [ SA.d "M6 7H2" ] [], S.path [ SA.d "m6.98 13.02 2.665-2.664a1.21 1.21 0 0 1 1.71 0l2.29 2.288a1.21 1.21 0 0 1 0 1.712l-2.088 2.087" ] [], S.path [ SA.d "M9 2v2" ] [] ]
 
 
 {-| moped
@@ -9920,7 +10711,7 @@ moreVerticalIcon options =
 -}
 mosqueIcon : List (S.Attribute msg) -> H.Html msg
 mosqueIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.268 2a2 2 0 003.465 2" ] [], S.path [ SA.d "M14 5 L14 8" ] [], S.path [ SA.d "M16 22v-3a2 2 0 00-4 0v3" ] [], S.path [ SA.d "M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z" ] [], S.path [ SA.d "M3 9h4" ] [], S.path [ SA.d "M7 22V6a5 5 0 00-2-4 5 5 0 00-2 4v14a2 2 0 002 2h14a2 2 0 002-2v-7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.268 2a2 2 0 0 0 3.465 2" ] [], S.path [ SA.d "M14 5v3" ] [], S.path [ SA.d "M16 22v-3a2 2 0 0 0-4 0v3" ] [], S.path [ SA.d "M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z" ] [], S.path [ SA.d "M3 9h4" ] [], S.path [ SA.d "M7 22V6a5 5 0 0 0-2-4 5 5 0 0 0-2 4v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" ] [] ]
 
 
 {-| motorbike
@@ -9930,18 +10721,25 @@ motorbikeIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m18 14-1-3" ] [], S.path [ SA.d "m3 9 6 2a2 2 0 0 1 2-2h2a2 2 0 0 1 1.99 1.81" ] [], S.path [ SA.d "M8 17h3a1 1 0 0 0 1-1 6 6 0 0 1 6-6 1 1 0 0 0 1-1v-.75A5 5 0 0 0 17 5" ] [], S.circle [ SA.cx "19", SA.cy "17", SA.r "3" ] [], S.circle [ SA.cx "5", SA.cy "17", SA.r "3" ] [] ]
 
 
+{-| mound-shovel
+-}
+moundShovelIcon : List (S.Attribute msg) -> H.Html msg
+moundShovelIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 16 1.553-3.106a1 1 0 0 0-.447-1.341l-2.212-1.106a1 1 0 0 0-1.341.447l-1.193 2.387" ] [], S.path [ SA.d "m20 3-4 8" ] [], S.path [ SA.d "M21 21a1 1 0 0 0 .599-1.801c-1.333-.998-.992-4.21-3.599-4.199-1.271.006-1.5 1-2 1-2.5 0-3.209-4-6.5-4-5.106 0-4 5.107-7.059 7.17A1 1 0 0 0 3 21z" ] [], S.path [ SA.d "m22 4-4-2" ] [] ]
+
+
 {-| mountain
 -}
 mountainIcon : List (S.Attribute msg) -> H.Html msg
 mountainIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m8 3 4 8 5-5 5 15H2L8 3z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9.895 2.553a1 1 0 0 0-1.777-.021l-.061.135-6 17A1 1 0 0 0 3 21h18a1 1 0 0 0 .942-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" ] [] ]
 
 
 {-| mountain-snow
 -}
 mountainSnowIcon : List (S.Attribute msg) -> H.Html msg
 mountainSnowIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m8 3 4 8 5-5 5 15H2L8 3z" ] [], S.path [ SA.d "M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" ] [], S.path [ SA.d "M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" ] [] ]
 
 
 {-| mouse
@@ -9969,21 +10767,21 @@ mouseOffIcon options =
 -}
 mousePointerIcon : List (S.Attribute msg) -> H.Html msg
 mousePointerIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.586 12.586 19 19" ] [], S.path [ SA.d "M3.688 3.037a.497.497 0 0 0-.651.651l6.5 15.999a.501.501 0 0 0 .947-.062l1.569-6.083a2 2 0 0 1 1.448-1.479l6.124-1.579a.5.5 0 0 0 .063-.947z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.79 14.52a3 3 0 0 1 1.73-1.73l4.98-1.92a1 1 0 0 0-.13-1.8l-15-6a1 1 0 0 0-1.3 1.3l6 15a1 1 0 0 0 1.86-.01z" ] [], S.path [ SA.d "M13.47 13.47 21 21" ] [] ]
 
 
 {-| mouse-pointer-2
 -}
 mousePointer2Icon : List (S.Attribute msg) -> H.Html msg
 mousePointer2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.97 15.76a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8l-17-7a1 1 0 0 0-1.3 1.3l7 17a1 1 0 0 0 1.86-.04z" ] [] ]
 
 
 {-| mouse-pointer-2-off
 -}
 mousePointer2OffIcon : List (S.Attribute msg) -> H.Html msg
 mousePointer2OffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.55 8.45 5.138 2.087a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063L8.45 15.551" ] [], S.path [ SA.d "M22 2 2 22" ] [], S.path [ SA.d "m6.816 11.528-2.779-6.84a.495.495 0 0 1 .651-.651l6.84 2.779" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.1 6.25 4.38 3.07a1 1 0 0 0-1.3 1.31l3.17 7.71" ] [], S.path [ SA.d "M22 2 2 22" ] [], S.path [ SA.d "m7.9 16.1 2.17 5.28a1 1 0 0 0 1.87-.04l2.03-5.58a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8L16.1 7.9" ] [] ]
 
 
 {-| mouse-pointer-ban
@@ -10018,14 +10816,14 @@ mouseRightIcon options =
 -}
 mouthIcon : List (S.Attribute msg) -> H.Html msg
 mouthIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12a50.5 50.5 0 0020 0 1 1 0 00-1-1" ] [], S.path [ SA.d "M2.457 11.159a1 1 0 00-.307 1.369 11.59 11.59 0 0019.7 0 1 1 0 00-.308-1.368c-2.426-1.568-3.65-2.284-5.479-3.644a2.6 2.6 0 00-3.373.208 1 1 0 01-1.38 0 2.62 2.62 0 00-3.373-.208c-1.83 1.36-3.053 2.076-5.48 3.643" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12a50.5 50.5 0 0 0 20 0 1 1 0 0 0-1-1" ] [], S.path [ SA.d "M2.457 11.159a1 1 0 0 0-.307 1.369 11.59 11.59 0 0 0 19.7 0 1 1 0 0 0-.308-1.368c-2.426-1.568-3.65-2.284-5.479-3.644a2.6 2.6 0 0 0-3.373.208 1 1 0 0 1-1.38 0 2.62 2.62 0 0 0-3.373-.208c-1.83 1.36-3.053 2.076-5.48 3.643" ] [] ]
 
 
 {-| mouth-off
 -}
 mouthOffIcon : List (S.Attribute msg) -> H.Html msg
 mouthOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.074 7.417a2.6 2.6 0 012.989.099c1.829 1.36 3.053 2.076 5.479 3.644a1 1 0 01.308 1.368 11.6 11.6 0 01-1.617 2.05" ] [], S.path [ SA.d "M2 12a50.5 50.5 0 0010.99.99" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21 11a1 1 0 011 1 51 51 0 01-3.734.61" ] [], S.path [ SA.d "M7.695 7.695c-1.7 1.247-2.92 1.967-5.238 3.464a1 1 0 00-.307 1.369 11.6 11.6 0 0014.766 4.388" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.074 7.417a2.6 2.6 0 0 1 2.989.099c1.829 1.36 3.053 2.076 5.479 3.644a1 1 0 0 1 .308 1.368 11.6 11.6 0 0 1-1.617 2.05" ] [], S.path [ SA.d "M2 12a50.5 50.5 0 0 0 10.99.99" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21 11a1 1 0 0 1 1 1 51 51 0 0 1-3.734.61" ] [], S.path [ SA.d "M7.695 7.695c-1.7 1.247-2.92 1.967-5.238 3.464a1 1 0 0 0-.307 1.369 11.6 11.6 0 0 0 14.766 4.388" ] [] ]
 
 
 {-| move
@@ -10067,21 +10865,21 @@ moveDiagonal2Icon options =
 -}
 moveDownIcon : List (S.Attribute msg) -> H.Html msg
 moveDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 18L12 22L16 18" ] [], S.path [ SA.d "M12 2V22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m8 18 4 4 4-4" ] [], S.path [ SA.d "M12 2v20" ] [] ]
 
 
 {-| move-down-left
 -}
 moveDownLeftIcon : List (S.Attribute msg) -> H.Html msg
 moveDownLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 19H5V13" ] [], S.path [ SA.d "M19 5L5 19" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 19H5v-6" ] [], S.path [ SA.d "M19 5 5 19" ] [] ]
 
 
 {-| move-down-right
 -}
 moveDownRightIcon : List (S.Attribute msg) -> H.Html msg
 moveDownRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 13V19H13" ] [], S.path [ SA.d "M5 5L19 19" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 13v6h-6" ] [], S.path [ SA.d "m5 5 14 14" ] [] ]
 
 
 {-| move-horizontal
@@ -10095,35 +10893,35 @@ moveHorizontalIcon options =
 -}
 moveLeftIcon : List (S.Attribute msg) -> H.Html msg
 moveLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 8L2 12L6 16" ] [], S.path [ SA.d "M2 12H22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m6 8-4 4 4 4" ] [], S.path [ SA.d "M2 12h20" ] [] ]
 
 
 {-| move-right
 -}
 moveRightIcon : List (S.Attribute msg) -> H.Html msg
 moveRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 8L22 12L18 16" ] [], S.path [ SA.d "M2 12H22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m18 8 4 4-4 4" ] [], S.path [ SA.d "M2 12h20" ] [] ]
 
 
 {-| move-up
 -}
 moveUpIcon : List (S.Attribute msg) -> H.Html msg
 moveUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 6L12 2L16 6" ] [], S.path [ SA.d "M12 2V22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m8 6 4-4 4 4" ] [], S.path [ SA.d "M12 2v20" ] [] ]
 
 
 {-| move-up-left
 -}
 moveUpLeftIcon : List (S.Attribute msg) -> H.Html msg
 moveUpLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5 11V5H11" ] [], S.path [ SA.d "M5 5L19 19" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5 11V5h6" ] [], S.path [ SA.d "m5 5 14 14" ] [] ]
 
 
 {-| move-up-right
 -}
 moveUpRightIcon : List (S.Attribute msg) -> H.Html msg
 moveUpRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 5H19V11" ] [], S.path [ SA.d "M19 5L5 19" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 5h6v6" ] [], S.path [ SA.d "M19 5 5 19" ] [] ]
 
 
 {-| move-vertical
@@ -10165,28 +10963,42 @@ music4Icon options =
 -}
 navigationIcon : List (S.Attribute msg) -> H.Html msg
 navigationIcon options =
-    S.svg (baseOptions ++ options) [ S.polygon [ SA.points "3 11 22 2 13 21 11 13 3 11" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" ] [] ]
 
 
-{-| navigation-2
+{-| navigation-vertical
 -}
 navigation2Icon : List (S.Attribute msg) -> H.Html msg
 navigation2Icon options =
-    S.svg (baseOptions ++ options) [ S.polygon [ SA.points "12 2 19 21 12 17 5 21 12 2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5.43 20.9a1 1 0 0 1-1.36-1.28l7-17a1 1 0 0 1 1.85 0l7 17a1 1 0 0 1-1.35 1.28l-5.28-2.5a3 3 0 0 0-2.58 0z" ] [] ]
 
 
-{-| navigation-2-off
+{-| navigation-vertical-off
 -}
 navigation2OffIcon : List (S.Attribute msg) -> H.Html msg
 navigation2OffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9.31 9.31 5 21l7-4 7 4-1.17-3.17" ] [], S.path [ SA.d "M14.53 8.88 12 2l-1.17 3.17" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.26 4.6.81-1.98a1 1 0 0 1 1.86 0l3.25 7.9" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20 19.97a1 1 0 0 1-1.43.93l-5.28-2.5a3 3 0 0 0-2.58 0l-5.28 2.5a1 1 0 0 1-1.36-1.28L8.61 8.61" ] [] ]
 
 
 {-| navigation-off
 -}
 navigationOffIcon : List (S.Attribute msg) -> H.Html msg
 navigationOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8.43 8.43 3 11l8 2 2 8 2.57-5.43" ] [], S.path [ SA.d "M17.39 11.73 22 2l-9.73 4.61" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11.9 6.25 7.72-3.18a1 1 0 0 1 1.3 1.31l-3.17 7.71" ] [], S.path [ SA.d "m16.1 16.1-2.17 5.28a1 1 0 0 1-1.87-.04l-2.03-5.58a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8L7.9 7.9" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
+
+
+{-| navigation-vertical
+-}
+navigationVerticalIcon : List (S.Attribute msg) -> H.Html msg
+navigationVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5.43 20.9a1 1 0 0 1-1.36-1.28l7-17a1 1 0 0 1 1.85 0l7 17a1 1 0 0 1-1.35 1.28l-5.28-2.5a3 3 0 0 0-2.58 0z" ] [] ]
+
+
+{-| navigation-vertical-off
+-}
+navigationVerticalOffIcon : List (S.Attribute msg) -> H.Html msg
+navigationVerticalOffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.26 4.6.81-1.98a1 1 0 0 1 1.86 0l3.25 7.9" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20 19.97a1 1 0 0 1-1.43.93l-5.28-2.5a3 3 0 0 0-2.58 0l-5.28 2.5a1 1 0 0 1-1.36-1.28L8.61 8.61" ] [] ]
 
 
 {-| nepali-rupee
@@ -10215,6 +11027,13 @@ newspaperIcon options =
 nfcIcon : List (S.Attribute msg) -> H.Html msg
 nfcIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M6 8.32a7.43 7.43 0 0 1 0 7.36" ] [], S.path [ SA.d "M9.46 6.21a11.76 11.76 0 0 1 0 11.58" ] [], S.path [ SA.d "M12.91 4.1a15.91 15.91 0 0 1 .01 15.8" ] [], S.path [ SA.d "M16.37 2a20.16 20.16 0 0 1 0 20" ] [] ]
+
+
+{-| nigerian-naira
+-}
+nigerianNairaIcon : List (S.Attribute msg) -> H.Html msg
+nigerianNairaIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 10h16" ] [], S.path [ SA.d "M4 14h16" ] [], S.path [ SA.d "M6 20V4.25a.25.25 0 0 1 .455-.143l11.09 15.786a.25.25 0 0 0 .455-.144V4" ] [] ]
 
 
 {-| non-binary
@@ -10277,21 +11096,21 @@ notepadTextDashedIcon options =
 -}
 numbersIcon : List (S.Attribute msg) -> H.Html msg
 numbersIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 4 2.6-1.95a.25.25 0 01.4.2V10" ] [], S.path [ SA.d "M16 14.535A4 4 0 0118 14a2 2 0 010 4 2 2 0 010 4 4 4 0 01-2-.535" ] [], S.path [ SA.d "M8 22H4.5a.5.5 0 01-.5-.5c0-2.68 4-2.932 4-5.5a2 2 0 00-2-2 2.5 2.5 0 00-2 1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 4 2.6-1.95a.25.25 0 0 1 .4.2V10" ] [], S.path [ SA.d "M16 14.535A4 4 0 0 1 18 14a2 2 0 0 1 0 4 2 2 0 0 1 0 4 4 4 0 0 1-2-.535" ] [], S.path [ SA.d "M8 22H4.5a.5.5 0 0 1-.5-.5c0-2.68 4-2.932 4-5.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" ] [] ]
 
 
 {-| nut
 -}
 nutIcon : List (S.Attribute msg) -> H.Html msg
 nutIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.847 5.847 20 9a7.23 7.23 0 011.551 7.516C21.241 17.352 21 17.932 21 19v1a1 1 0 01-1 1h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 019.002 20l-3.155-3.153" ] [], S.path [ SA.d "M18.21 5.43c-1.71.69-5.07 1.07-6.71 1.07.46 1.38.91 2.74.61 4.88a.88.88 0 01-.73.74c-1.78.28-3.54-.17-4.88-.62 0 1.64-.38 5-1.07 6.71-.21.52-.82.55-1.17.12A10 10 0 0118.33 4.26c.43.35.4.97-.12 1.17" ] [], S.path [ SA.d "M4.93 4.93 3 3a.7.7 0 010-1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.847 5.847 20 9a7.23 7.23 0 0 1 1.551 7.516C21.241 17.352 21 17.932 21 19v1a1 1 0 0 1-1 1h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 0 1 9.002 20l-3.155-3.153" ] [], S.path [ SA.d "M18.21 5.43c-1.71.69-5.07 1.07-6.71 1.07.46 1.38.91 2.74.61 4.88a.88.88 0 0 1-.73.74c-1.78.28-3.54-.17-4.88-.62 0 1.64-.38 5-1.07 6.71-.21.52-.82.55-1.17.12A10 10 0 0 1 18.33 4.26c.43.35.4.97-.12 1.17" ] [], S.path [ SA.d "M4.93 4.93 3 3a.7.7 0 0 1 0-1" ] [] ]
 
 
 {-| nut-off
 -}
 nutOffIcon : List (S.Attribute msg) -> H.Html msg
 nutOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.868 11.868a.88.88 0 01-.488.252c-1.78.28-3.54-.17-4.88-.62 0 1.272-.229 3.578-.653 5.347a10 10 0 01-.417 1.363c-.21.52-.82.55-1.17.12a10 10 0 01.677-13.393" ] [], S.path [ SA.d "M12.14 6.485a27.4 27.4 0 004.707-.638L20 9a7.23 7.23 0 011.706 7.05" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20.707 20.707A1 1 0 0120 21h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 019.002 20l-3.155-3.153" ] [], S.path [ SA.d "M8.356 2.7a10 10 0 019.974 1.56c.43.35.4.97-.12 1.17a10 10 0 01-1.363.417" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.868 11.868a.88.88 0 0 1-.488.252c-1.78.28-3.54-.17-4.88-.62 0 1.272-.229 3.578-.653 5.347a10 10 0 0 1-.417 1.363c-.21.52-.82.55-1.17.12a10 10 0 0 1 .677-13.393" ] [], S.path [ SA.d "M12.14 6.485a27.4 27.4 0 0 0 4.707-.638L20 9a7.23 7.23 0 0 1 1.706 7.05" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M20.707 20.707A1 1 0 0 1 20 21h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 0 1 9.002 20l-3.155-3.153" ] [], S.path [ SA.d "M8.356 2.7a10 10 0 0 1 9.974 1.56c.43.35.4.97-.12 1.17a10 10 0 0 1-1.363.417" ] [] ]
 
 
 {-| octagon
@@ -10392,6 +11211,13 @@ package2Icon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v6" ] [], S.path [ SA.d "M16.76 3a2 2 0 0 1 1.8 1.1l2.23 4.479a2 2 0 0 1 .21.891V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9.472a2 2 0 0 1 .211-.894L5.45 4.1A2 2 0 0 1 7.24 3z" ] [], S.path [ SA.d "M3.054 9.013h17.893" ] [] ]
 
 
+{-| package-arrow-bend-up-left
+-}
+packageArrowBendUpLeftIcon : List (S.Attribute msg) -> H.Html msg
+packageArrowBendUpLeftIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 15.343V12l8.71-5" ] [], S.path [ SA.d "m17 22-3-3 3-3" ] [], S.path [ SA.d "M21 15V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4" ] [], S.path [ SA.d "M22 22v-1a2 2 0 0 0-2-2h-6" ] [], S.path [ SA.d "M3.29 7 12 12" ] [], S.path [ SA.d "m7.5 4.27 9 5.15" ] [] ]
+
+
 {-| package-check
 -}
 packageCheckIcon : List (S.Attribute msg) -> H.Html msg
@@ -10410,7 +11236,7 @@ packageMinusIcon options =
 -}
 packageOpenIcon : List (S.Attribute msg) -> H.Html msg
 packageOpenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-9" ] [], S.path [ SA.d "M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.655 1.655 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" ] [], S.path [ SA.d "M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" ] [], S.path [ SA.d "M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.636 1.636 0 0 0 1.63 0z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-9" ] [], S.path [ SA.d "M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.66 1.66 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" ] [], S.path [ SA.d "M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" ] [], S.path [ SA.d "M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.64 1.64 0 0 0 1.63 0z" ] [] ]
 
 
 {-| package-pen
@@ -10431,7 +11257,7 @@ packagePlusIcon options =
 -}
 packageQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
 packageQuestionMarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22V12l8.71-5" ] [], S.path [ SA.d "M17 15.27c.2-.4.5-.8.9-1a2.1 2.1 0 0 1 2.6.4c.3.4.5.8.5 1.3 0 1.3-2 2-2 2" ] [], S.path [ SA.d "M19 21.99h.01" ] [], S.path [ SA.d "M21 10.342V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2.33-1.332" ] [], S.path [ SA.d "M3.29 7 12 12" ] [], S.path [ SA.d "m7.5 4.27 9 5.15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22V12l8.71-5" ] [], S.path [ SA.d "M21 10.342V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2.33-1.332" ] [], S.path [ SA.d "M3.29 7 12 12" ] [], S.path [ SA.d "m7.5 4.27 9 5.15" ] [], S.path [ SA.d "M19 18.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" ] [], S.path [ SA.d "M19 22h.01" ] [] ]
 
 
 {-| package-search
@@ -10453,6 +11279,13 @@ packageXIcon options =
 paintBucketIcon : List (S.Attribute msg) -> H.Html msg
 paintBucketIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 7 6 2" ] [], S.path [ SA.d "M18.992 12H2.041" ] [], S.path [ SA.d "M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595" ] [], S.path [ SA.d "m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33" ] [] ]
+
+
+{-| paint-gun
+-}
+paintGunIcon : List (S.Attribute msg) -> H.Html msg
+paintGunIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 10v-.172a2 2 0 0 1 .586-1.414l.828-.828A2 2 0 0 0 13 6.172V3a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3.172a2 2 0 0 0 .586 1.414l.828.828A2 2 0 0 1 7 9.828V10" ] [], S.path [ SA.d "m12 14-.81 3.242a1 1 0 0 1-.97.758H7" ] [], S.path [ SA.d "M13 12h1" ] [], S.path [ SA.d "M18.01 10h.01" ] [], S.path [ SA.d "M18.01 14h.01" ] [], S.path [ SA.d "M22.01 12h.01" ] [], S.path [ SA.d "M22.01 16h.01" ] [], S.path [ SA.d "M22.01 8h.01" ] [], S.path [ SA.d "m4 14-1.845 7.379A.5.5 0 0 0 2.64 22h2.58a1 1 0 0 0 .97-.758L8 14" ] [], S.rect [ SA.x "2", SA.y "10", SA.width "11", SA.height "4", SA.rx "1" ] [] ]
 
 
 {-| paint-roller
@@ -10697,7 +11530,7 @@ panelsTopLeftIcon options =
 -}
 paperBagIcon : List (S.Attribute msg) -> H.Html msg
 paperBagIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5.364 3.848C4 6 3 9.652 3 12.652V19a2 2 0 002 2h14a2 2 0 002-2v-5c0-2.334-1.816-4.668-2.622-7.002" ] [], S.path [ SA.d "M7 3h11.379a2 2 0 011.789 1.106l.723 1.447A1 1 0 0119.997 7h-8.525a2 2 0 01-1.789-1.106L8.79 4.105a2 2 0 10-3.579 1.789l2.261 4.522A5 5 0 018 12.652V21" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5.364 3.848C4 6 3 9.652 3 12.652V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5c0-2.334-1.816-4.668-2.622-7.002" ] [], S.path [ SA.d "M7 3h11.379a2 2 0 0 1 1.789 1.106l.723 1.447A1 1 0 0 1 19.997 7h-8.525a2 2 0 0 1-1.789-1.106L8.79 4.105a2 2 0 1 0-3.579 1.789l2.261 4.522A5 5 0 0 1 8 12.652V21" ] [] ]
 
 
 {-| paperclip
@@ -10739,7 +11572,7 @@ parkingCircleIcon options =
 -}
 parkingCircleOffIcon : List (S.Attribute msg) -> H.Html msg
 parkingCircleOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" ] [], S.path [ SA.d "M15.652 21.31A10 10 0 012.691 8.348" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M4.929 4.929a10 10 0 0116.729 4.483 10 10 0 01-2.588 9.658" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" ] [], S.path [ SA.d "M15.652 21.31A10 10 0 0 1 2.691 8.348" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M4.929 4.929a10 10 0 0 1 16.729 4.483 10 10 0 0 1-2.588 9.658" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
 
 
 {-| parking-meter
@@ -10760,14 +11593,14 @@ parkingSquareIcon options =
 -}
 parkingSquareOffIcon : List (S.Attribute msg) -> H.Html msg
 parkingSquareOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" ] [], S.path [ SA.d "M15.343 21H5a2 2 0 01-2-2V8.657" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 015 3h14a2 2 0 012 2v14a2 2 0 01-.586 1.414" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" ] [], S.path [ SA.d "M15.343 21H5a2 2 0 0 1-2-2V8.657" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 0 1 5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-.586 1.414" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
 
 
 {-| party-popper
 -}
 partyPopperIcon : List (S.Attribute msg) -> H.Html msg
 partyPopperIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5.8 11.3 2 22l10.7-3.79" ] [], S.path [ SA.d "M4 3h.01" ] [], S.path [ SA.d "M22 8h.01" ] [], S.path [ SA.d "M15 2h.01" ] [], S.path [ SA.d "M22 20h.01" ] [], S.path [ SA.d "m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10" ] [], S.path [ SA.d "m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17" ] [], S.path [ SA.d "m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7" ] [], S.path [ SA.d "M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2.015a3 3 0 0 1 .836 3.216" ] [], S.path [ SA.d "M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" ] [], S.path [ SA.d "M15 2h.01" ] [], S.path [ SA.d "M21 16h.01" ] [], S.path [ SA.d "M22 11.764a3 3 0 0 0-4.246.247" ] [], S.path [ SA.d "M22 7h.01" ] [], S.path [ SA.d "M3.828 15.828 8.13 20.13" ] [], S.path [ SA.d "m5.46 11.462 7.001 7" ] [], S.path [ SA.d "M6 3h.01" ] [], S.path [ SA.d "M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" ] [] ]
 
 
 {-| pause
@@ -10795,7 +11628,7 @@ pauseOctagonIcon options =
 -}
 pawPrintIcon : List (S.Attribute msg) -> H.Html msg
 pawPrintIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "11", SA.cy "4", SA.r "2" ] [], S.circle [ SA.cx "18", SA.cy "8", SA.r "2" ] [], S.circle [ SA.cx "20", SA.cy "16", SA.r "2" ] [], S.path [ SA.d "M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "11", SA.cy "4", SA.r "2" ] [], S.circle [ SA.cx "18", SA.cy "8", SA.r "2" ] [], S.circle [ SA.cx "20", SA.cy "16", SA.r "2" ] [], S.path [ SA.d "M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045q-.64-2.065-2.7-2.705A3.5 3.5 0 0 1 5.5 10Z" ] [] ]
 
 
 {-| pc-case
@@ -10844,7 +11677,7 @@ penSquareIcon options =
 -}
 penToolIcon : List (S.Attribute msg) -> H.Html msg
 penToolIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m18 13-.654-4.736a4 4 0 00-2.756-3.266l-9.163-2.9a2 2 0 00-2.017.493l-.82.819a2 2 0 00-.492 2.017l2.9 9.163a4 4 0 003.266 2.756L13 18" ] [], S.path [ SA.d "M18.648 12.352a1.205 1.205 0 011.704 0l1.296 1.296a1.205 1.205 0 010 1.704l-6.296 6.296a1.205 1.205 0 01-1.704 0l-1.296-1.296a1.205 1.205 0 010-1.704z" ] [], S.path [ SA.d "m3 3 6.586 6.586" ] [], S.circle [ SA.cx "11", SA.cy "11", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" ] [], S.path [ SA.d "M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" ] [], S.path [ SA.d "m3 3 6.586 6.586" ] [], S.circle [ SA.cx "11", SA.cy "11", SA.r "2" ] [] ]
 
 
 {-| pencil
@@ -10921,14 +11754,112 @@ percentSquareIcon options =
 -}
 perfumeBottleIcon : List (S.Attribute msg) -> H.Html msg
 perfumeBottleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M 5 22 H 11.072" ] [], S.path [ SA.d "M15 5 C 23 4 23.328 12.676 20 14.536" ] [], S.path [ SA.d "M15.802 10.308 C 14.776 9.465 14 8.496 14 7" ] [], S.path [ SA.d "M2 2h.01" ] [], S.path [ SA.d "M2 7h.01" ] [], S.path [ SA.d "M5 4.5h.01" ] [], S.path [ SA.d "M8.127 22 A 8 8 0 0 1 4 15 3 3 0 0 1 4.879 12.879C 6.879 10.879 10 10 10 7" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "4" ] [], S.rect [ SA.x "9", SA.y "2", SA.width "6", SA.height "5", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5 22h6.072" ] [], S.path [ SA.d "M15 5c8-1 8.328 7.676 5 9.536" ] [], S.path [ SA.d "M15.802 10.308C14.776 9.465 14 8.496 14 7" ] [], S.path [ SA.d "M2 2h.01" ] [], S.path [ SA.d "M2 7h.01" ] [], S.path [ SA.d "M5 4.5h.01" ] [], S.path [ SA.d "M8.127 22A8 8 0 0 1 4 15a3 3 0 0 1 .879-2.121C6.879 10.879 10 10 10 7" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "4" ] [], S.rect [ SA.x "9", SA.y "2", SA.width "6", SA.height "5", SA.rx "1" ] [] ]
 
 
-{-| person-standing
+{-| person
+-}
+personIcon : List (S.Attribute msg) -> H.Html msg
+personIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8v6" ] [], S.path [ SA.d "m15 21-.578-1.734A26.6 26.6 0 0 0 12 14a26.6 26.6 0 0 0-2.422 5.266L9 21" ] [], S.path [ SA.d "M7 13s2.415-5 5-5 5 5 5 5" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-arms-spread
+-}
+personArmsSpreadIcon : List (S.Attribute msg) -> H.Html msg
+personArmsSpreadIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8v6" ] [], S.path [ SA.d "m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21" ] [], S.path [ SA.d "M5 6s3.5 2 7 2 7-2 7-2" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-cycling
+-}
+personCyclingIcon : List (S.Attribute msg) -> H.Html msg
+personCyclingIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17.5v-2.672a2 2 0 0 0-.586-1.414l-2.006-2.006a.5.5 0 0 1 .053-.754l3.116-2.337a.5.5 0 0 1 .716.123l1.113 1.67a2 2 0 0 0 1.664.89H17" ] [], S.circle [ SA.cx "16", SA.cy "5", SA.r "1", SA.fill "currentColor" ] [], S.circle [ SA.cx "18.5", SA.cy "17.5", SA.r "3.5" ] [], S.circle [ SA.cx "5.5", SA.cy "17.5", SA.r "3.5" ] [] ]
+
+
+{-| person-ellipse
+-}
+personEllipseIcon : List (S.Attribute msg) -> H.Html msg
+personEllipseIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 7v5.077" ] [], S.path [ SA.d "m14 18-.097-.679A13.6 13.6 0 0 0 12 12.077a13.6 13.6 0 0 0-1.903 5.244L10 18" ] [], S.path [ SA.d "M6.43 14.678C3.758 15.396 2 16.616 2 18c0 2.21 4.477 4 10 4s10-1.79 10-4c0-1.384-1.758-2.604-4.43-3.322" ] [], S.path [ SA.d "M8 11s1.932-4 4-4 4 4 4 4" ] [], S.circle [ SA.cx "12", SA.cy "3", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-height
+-}
+personHeightIcon : List (S.Attribute msg) -> H.Html msg
+personHeightIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 21-.578-1.734A26.6 26.6 0 0 0 8 14a26.6 26.6 0 0 0-2.422 5.266L5 21" ] [], S.path [ SA.d "M21 12h-4" ] [], S.path [ SA.d "M21 16h-2" ] [], S.path [ SA.d "M21 20h-4" ] [], S.path [ SA.d "M21 4h-4" ] [], S.path [ SA.d "M21 8h-2" ] [], S.path [ SA.d "M3 13s2.415-5 5-5 5 5 5 5" ] [], S.path [ SA.d "M8 8v6" ] [], S.circle [ SA.cx "8", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-running
+-}
+personRunningIcon : List (S.Attribute msg) -> H.Html msg
+personRunningIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21v-3.599a2 2 0 0 0-.857-1.64l-1.886-1.314a2 2 0 0 1-.74-2.317L12 8" ] [], S.path [ SA.d "M19 11h-2.173a1 1 0 0 1-.835-.45L14.904 8.9a2 2 0 0 0-1.67-.9H9.597a2 2 0 0 0-1.485.66L6 11" ] [], S.path [ SA.d "M4 19h2.354a2 2 0 0 0 1.725-.988l.58-.988" ] [], S.circle [ SA.cx "13", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-sitting
+-}
+personSittingIcon : List (S.Attribute msg) -> H.Html msg
+personSittingIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 18h-2.959a3 3 0 0 1-2.959-2.507L6 9" ] [], S.path [ SA.d "M17 21v-6a1 1 0 0 0-1-1h-4.153a1 1 0 0 1-.986-.836L10 8" ] [], S.circle [ SA.cx "10", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-arms-spread
 -}
 personStandingIcon : List (S.Attribute msg) -> H.Html msg
 personStandingIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "5", SA.r "1" ] [], S.path [ SA.d "m9 20 3-6 3 6" ] [], S.path [ SA.d "m6 8 6 2 6-2" ] [], S.path [ SA.d "M12 10v4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8v6" ] [], S.path [ SA.d "m16 21-.59-1.27A32.6 32.6 0 0 0 12 14a32.6 32.6 0 0 0-3.41 5.73L8 21" ] [], S.path [ SA.d "M5 6s3.5 2 7 2 7-2 7-2" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-swimming
+-}
+personSwimmingIcon : List (S.Attribute msg) -> H.Html msg
+personSwimmingIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 10-4 5" ] [], S.path [ SA.d "M2 15q2.5 2 5 0t5 0 5 0 5 0" ] [], S.path [ SA.d "M2 20q2.5 2 5 0t5 0 5 0 5 0" ] [], S.path [ SA.d "M6 4s.17 4.706 5 6c.978.262 2.092.617 2.745 1C16.315 12.507 17 15 17 15" ] [], S.circle [ SA.cx "14.914", SA.cy "6.414", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-walking
+-}
+personWalkingIcon : List (S.Attribute msg) -> H.Html msg
+personWalkingIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 21-1.774-4.119a2 2 0 0 0-.694-.85l-2.275-1.584a2 2 0 0 1-.74-2.317L13 8" ] [], S.path [ SA.d "m6 21 2.429-1.62a2 2 0 0 0 .788-1.031l.442-1.325" ] [], S.path [ SA.d "m7 12 1.16-2.32a2 2 0 0 1 1.046-.962l1.436-.575A2 2 0 0 1 11.385 8h2.174a2 2 0 0 1 1.897 1.367l.282.847a2 2 0 0 0 1.003 1.156L18 12" ] [], S.circle [ SA.cx "14", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-walking-cane
+-}
+personWalkingCaneIcon : List (S.Attribute msg) -> H.Html msg
+personWalkingCaneIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12 21-1.796-5.069a2 2 0 0 0-.693-.937l-1.56-1.16a1 1 0 0 1-.4-.893L8 8" ] [], S.path [ SA.d "m21 21-6-9h-1.392a2 2 0 0 1-1.696-.94l-1.325-2.12A2 2 0 0 0 8.893 8H7.385a2 2 0 0 0-.743.143l-1.436.575a2 2 0 0 0-1.046.962L3 12" ] [], S.path [ SA.d "m3 21 2.035-1.645a2 2 0 0 0 .696-1.122l.384-1.733" ] [], S.circle [ SA.cx "9", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-walking-stick
+-}
+personWalkingStickIcon : List (S.Attribute msg) -> H.Html msg
+personWalkingStickIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 21-1.774-4.119a2 2 0 0 0-.694-.85l-2.275-1.584a2 2 0 0 1-.74-2.317L11 8" ] [], S.path [ SA.d "M19 21v-9" ] [], S.path [ SA.d "m4 21 2.429-1.62a2 2 0 0 0 .788-1.031l.442-1.325" ] [], S.path [ SA.d "m5 12 1.16-2.32a2 2 0 0 1 1.046-.962l1.436-.575A2 2 0 0 1 9.385 8h2.379a2 2 0 0 1 1.789 1.106l1.036 2.071a2 2 0 0 0 1.303 1.046L19 13" ] [], S.circle [ SA.cx "12", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-wheelchair
+-}
+personWheelchairIcon : List (S.Attribute msg) -> H.Html msg
+personWheelchairIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5 13a5 5 0 0 0 8 6" ] [], S.path [ SA.d "M9 11h4" ] [], S.path [ SA.d "M9 8v6a1 1 0 0 0 1 1h5.256a1 1 0 0 1 .958.713l1.072 3.574a1 1 0 0 0 .958.713H19" ] [], S.circle [ SA.cx "9", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| person-wheelchair-mobility
+-}
+personWheelchairMobilityIcon : List (S.Attribute msg) -> H.Html msg
+personWheelchairMobilityIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.76 17.5a5 5 0 0 0-6.88-6" ] [], S.path [ SA.d "M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13" ] [], S.path [ SA.d "M4.24 14.5a5 5 0 0 0 6.88 6" ] [], S.path [ SA.d "m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5" ] [], S.circle [ SA.cx "16", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
+
+
+{-| persons-holding-hands
+-}
+personsHoldingHandsIcon : List (S.Attribute msg) -> H.Html msg
+personsHoldingHandsIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 21-.578-1.734A26.6 26.6 0 0 0 7 14a26.6 26.6 0 0 0-2.422 5.266L4 21" ] [], S.path [ SA.d "M17 8v6" ] [], S.path [ SA.d "M2 13s2.415-5 5-5 5 5 5 5 2.415-5 5-5 5 5 5 5" ] [], S.path [ SA.d "m20 21-.578-1.734A26.6 26.6 0 0 0 17 14a26.6 26.6 0 0 0-2.422 5.266L14 21" ] [], S.path [ SA.d "M7 8v6" ] [], S.circle [ SA.cx "17", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [], S.circle [ SA.cx "7", SA.cy "4", SA.r "1", SA.fill "currentColor" ] [] ]
 
 
 {-| phi
@@ -10942,7 +11873,7 @@ phiIcon options =
 -}
 philippinePesoIcon : List (S.Attribute msg) -> H.Html msg
 philippinePesoIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 12h16" ] [], S.path [ SA.d "M4 8h16" ] [], S.path [ SA.d "M6 20V5a1 1 0 011-1h5a6 6 0 010 12H6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 12h16" ] [], S.path [ SA.d "M4 8h16" ] [], S.path [ SA.d "M6 20V5a1 1 0 0 1 1-1h5a6 6 0 0 1 0 12H6" ] [] ]
 
 
 {-| phone
@@ -10977,7 +11908,7 @@ phoneIncomingIcon options =
 -}
 phoneLogIcon : List (S.Attribute msg) -> H.Html msg
 phoneLogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.832 16.568a1 1 0 001.213-.303l.355-.465A2 2 0 0117 15h3a2 2 0 012 2v3a2 2 0 01-2 2A18 18 0 012 4a2 2 0 012-2h3a2 2 0 012 2v3a2 2 0 01-.8 1.6l-.468.351a1 1 0 00-.292 1.233 14 14 0 006.392 6.384" ] [], S.path [ SA.d "M14.396 4.171h7.171" ] [], S.path [ SA.d "M17.343 8.17h4.224" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" ] [], S.path [ SA.d "M14.396 4.171h7.171" ] [], S.path [ SA.d "M17.343 8.17h4.224" ] [] ]
 
 
 {-| phone-missed
@@ -11019,7 +11950,7 @@ piSquareIcon options =
 -}
 pianoIcon : List (S.Attribute msg) -> H.Html msg
 pianoIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 13v4" ] [], S.path [ SA.d "M14 13v4" ] [], S.path [ SA.d "M18 13v4" ] [], S.path [ SA.d "M2 13h20" ] [], S.path [ SA.d "M22 11.5A3.5 3.5 0 0018.5 8a3.52 3.52 0 01-3.173-2A7 7 0 002 9v10a2 2 0 002 2h16a2 2 0 002-2z" ] [], S.path [ SA.d "M6 13v4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 13v4" ] [], S.path [ SA.d "M14 13v4" ] [], S.path [ SA.d "M18 13v4" ] [], S.path [ SA.d "M2 13h20" ] [], S.path [ SA.d "M22 11.5A3.5 3.5 0 0 0 18.5 8a3.52 3.52 0 0 1-3.173-2A7 7 0 0 0 2 9v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z" ] [], S.path [ SA.d "M6 13v4" ] [] ]
 
 
 {-| pickaxe
@@ -11089,7 +12020,7 @@ pilcrowSquareIcon options =
 -}
 pillIcon : List (S.Attribute msg) -> H.Html msg
 pillIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z" ] [], S.path [ SA.d "m8.5 8.5 7 7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7" ] [], S.path [ SA.d "m8.5 8.5 7 7" ] [] ]
 
 
 {-| pill-bottle
@@ -11131,28 +12062,35 @@ pizzaIcon options =
 -}
 planeIcon : List (S.Attribute msg) -> H.Html msg
 planeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2" ] [] ]
 
 
 {-| plane-landing
 -}
 planeLandingIcon : List (S.Attribute msg) -> H.Html msg
 planeLandingIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 22h20" ] [], S.path [ SA.d "M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 22h20" ] [], S.path [ SA.d "M3.77 10.77 2 9l2-4.5 1.1.55c.55.28.9.84.9 1.45s.35 1.17.9 1.45L8 8.5l3-6 1.05.53a2 2 0 0 1 1.09 1.52l.72 5.4a2 2 0 0 0 1.09 1.52l4.4 2.2c.42.22.78.55 1.01.96l.6 1.03c.49.88-.06 1.98-1.06 2.1l-1.18.15c-.47.06-.95-.02-1.37-.24L4.29 11.15a2 2 0 0 1-.52-.38" ] [] ]
+
+
+{-| plane-off
+-}
+planeOffIcon : List (S.Attribute msg) -> H.Html msg
+planeOffIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.328 10.672 19.5 7.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5l-3.172 3.172" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M6.594 6.594 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2l-.394-1.794" ] [] ]
 
 
 {-| plane-takeoff
 -}
 planeTakeoffIcon : List (S.Attribute msg) -> H.Html msg
 planeTakeoffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 22h20" ] [], S.path [ SA.d "M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.41 2.41 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 22h20" ] [], S.path [ SA.d "M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.4 2.4 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z" ] [] ]
 
 
 {-| plant-pot
 -}
 plantPotIcon : List (S.Attribute msg) -> H.Html msg
 plantPotIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 8.536V6a4 4 0 014-4h1.5a.5.5 0 01.5.5V4a4 4 0 01-4 4 4 4 0 00-4 4 5 5 0 01-8-4 5 5 0 018 4c0 2 1 3 1 5" ] [], S.path [ SA.d "m18 17-1.085 3.58A2 2 0 0115 22H9.002a2 2 0 01-1.913-1.418L6 17" ] [], S.path [ SA.d "M5 17h14" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 8.536V6a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V4a4 4 0 0 1-4 4 4 4 0 0 0-4 4 5 5 0 0 1-8-4 5 5 0 0 1 8 4c0 2 1 3 1 5" ] [], S.path [ SA.d "m18 17-1.085 3.58A2 2 0 0 1 15 22H9.002a2 2 0 0 1-1.913-1.418L6 17" ] [], S.path [ SA.d "M5 17h14" ] [] ]
 
 
 {-| play
@@ -11187,21 +12125,21 @@ playSquareIcon options =
 -}
 playingCardIcon : List (S.Attribute msg) -> H.Html msg
 playingCardIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.832 8.445a1 1 0 00-1.589-.098l-2.075 3.098a1 1 0 000 1.11l2 3a1 1 0 001.664 0l2-3a1 1 0 000-1.11z" ] [], S.rect [ SA.x "5", SA.y "2", SA.width "14", SA.height "20", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.832 8.445a1 1 0 0 0-1.589-.098l-2.075 3.098a1 1 0 0 0 0 1.11l2 3a1 1 0 0 0 1.664 0l2-3a1 1 0 0 0 0-1.11z" ] [], S.rect [ SA.x "5", SA.y "2", SA.width "14", SA.height "20", SA.rx "2" ] [] ]
 
 
 {-| playing-cards
 -}
 playingCardsIcon : List (S.Attribute msg) -> H.Html msg
 playingCardsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.832 8.445a1 1 0 00-1.589-.098l-2.075 3.098a1 1 0 000 1.11l2 3a1 1 0 001.664 0l2-3a1 1 0 000-1.11z" ] [], S.path [ SA.d "m7.18 20.827-5-11a2 2 0 01.993-2.647L7 5.44" ] [], S.rect [ SA.x "7", SA.y "2", SA.width "14", SA.height "20", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.832 8.445a1 1 0 0 0-1.589-.098l-2.075 3.098a1 1 0 0 0 0 1.11l2 3a1 1 0 0 0 1.664 0l2-3a1 1 0 0 0 0-1.11z" ] [], S.path [ SA.d "m7.18 20.827-5-11a2 2 0 0 1 .993-2.647L7 5.44" ] [], S.rect [ SA.x "7", SA.y "2", SA.width "14", SA.height "20", SA.rx "2" ] [] ]
 
 
 {-| playing-cards-fan
 -}
 playingCardsFanIcon : List (S.Attribute msg) -> H.Html msg
 playingCardsFanIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.65 7.65a2 2 0 012.629-1.046l5.51 2.374a2 2 0 011.046 2.628l-3.957 9.184a2 2 0 01-2.628 1.046l-5.51-2.374a2 2 0 01-1.046-2.628z" ] [], S.path [ SA.d "M18 7.777V4a2 2 0 00-2-2h-6a2 2 0 00-2 2v10a2 2 0 001.137 1.805" ] [], S.path [ SA.d "m8 4.389-4.364.809a2 2 0 00-1.602 2.33l1.822 9.833a2 2 0 002.331 1.602l2.542-.47" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.65 7.65a2 2 0 0 1 2.629-1.046l5.51 2.374a2 2 0 0 1 1.046 2.628l-3.957 9.184a2 2 0 0 1-2.628 1.046l-5.51-2.374a2 2 0 0 1-1.046-2.628z" ] [], S.path [ SA.d "M18 7.777V4a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v10a2 2 0 0 0 1.137 1.805" ] [], S.path [ SA.d "m8 4.389-4.364.809a2 2 0 0 0-1.602 2.33l1.822 9.833a2 2 0 0 0 2.331 1.602l2.542-.47" ] [] ]
 
 
 {-| plug
@@ -11215,7 +12153,7 @@ plugIcon options =
 -}
 plug2Icon : List (S.Attribute msg) -> H.Html msg
 plug2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 2v6" ] [], S.path [ SA.d "M15 2v6" ] [], S.path [ SA.d "M12 17v5" ] [], S.path [ SA.d "M5 8h14" ] [], S.path [ SA.d "M6 11V8h12v3a6 6 0 1 1-12 0Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 2v6" ] [], S.path [ SA.d "M15 2v6" ] [], S.path [ SA.d "M12 17v5" ] [], S.path [ SA.d "M5 8h14" ] [], S.path [ SA.d "M6 11V8h12v3a6 6 0 1 1-12 0" ] [] ]
 
 
 {-| plug-zap
@@ -11264,7 +12202,7 @@ pocketKnifeIcon options =
 -}
 podcastIcon : List (S.Attribute msg) -> H.Html msg
 podcastIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v4" ] [], S.path [ SA.d "M18 11a6 6 0 00-3-5.197" ] [], S.path [ SA.d "M2 11a10 10 0 015-8.662" ] [], S.path [ SA.d "M22 11a10 10 0 00-5-8.662" ] [], S.path [ SA.d "M6 11a6 6 0 013-5.197" ] [], S.path [ SA.d "M9 21h6" ] [], S.rect [ SA.x "10", SA.y "9", SA.width "4", SA.height "8", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 17v4" ] [], S.path [ SA.d "M18 11a6 6 0 0 0-3-5.197" ] [], S.path [ SA.d "M2 11a10 10 0 0 1 5-8.662" ] [], S.path [ SA.d "M22 11a10 10 0 0 0-5-8.662" ] [], S.path [ SA.d "M6 11a6 6 0 0 1 3-5.197" ] [], S.path [ SA.d "M9 21h6" ] [], S.rect [ SA.x "10", SA.y "9", SA.width "4", SA.height "8", SA.rx "2" ] [] ]
 
 
 {-| podium
@@ -11278,7 +12216,7 @@ podiumIcon options =
 -}
 pointerIcon : List (S.Attribute msg) -> H.Html msg
 pointerIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 14a8 8 0 0 1-8 8" ] [], S.path [ SA.d "M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2" ] [], S.path [ SA.d "M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1" ] [], S.path [ SA.d "M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10" ] [], S.path [ SA.d "M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 14a8 8 0 0 1-8 8" ] [], S.path [ SA.d "M18 11v-1a2 2 0 0 0-2-2 2 2 0 0 0-2 2" ] [], S.path [ SA.d "M14 10V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1" ] [], S.path [ SA.d "M10 9.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v10" ] [], S.path [ SA.d "M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" ] [] ]
 
 
 {-| pointer-off
@@ -11306,7 +12244,7 @@ popsicleIcon options =
 -}
 poundSterlingIcon : List (S.Attribute msg) -> H.Html msg
 poundSterlingIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 18a2 2 0 01-2 2H5a3 3 0 003-3V8a4 4 0 018 0" ] [], S.path [ SA.d "M6 12h7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 18a2 2 0 0 1-2 2H5a3 3 0 0 0 3-3V8a4 4 0 0 1 8 0" ] [], S.path [ SA.d "M6 12h7" ] [] ]
 
 
 {-| power
@@ -11353,9 +12291,16 @@ printerIcon options =
 
 {-| printer-3d
 -}
+printer3DIcon : List (S.Attribute msg) -> H.Html msg
+printer3DIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v1" ] [], S.path [ SA.d "M12 8h8" ] [], S.path [ SA.d "M15 20v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M4 20h16" ] [], S.path [ SA.d "M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18" ] [], S.path [ SA.d "M4 8h4" ] [], S.path [ SA.d "M8.635 10.093A2 2 0 0 1 8 8.631V7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-.293.707l-1 1a1 1 0 0 1-1.414 0z" ] [] ]
+
+
+{-| printer-3d
+-}
 printer3dIcon : List (S.Attribute msg) -> H.Html msg
 printer3dIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v1" ] [], S.path [ SA.d "M12 8h8" ] [], S.path [ SA.d "M15 20v-3a1 1 0 00-1-1H9a1 1 0 00-1 1v3" ] [], S.path [ SA.d "M4 20h16" ] [], S.path [ SA.d "M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18" ] [], S.path [ SA.d "M4 8h4" ] [], S.path [ SA.d "M8.635 10.093A2 2 0 018 8.631V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.707l-1 1a1 1 0 01-1.414 0z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v1" ] [], S.path [ SA.d "M12 8h8" ] [], S.path [ SA.d "M15 20v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" ] [], S.path [ SA.d "M4 20h16" ] [], S.path [ SA.d "M4 22V4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v18" ] [], S.path [ SA.d "M4 8h4" ] [], S.path [ SA.d "M8.635 10.093A2 2 0 0 1 8 8.631V7a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v2a1 1 0 0 1-.293.707l-1 1a1 1 0 0 1-1.414 0z" ] [] ]
 
 
 {-| printer-check
@@ -11407,6 +12352,13 @@ qrCodeIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "5", SA.height "5", SA.x "3", SA.y "3", SA.rx "1" ] [], S.rect [ SA.width "5", SA.height "5", SA.x "16", SA.y "3", SA.rx "1" ] [], S.rect [ SA.width "5", SA.height "5", SA.x "3", SA.y "16", SA.rx "1" ] [], S.path [ SA.d "M21 16h-3a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M21 21v.01" ] [], S.path [ SA.d "M12 7v3a2 2 0 0 1-2 2H7" ] [], S.path [ SA.d "M3 12h.01" ] [], S.path [ SA.d "M12 3h.01" ] [], S.path [ SA.d "M12 16v.01" ] [], S.path [ SA.d "M16 12h1" ] [], S.path [ SA.d "M21 12v.01" ] [], S.path [ SA.d "M12 21v-1" ] [] ]
 
 
+{-| question-mark
+-}
+questionMarkIcon : List (S.Attribute msg) -> H.Html msg
+questionMarkIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 0 0-10 0" ] [], S.path [ SA.d "M12 20h.01" ] [] ]
+
+
 {-| quote
 -}
 quoteIcon : List (S.Attribute msg) -> H.Html msg
@@ -11425,14 +12377,14 @@ rabbitIcon options =
 -}
 radarIcon : List (S.Attribute msg) -> H.Html msg
 radarIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.07 4.93A10 10 0 0 0 6.99 3.34" ] [], S.path [ SA.d "M4 6h.01" ] [], S.path [ SA.d "M2.29 9.62A10 10 0 1 0 21.31 8.35" ] [], S.path [ SA.d "M16.24 7.76A6 6 0 1 0 8.23 16.67" ] [], S.path [ SA.d "M12 18h.01" ] [], S.path [ SA.d "M17.99 11.66A6 6 0 0 1 15.77 16.67" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "2" ] [], S.path [ SA.d "m13.41 10.59 5.66-5.66" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.07 4.93A10 10 0 0 0 6.99 3.34" ] [], S.path [ SA.d "M4 6h.01" ] [], S.path [ SA.d "M2.29 9.62a10 10 0 1 0 19.02-1.27" ] [], S.path [ SA.d "M16.24 7.76a6 6 0 1 0-8.01 8.91" ] [], S.path [ SA.d "M12 18h.01" ] [], S.path [ SA.d "M17.99 11.66a6 6 0 0 1-2.22 5.01" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "2" ] [], S.path [ SA.d "m13.41 10.59 5.66-5.66" ] [] ]
 
 
 {-| radiation
 -}
 radiationIcon : List (S.Attribute msg) -> H.Html msg
 radiationIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h.01" ] [], S.path [ SA.d "M14 15.4641a4 4 0 0 1-4 0L7.52786 19.74597 A 1 1 0 0 0 7.99303 21.16211 10 10 0 0 0 16.00697 21.16211 1 1 0 0 0 16.47214 19.74597z" ] [], S.path [ SA.d "M16 12a4 4 0 0 0-2-3.464l2.472-4.282a1 1 0 0 1 1.46-.305 10 10 0 0 1 4.006 6.94A1 1 0 0 1 21 12z" ] [], S.path [ SA.d "M8 12a4 4 0 0 1 2-3.464L7.528 4.254a1 1 0 0 0-1.46-.305 10 10 0 0 0-4.006 6.94A1 1 0 0 0 3 12z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h.01" ] [], S.path [ SA.d "M14 15.464a4 4 0 0 1-4 0l-2.472 4.282a1 1 0 0 0 .465 1.416 10 10 0 0 0 8.014 0 1 1 0 0 0 .465-1.416z" ] [], S.path [ SA.d "M16 12a4 4 0 0 0-2-3.464l2.472-4.282a1 1 0 0 1 1.46-.305 10 10 0 0 1 4.006 6.94A1 1 0 0 1 21 12z" ] [], S.path [ SA.d "M8 12a4 4 0 0 1 2-3.464L7.528 4.254a1 1 0 0 0-1.46-.305 10 10 0 0 0-4.006 6.94A1 1 0 0 0 3 12z" ] [] ]
 
 
 {-| radical
@@ -11593,21 +12545,49 @@ rectangleGogglesIcon options =
 -}
 rectangleHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 rectangleHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "20", SA.height "12", SA.x "2", SA.y "6", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.x "2", SA.y "5", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
+
+
+{-| rectangle-horizontal-play
+-}
+rectangleHorizontalPlayIcon : List (S.Attribute msg) -> H.Html msg
+rectangleHorizontalPlayIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.033 11.44a.65.65 0 0 1 0 1.12l-4.065 2.352a.65.65 0 0 1-.968-.56V9.648a.65.65 0 0 1 .967-.56z" ] [], S.rect [ SA.x "2", SA.y "5", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
+
+
+{-| rectangle-horizontal-plus
+-}
+rectangleHorizontalPlusIcon : List (S.Attribute msg) -> H.Html msg
+rectangleHorizontalPlusIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 9v6" ] [], S.path [ SA.d "M9 12h6" ] [], S.rect [ SA.x "2", SA.y "5", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
+
+
+{-| rectangle-horizontal-play
+-}
+rectangleLandscapePlayIcon : List (S.Attribute msg) -> H.Html msg
+rectangleLandscapePlayIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.033 11.44a.65.65 0 0 1 0 1.12l-4.065 2.352a.65.65 0 0 1-.968-.56V9.648a.65.65 0 0 1 .967-.56z" ] [], S.rect [ SA.x "2", SA.y "5", SA.width "20", SA.height "14", SA.rx "2" ] [] ]
 
 
 {-| rectangle-vertical
 -}
 rectangleVerticalIcon : List (S.Attribute msg) -> H.Html msg
 rectangleVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "12", SA.height "20", SA.x "6", SA.y "2", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "14", SA.height "20", SA.x "5", SA.y "2", SA.rx "2" ] [] ]
+
+
+{-| rectangle-vertical-arrow-down
+-}
+rectangleVerticalArrowDownIcon : List (S.Attribute msg) -> H.Html msg
+rectangleVerticalArrowDownIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "14", SA.height "20", SA.x "5", SA.y "2", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M12 15V9" ] [], S.path [ SA.d "m15 12-3 3-3-3" ] [] ]
 
 
 {-| recycle
 -}
 recycleIcon : List (S.Attribute msg) -> H.Html msg
 recycleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" ] [], S.path [ SA.d "M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12" ] [], S.path [ SA.d "m14 16-3 3 3 3" ] [], S.path [ SA.d "M8.293 13.596 7.196 9.5 3.1 10.598" ] [], S.path [ SA.d "m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843" ] [], S.path [ SA.d "m13.378 9.633 4.096 1.098 1.097-4.096" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.79 1.79 0 0 1-.004-1.784L7.196 9.5" ] [], S.path [ SA.d "M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.78 1.78 0 0 0 0-1.775l-1.226-2.12" ] [], S.path [ SA.d "m14 16-3 3 3 3" ] [], S.path [ SA.d "M8.293 13.596 7.196 9.5 3.1 10.598" ] [], S.path [ SA.d "m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.78 1.78 0 0 1 1.546.888l3.943 6.843" ] [], S.path [ SA.d "m13.378 9.633 4.096 1.098 1.097-4.096" ] [] ]
 
 
 {-| redo
@@ -11621,7 +12601,7 @@ redoIcon options =
 -}
 redo2Icon : List (S.Attribute msg) -> H.Html msg
 redo2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 14 5-5-5-5" ] [], S.path [ SA.d "M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 14 5-5-5-5" ] [], S.path [ SA.d "M20 9H9.5A5.5 5.5 0 0 0 4 14.5 5.5 5.5 0 0 0 9.5 20H13" ] [] ]
 
 
 {-| redo-dot
@@ -11656,21 +12636,21 @@ refreshCwIcon options =
 -}
 refreshCwOffIcon : List (S.Attribute msg) -> H.Html msg
 refreshCwOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 8L18.74 5.74A9.75 9.75 0 0 0 12 3C11 3 10.03 3.16 9.13 3.47" ] [], S.path [ SA.d "M8 16H3v5" ] [], S.path [ SA.d "M3 12C3 9.51 4 7.26 5.64 5.64" ] [], S.path [ SA.d "m3 16 2.26 2.26A9.75 9.75 0 0 0 12 21c2.49 0 4.74-1 6.36-2.64" ] [], S.path [ SA.d "M21 12c0 1-.16 1.97-.47 2.87" ] [], S.path [ SA.d "M21 3v5h-5" ] [], S.path [ SA.d "M22 22 2 2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m21 8-2.26-2.26A9.75 9.75 0 0 0 12 3c-1 0-1.97.16-2.87.47" ] [], S.path [ SA.d "M8 16H3v5" ] [], S.path [ SA.d "M3 12c0-2.49 1-4.74 2.64-6.36" ] [], S.path [ SA.d "m3 16 2.26 2.26A9.75 9.75 0 0 0 12 21c2.49 0 4.74-1 6.36-2.64" ] [], S.path [ SA.d "M21 12c0 1-.16 1.97-.47 2.87" ] [], S.path [ SA.d "M21 3v5h-5" ] [], S.path [ SA.d "M22 22 2 2" ] [] ]
 
 
 {-| refrigerator
 -}
 refrigeratorIcon : List (S.Attribute msg) -> H.Html msg
 refrigeratorIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6Z" ] [], S.path [ SA.d "M5 10h14" ] [], S.path [ SA.d "M15 7v6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" ] [], S.path [ SA.d "M5 10h14" ] [], S.path [ SA.d "M15 7v6" ] [] ]
 
 
 {-| regex
 -}
 regexIcon : List (S.Attribute msg) -> H.Html msg
 regexIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 3v10" ] [], S.path [ SA.d "m12.67 5.5 8.66 5" ] [], S.path [ SA.d "m12.67 10.5 8.66-5" ] [], S.path [ SA.d "M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 3v10" ] [], S.path [ SA.d "m12.67 5.5 8.66 5" ] [], S.path [ SA.d "m12.67 10.5 8.66-5" ] [], S.path [ SA.d "M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2z" ] [] ]
 
 
 {-| remove-formatting
@@ -11768,7 +12748,7 @@ robotArmIcon options =
 -}
 robotVacuumIcon : List (S.Attribute msg) -> H.Html msg
 robotVacuumIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 17h2" ] [], S.path [ SA.d "M12 12h.01" ] [], S.path [ SA.d "M17 12a5 5 0 00-10 0" ] [], S.path [ SA.d "M19 2v2.8" ] [], S.path [ SA.d "M2 5h2.8" ] [], S.path [ SA.d "M22 5h-2.8" ] [], S.path [ SA.d "M5 2v2.8" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 17h2" ] [], S.path [ SA.d "M12 12h.01" ] [], S.path [ SA.d "M17 12a5 5 0 0 0-10 0" ] [], S.path [ SA.d "M19 2v2.8" ] [], S.path [ SA.d "M2 5h2.8" ] [], S.path [ SA.d "M22 5h-2.8" ] [], S.path [ SA.d "M5 2v2.8" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| rocket
@@ -11803,14 +12783,14 @@ roseIcon options =
 -}
 rotate3DIcon : List (S.Attribute msg) -> H.Html msg
 rotate3DIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.194 13.707 3.814 1.86-1.86 3.814" ] [], S.path [ SA.d "M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" ] [], S.path [ SA.d "M21.79796 11 A 10 5 0 1 0 19 15.57071" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.194 13.707 3.814 1.86-1.86 3.814" ] [], S.path [ SA.d "M16.472 7.528A5 10 0 1 0 13 21.798" ] [], S.path [ SA.d "M21.798 11A10 5 0 1 0 19 15.57" ] [] ]
 
 
 {-| rotate-3d
 -}
 rotate3dIcon : List (S.Attribute msg) -> H.Html msg
 rotate3dIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.194 13.707 3.814 1.86-1.86 3.814" ] [], S.path [ SA.d "M16.47214 7.52786 A 5 10 0 1 0 13 21.79796" ] [], S.path [ SA.d "M21.79796 11 A 10 5 0 1 0 19 15.57071" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15.194 13.707 3.814 1.86-1.86 3.814" ] [], S.path [ SA.d "M16.472 7.528A5 10 0 1 0 13 21.798" ] [], S.path [ SA.d "M21.798 11A10 5 0 1 0 19 15.57" ] [] ]
 
 
 {-| rotate-ccw
@@ -11852,7 +12832,7 @@ rotateCwIcon options =
 -}
 rotateCwClockIcon : List (S.Attribute msg) -> H.Html msg
 rotateCwClockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 7v5l4 2" ] [], S.path [ SA.d "M16 8h5V3" ] [], S.path [ SA.d "m21 8-2.3-2.3A9.7 9.7 0 0012 3a9 9 0 109 9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 7v5l4 2" ] [], S.path [ SA.d "M16 8h5V3" ] [], S.path [ SA.d "m21 8-2.3-2.3A9.7 9.7 0 0 0 12 3a9 9 0 1 0 9 9" ] [] ]
 
 
 {-| rotate-cw-fading-clock
@@ -11873,7 +12853,14 @@ rotateCwSquareIcon options =
 -}
 routeIcon : List (S.Attribute msg) -> H.Html msg
 routeIcon options =
-    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "6", SA.cy "19", SA.r "3" ] [], S.path [ SA.d "M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" ] [], S.circle [ SA.cx "18", SA.cy "5", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H15" ] [], S.circle [ SA.cx "18", SA.cy "19", SA.r "3" ] [], S.circle [ SA.cx "6", SA.cy "5", SA.r "3" ] [] ]
+
+
+{-| route-arrow-right
+-}
+routeArrowRightIcon : List (S.Attribute msg) -> H.Html msg
+routeArrowRightIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m18 22 3-3-3-3" ] [], S.path [ SA.d "M9 5h8.5a1 1 0 0 1 0 7h-11a1 1 0 0 0 0 7H21" ] [], S.circle [ SA.cx "6", SA.cy "5", SA.r "3" ] [] ]
 
 
 {-| route-off
@@ -11904,6 +12891,20 @@ rows2Icon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M3 12h18" ] [] ]
 
 
+{-| rows-2-plus-bottom
+-}
+rows2PlusBottomIcon : List (S.Attribute msg) -> H.Html msg
+rows2PlusBottomIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-6" ] [], S.path [ SA.d "M18.464 21H19a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h.535" ] [], S.path [ SA.d "M21 12H3" ] [], S.path [ SA.d "M9 19h6" ] [] ]
+
+
+{-| rows-2-plus-top
+-}
+rows2PlusTopIcon : List (S.Attribute msg) -> H.Html msg
+rows2PlusTopIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v6" ] [], S.path [ SA.d "M18.464 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h.535" ] [], S.path [ SA.d "M21 12H3" ] [], S.path [ SA.d "M9 5h6" ] [] ]
+
+
 {-| rows-3
 -}
 rows3Icon : List (S.Attribute msg) -> H.Html msg
@@ -11929,7 +12930,7 @@ rssIcon options =
 -}
 rugbyBallIcon : List (S.Attribute msg) -> H.Html msg
 rugbyBallIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 10 4 4" ] [], S.path [ SA.d "m13 7 4 4" ] [], S.path [ SA.d "M15.34 2.138A15 15 0 002.138 15.34c-.357 2.94.004 4.919.805 5.717.798.8 2.778 1.162 5.718.805A15 15 0 0021.862 8.661c.357-2.94-.004-4.92-.805-5.718-.798-.8-2.778-1.162-5.717-.805" ] [], S.path [ SA.d "M17 7 7 17" ] [], S.path [ SA.d "m7 13 4 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.34 2.138A15 15 0 0 0 2.138 15.34c-.357 2.94.004 4.919.805 5.717.798.8 2.778 1.162 5.718.805A15 15 0 0 0 21.862 8.661c.357-2.94-.004-4.92-.805-5.718-.798-.8-2.778-1.162-5.717-.805" ] [], S.path [ SA.d "m10 10 4 4" ] [], S.path [ SA.d "m13 7 4 4" ] [], S.path [ SA.d "M17 7 7 17" ] [], S.path [ SA.d "m7 13 4 4" ] [] ]
 
 
 {-| ruler
@@ -11950,7 +12951,7 @@ rulerDimensionLineIcon options =
 -}
 russianRubleIcon : List (S.Attribute msg) -> H.Html msg
 russianRubleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 16h6" ] [], S.path [ SA.d "M7 20V5a1 1 0 011-1h6a4 4 0 010 8H4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 16h6" ] [], S.path [ SA.d "M7 20V5a1 1 0 0 1 1-1h6a4 4 0 0 1 0 8H4" ] [] ]
 
 
 {-| sailboat
@@ -11964,7 +12965,7 @@ sailboatIcon options =
 -}
 saladIcon : List (S.Attribute msg) -> H.Html msg
 saladIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.496 12a2.5 2.5 0 00.399-2.214A2 2 0 0020.32 6.5 2 2 0 0019 3a2 2 0 00-1.5.68 2 2 0 00-3.287.424 2.5 2.5 0 00-3.189 2.06A3 3 0 0012 12l4-4" ] [], S.path [ SA.d "M4 12a1 1 0 00-.99 1.133A9 9 0 0012 21a9 9 0 008.99-7.867A1 1 0 0020 12z" ] [], S.path [ SA.d "M7 21h10" ] [], S.path [ SA.d "M9.85 6.907A3.5 3.5 0 005.05 12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.496 12a2.5 2.5 0 0 0 .399-2.214A2 2 0 0 0 20.32 6.5 2 2 0 0 0 19 3a2 2 0 0 0-1.5.68 2 2 0 0 0-3.287.424 2.5 2.5 0 0 0-3.189 2.06A3 3 0 0 0 12 12l4-4" ] [], S.path [ SA.d "M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z" ] [], S.path [ SA.d "M7 21h10" ] [], S.path [ SA.d "M9.85 6.907A3.5 3.5 0 0 0 5.05 12" ] [] ]
 
 
 {-| sandwich
@@ -11985,14 +12986,14 @@ satelliteIcon options =
 -}
 satelliteDishIcon : List (S.Attribute msg) -> H.Html msg
 satelliteDishIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 12a6 6 0 00-6-6" ] [], S.path [ SA.d "M2.824 10.459a8 8 0 0010.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183" ] [], S.path [ SA.d "M22 12A10 10 0 0012 2" ] [], S.path [ SA.d "m9 15 4-4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 12a6 6 0 0 0-6-6" ] [], S.path [ SA.d "M2.824 10.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183" ] [], S.path [ SA.d "M22 12A10 10 0 0 0 12 2" ] [], S.path [ SA.d "m9 15 4-4" ] [] ]
 
 
 {-| saudi-riyal
 -}
 saudiRiyalIcon : List (S.Attribute msg) -> H.Html msg
 saudiRiyalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2.977v13.19a2 2 0 01-1.23 1.846L4 19.999" ] [], S.path [ SA.d "M14 4v9.523a1 1 0 001.371.928L19 13" ] [], S.path [ SA.d "m19 18-5 2" ] [], S.path [ SA.d "M19 8 4 14" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2.977v13.19a2 2 0 0 1-1.23 1.846L4 19.999" ] [], S.path [ SA.d "M14 4v9.523a1 1 0 0 0 1.371.928L19 13" ] [], S.path [ SA.d "m19 18-5 2" ] [], S.path [ SA.d "M19 8 4 14" ] [] ]
 
 
 {-| save
@@ -12027,7 +13028,7 @@ saveOffIcon options =
 -}
 savePenIcon : List (S.Attribute msg) -> H.Html msg
 savePenIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.33 13H8a1 1 0 00-1 1v7" ] [], S.path [ SA.d "M14.363 17.634a2 2 0 00-.506.854l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.854-.506l4.013-4.009a1 1 0 10-3.004-3.004z" ] [], S.path [ SA.d "M7 3v4a1 1 0 001 1h7" ] [], S.path [ SA.d "M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h10.2a2 2 0 011.4.6l3.8 3.8a2 2 0 01.6 1.4v.3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.33 13H8a1 1 0 0 0-1 1v7" ] [], S.path [ SA.d "M14.363 17.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 1 0-3.004-3.004z" ] [], S.path [ SA.d "M7 3v4a1 1 0 0 0 1 1h7" ] [], S.path [ SA.d "M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10.2a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4v.3" ] [] ]
 
 
 {-| save-plus
@@ -12083,7 +13084,7 @@ scanBarcodeIcon options =
 -}
 scanBoxIcon : List (S.Attribute msg) -> H.Html msg
 scanBoxIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12v5.5" ] [], S.path [ SA.d "M17 3h2a2 2 0 012 2v2" ] [], S.path [ SA.d "M21 17v2a2 2 0 01-2 2h-2" ] [], S.path [ SA.d "M3 7V5a2 2 0 012-2h2" ] [], S.path [ SA.d "M7 21H5a2 2 0 01-2-2v-2" ] [], S.path [ SA.d "M7.264 9.252 12 12l4.737-2.748" ] [], S.path [ SA.d "M7.995 8.514A2 2 0 007 10.244v3.516a2 2 0 00.996 1.73l3 1.74a2 2 0 002.008 0l3-1.74A2 2 0 0017 13.76v-3.517a2 2 0 00-.995-1.73l-3-1.742a2 2 0 00-1.892-.064z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12v5.5" ] [], S.path [ SA.d "M17 3h2a2 2 0 0 1 2 2v2" ] [], S.path [ SA.d "M21 17v2a2 2 0 0 1-2 2h-2" ] [], S.path [ SA.d "M3 7V5a2 2 0 0 1 2-2h2" ] [], S.path [ SA.d "M7 21H5a2 2 0 0 1-2-2v-2" ] [], S.path [ SA.d "M7.264 9.252 12 12l4.737-2.748" ] [], S.path [ SA.d "M7.995 8.514A2 2 0 0 0 7 10.244v3.516a2 2 0 0 0 .996 1.73l3 1.74a2 2 0 0 0 2.008 0l3-1.74A2 2 0 0 0 17 13.76v-3.517a2 2 0 0 0-.995-1.73l-3-1.742a2 2 0 0 0-1.892-.064z" ] [] ]
 
 
 {-| scan-eye
@@ -12188,7 +13189,7 @@ scissorsSquareIcon options =
 -}
 scissorsSquareDashedBottomIcon : List (S.Attribute msg) -> H.Html msg
 scissorsSquareDashedBottomIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21h1" ] [], S.path [ SA.d "m17 17-2.18-2.18" ] [], S.path [ SA.d "M5 21a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9.56 14.44 17 7" ] [], S.path [ SA.d "M9.56 9.56 12 12" ] [], S.circle [ SA.cx "8.5", SA.cy "15.5", SA.r "1.5" ] [], S.circle [ SA.cx "8.5", SA.cy "8.5", SA.r "1.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21h1" ] [], S.path [ SA.d "m17 17-2.18-2.18" ] [], S.path [ SA.d "M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9.56 14.44 17 7" ] [], S.path [ SA.d "M9.56 9.56 12 12" ] [], S.circle [ SA.cx "8.5", SA.cy "15.5", SA.r "1.5" ] [], S.circle [ SA.cx "8.5", SA.cy "8.5", SA.r "1.5" ] [] ]
 
 
 {-| scooter
@@ -12202,7 +13203,7 @@ scooterIcon options =
 -}
 scratchBlocksIcon : List (S.Attribute msg) -> H.Html msg
 scratchBlocksIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 5a2 2 0 012 2v11a2 2 0 01-2 2h-5.586a1 1 0 00-.707.293l-1.414 1.414a1 1 0 01-.707.293H8.414a1 1 0 01-.707-.293l-1.414-1.414A1 1 0 005.586 20H5a2 2 0 01-2-2V5.286c0-.394.11-.785.36-1.09a6 6 0 019.168-.133C12.996 4.6 13.637 5 14.35 5z" ] [], S.path [ SA.d "M21 12h-7.586a1 1 0 00-.707.293l-1.414 1.414a1 1 0 01-.707.293H8.414a1 1 0 01-.707-.293l-1.414-1.414A1 1 0 005.586 12H3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19 5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-5.586a1 1 0 0 0-.707.293l-1.414 1.414a1 1 0 0 1-.707.293H8.414a1 1 0 0 1-.707-.293l-1.414-1.414A1 1 0 0 0 5.586 20H5a2 2 0 0 1-2-2V5.286c0-.394.11-.785.36-1.09a6 6 0 0 1 9.168-.133C12.996 4.6 13.637 5 14.35 5z" ] [], S.path [ SA.d "M21 12h-7.586a1 1 0 0 0-.707.293l-1.414 1.414a1 1 0 0 1-.707.293H8.414a1 1 0 0 1-.707-.293l-1.414-1.414A1 1 0 0 0 5.586 12H3" ] [] ]
 
 
 {-| screen-share
@@ -12223,7 +13224,14 @@ screenShareOffIcon options =
 -}
 screwIcon : List (S.Attribute msg) -> H.Html msg
 screwIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 9v10" ] [], S.path [ SA.d "M14 13v2" ] [], S.path [ SA.d "M16.5 10.5 5.706 21.294A2.4 2.4 0 014.002 22H2.5a.5.5 0 01-.5-.5v-1.502a2.4 2.4 0 01.706-1.704L13.5 7.5" ] [], S.path [ SA.d "M20.819 11.575a6 6 0 00.969-5.162.6.6 0 00-.981-.219l-.455.454a1.2 1.2 0 01-1.704 0l-1.296-1.296a1.2 1.2 0 010-1.704l.454-.453a.595.595 0 00-.219-.98 6 6 0 00-5.162.967 2 2 0 00-.222 3.019l5.596 5.597a2 2 0 003.02-.222" ] [], S.path [ SA.d "M6 13v8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 9v10" ] [], S.path [ SA.d "M14 13v2" ] [], S.path [ SA.d "M16.5 10.5 5.706 21.294A2.4 2.4 0 0 1 4.002 22H2.5a.5.5 0 0 1-.5-.5v-1.502a2.4 2.4 0 0 1 .706-1.704L13.5 7.5" ] [], S.path [ SA.d "M20.819 11.575a6 6 0 0 0 .969-5.162.6.6 0 0 0-.981-.219l-.455.454a1.2 1.2 0 0 1-1.704 0l-1.296-1.296a1.2 1.2 0 0 1 0-1.704l.454-.453a.595.595 0 0 0-.219-.98 6 6 0 0 0-5.162.967 2 2 0 0 0-.222 3.019l5.596 5.597a2 2 0 0 0 3.02-.222" ] [], S.path [ SA.d "M6 13v8" ] [] ]
+
+
+{-| screwdriver
+-}
+screwdriverIcon : List (S.Attribute msg) -> H.Html msg
+screwdriverIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 7h2.75a1 1 0 0 0 .874-.515l1.25-2.253a1 1 0 0 0-.168-1.194l-.75-.747a1 1 0 0 0-1.041-.233l-2.4 1.318A1 1 0 0 0 17 4.25zl-5 5" ] [], S.path [ SA.d "M9.648 11.351a1.2 1.2 0 0 1 1.703 0l1.295 1.297a1.2 1.2 0 0 1 0 1.704l-.312.312c-.264.264-.605.43-.94.595a2.5 2.5 0 0 0-1.135 1.136c-.166.335-.332.677-.597.94L5.623 21.38a2.1 2.1 0 0 1-3.462-2.312 2.1 2.1 0 0 1 .46-.688l4.04-4.042c.264-.265.607-.432.943-.597a2.5 2.5 0 0 0 1.136-1.137c.166-.337.333-.68.598-.945z" ] [] ]
 
 
 {-| scroll
@@ -12282,6 +13290,13 @@ searchSlashIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m13.5 8.5-5 5" ] [], S.circle [ SA.cx "11", SA.cy "11", SA.r "8" ] [], S.path [ SA.d "m21 21-4.3-4.3" ] [] ]
 
 
+{-| search-sparkles
+-}
+searchSparklesIcon : List (S.Attribute msg) -> H.Html msg
+searchSparklesIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 3h2" ] [], S.path [ SA.d "M15 2v2" ] [], S.path [ SA.d "M18.419 14A8 8 0 1 1 10 3.062" ] [], S.path [ SA.d "M19 6v4" ] [], S.path [ SA.d "m21 21-4.34-4.34" ] [], S.path [ SA.d "M21 8h-4" ] [] ]
+
+
 {-| search-x
 -}
 searchXIcon : List (S.Attribute msg) -> H.Html msg
@@ -12300,21 +13315,21 @@ sectionIcon options =
 -}
 sendIcon : List (S.Attribute msg) -> H.Html msg
 sendIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" ] [], S.path [ SA.d "m21.854 2.147-10.94 10.939" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" ] [], S.path [ SA.d "M20.7 3.3 9.34 14.66" ] [] ]
 
 
 {-| send-horizontal
 -}
 sendHorizonalIcon : List (S.Attribute msg) -> H.Html msg
 sendHorizonalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z" ] [], S.path [ SA.d "M6 12h16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12H6" ] [], S.path [ SA.d "M3.1 5.43a1 1 0 0 1 1.28-1.35l17 7a1 1 0 0 1 0 1.84l-17 7a1 1 0 0 1-1.28-1.35l2.5-5.28a3 3 0 0 0 0-2.58z" ] [] ]
 
 
 {-| send-horizontal
 -}
 sendHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 sendHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z" ] [], S.path [ SA.d "M6 12h16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 12H6" ] [], S.path [ SA.d "M3.1 5.43a1 1 0 0 1 1.28-1.35l17 7a1 1 0 0 1 0 1.84l-17 7a1 1 0 0 1-1.28-1.35l2.5-5.28a3 3 0 0 0 0-2.58z" ] [] ]
 
 
 {-| send-to-back
@@ -12370,7 +13385,7 @@ serverNasIcon options =
 -}
 serverOffIcon : List (S.Attribute msg) -> H.Html msg
 serverOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-5" ] [], S.path [ SA.d "M10 10 2.5 2.5C2 2 2 2.5 2 5v3a2 2 0 0 0 2 2h6z" ] [], S.path [ SA.d "M22 17v-1a2 2 0 0 0-2-2h-1" ] [], S.path [ SA.d "M4 14a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16.5l1-.5.5.5-8-8H4z" ] [], S.path [ SA.d "M6 18h.01" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M7 2h13a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-5" ] [], S.path [ SA.d "M10 10 2.5 2.5C2 2 2 2.5 2 5v3a2 2 0 0 0 2 2z" ] [], S.path [ SA.d "M22 17v-1a2 2 0 0 0-2-2h-1" ] [], S.path [ SA.d "M4 14a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16.5l1-.5.5.5-8-8z" ] [], S.path [ SA.d "M6 18h.01" ] [], S.path [ SA.d "m2 2 20 20" ] [] ]
 
 
 {-| server-plus
@@ -12450,6 +13465,13 @@ shieldAlertIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" ] [], S.path [ SA.d "M12 8v4" ] [], S.path [ SA.d "M12 16h.01" ] [] ]
 
 
+{-| shield-arrow-right-enter
+-}
+shieldArrowRightEnterIcon : List (S.Attribute msg) -> H.Html msg
+shieldArrowRightEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M4 12h8" ] [], S.path [ SA.d "M4 8V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01c-3.231-1.116-6.06-2.868-7.17-5.927" ] [], S.path [ SA.d "m9 15 3-3-3-3" ] [] ]
+
+
 {-| shield-ban
 -}
 shieldBanIcon : List (S.Attribute msg) -> H.Html msg
@@ -12510,21 +13532,21 @@ shieldHalfIcon options =
 -}
 shieldHouseIcon : List (S.Attribute msg) -> H.Html msg
 shieldHouseIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 22a1 1 0 01-1-1v-4a1 1 0 01.445-.832l3-2a1 1 0 011.11 0l3 2A1 1 0 0122 17v4a1 1 0 01-1 1z" ] [], S.path [ SA.d "M18 22v-3" ] [], S.path [ SA.d "M20 10.418V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 4.602 2.67 7.1 6.037 8.603" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 22a1 1 0 0 1-1-1v-4a1 1 0 0 1 .445-.832l3-2a1 1 0 0 1 1.11 0l3 2A1 1 0 0 1 22 17v4a1 1 0 0 1-1 1z" ] [], S.path [ SA.d "M18 22v-3" ] [], S.path [ SA.d "M20 10.418V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 4.602 2.67 7.1 6.037 8.603" ] [] ]
 
 
 {-| shield-keyhole
 -}
 shieldKeyholeIcon : List (S.Attribute msg) -> H.Html msg
 shieldKeyholeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v3" ] [], S.path [ SA.d "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 01-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 011-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 011.52 0C14.51 3.81 17 5 19 5a1 1 0 011 1z" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v3" ] [], S.path [ SA.d "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "2" ] [] ]
 
 
 {-| shield-lock
 -}
 shieldLockIcon : List (S.Attribute msg) -> H.Html msg
 shieldLockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 9.807V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 3.88 2.107 6.254 5 7.796" ] [], S.path [ SA.d "M19 17v-2a2 2 0 00-4 0v2" ] [], S.rect [ SA.x "13", SA.y "17", SA.width "8", SA.height "5", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 9.807V6a1 1 0 0 0-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 0 0-1.52 0C9.5 3.8 7 5 5 5a1 1 0 0 0-1 1v7c0 3.88 2.107 6.254 5 7.796" ] [], S.path [ SA.d "M19 17v-2a2 2 0 0 0-4 0v2" ] [], S.rect [ SA.x "13", SA.y "17", SA.width "8", SA.height "5", SA.rx "1" ] [] ]
 
 
 {-| shield-minus
@@ -12538,7 +13560,7 @@ shieldMinusIcon options =
 -}
 shieldOffIcon : List (S.Attribute msg) -> H.Html msg
 shieldOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71" ] [], S.path [ SA.d "M9.309 3.652A12.252 12.252 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a9.784 9.784 0 0 1-.08 1.264" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71" ] [], S.path [ SA.d "M9.309 3.652A12.3 12.3 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a10 10 0 0 1-.08 1.264" ] [] ]
 
 
 {-| shield-plus
@@ -12552,14 +13574,14 @@ shieldPlusIcon options =
 -}
 shieldQuestionIcon : List (S.Attribute msg) -> H.Html msg
 shieldQuestionIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" ] [], S.path [ SA.d "M9.1 9a3 3 0 0 1 5.82 1c0 2-3 3-3 3" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| shield-question-mark
 -}
 shieldQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
 shieldQuestionMarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" ] [], S.path [ SA.d "M9.1 9a3 3 0 0 1 5.82 1c0 2-3 3-3 3" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" ] [], S.path [ SA.d "M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" ] [], S.path [ SA.d "M12 17h.01" ] [] ]
 
 
 {-| shield-user
@@ -12580,14 +13602,14 @@ shieldXIcon options =
 -}
 shipIcon : List (S.Attribute msg) -> H.Html msg
 shipIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 9.189V13" ] [], S.path [ SA.d "M19 12V6a2 2 0 00-2-2H7a2 2 0 00-2 2v6" ] [], S.path [ SA.d "M19.38 19A11.6 11.6 0 0021 13l-8.188-3.639a2 2 0 00-1.624 0L3 13.001a11.6 11.6 0 002.81 7.76" ] [], S.path [ SA.d "M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 9.189V13" ] [], S.path [ SA.d "M19 12V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" ] [], S.path [ SA.d "M19.38 19A11.6 11.6 0 0 0 21 13l-8.188-3.639a2 2 0 0 0-1.624 0L3 13.001a11.6 11.6 0 0 0 2.81 7.76" ] [], S.path [ SA.d "M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [] ]
 
 
 {-| ship-cargo
 -}
 shipCargoIcon : List (S.Attribute msg) -> H.Html msg
 shipCargoIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 15v-3" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M16.5 12V9a1 1 0 011-1h1a1 1 0 001-1V5a1 1 0 00-1-1h-13a1 1 0 00-1 1v2a1 1 0 001 1h1a1 1 0 011 1v3" ] [], S.path [ SA.d "M19.38 19c1.076-1.815 1.636-4.89 1.628-6.008a1 1 0 00-1-.992H3.984a1 1 0 00-1 .984c-.03 1.86.97 5.621 2.826 7.776" ] [], S.path [ SA.d "M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 15v-3" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M16.5 12V9a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-13a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h1a1 1 0 0 1 1 1v3" ] [], S.path [ SA.d "M19.38 19c1.076-1.815 1.636-4.89 1.628-6.008a1 1 0 0 0-1-.992H3.984a1 1 0 0 0-1 .984c-.03 1.86.97 5.621 2.826 7.776" ] [], S.path [ SA.d "M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [] ]
 
 
 {-| ship-wheel
@@ -12601,7 +13623,7 @@ shipWheelIcon options =
 -}
 shirtIcon : List (S.Attribute msg) -> H.Html msg
 shirtIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" ] [] ]
 
 
 {-| shopping-bag
@@ -12629,14 +13651,14 @@ shoppingCartIcon options =
 -}
 shoppingCartMinusIcon : List (S.Attribute msg) -> H.Html msg
 shoppingCartMinusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "m2.05 2.05 1.099-.028a1 1 0 011.008.815l2.69 14.347A1 1 0 007.83 18H18" ] [], S.path [ SA.d "M4.564 5H12" ] [], S.path [ SA.d "M6.25 14h12.712a2 2 0 001.991-1.57l.514-3.113" ] [], S.circle [ SA.cx "18", SA.cy "20", SA.r "2" ] [], S.circle [ SA.cx "8", SA.cy "20", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" ] [], S.path [ SA.d "M4.564 5H12" ] [], S.path [ SA.d "M6.25 14h12.712a2 2 0 0 0 1.991-1.57l.514-3.113" ] [], S.circle [ SA.cx "18", SA.cy "20", SA.r "2" ] [], S.circle [ SA.cx "8", SA.cy "20", SA.r "2" ] [] ]
 
 
 {-| shopping-cart-plus
 -}
 shoppingCartPlusIcon : List (S.Attribute msg) -> H.Html msg
 shoppingCartPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "m2.05 2.05 1.099-.028a1 1 0 011.008.815l2.69 14.347A1 1 0 007.83 18H18" ] [], S.path [ SA.d "M4.564 5H12" ] [], S.path [ SA.d "M6.25 14h12.712a2 2 0 001.991-1.57l.172-1.041" ] [], S.circle [ SA.cx "18", SA.cy "20", SA.r "2" ] [], S.circle [ SA.cx "8", SA.cy "20", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" ] [], S.path [ SA.d "M4.564 5H12" ] [], S.path [ SA.d "M6.25 14h12.712a2 2 0 0 0 1.991-1.57l.172-1.041" ] [], S.circle [ SA.cx "18", SA.cy "20", SA.r "2" ] [], S.circle [ SA.cx "8", SA.cy "20", SA.r "2" ] [] ]
 
 
 {-| shovel
@@ -12664,14 +13686,14 @@ shredderIcon options =
 -}
 shrimpIcon : List (S.Attribute msg) -> H.Html msg
 shrimpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2a3.28 3.28 0 003.227 1.798l6.17-.561A1 1 0 1119.614 8H8.5a6.44 6.44 0 00-5.63 9.75A6.5 6.5 0 008.5 21c1.38 0 2-.5 2.5-1" ] [], S.path [ SA.d "M10 8a8.5 8.5 0 000 8" ] [], S.path [ SA.d "M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 010-5H12a7 7 0 007-7V8" ] [], S.path [ SA.d "M13 12h.01" ] [], S.path [ SA.d "M8 16c-2 0-4.5-4-4-6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2a3.28 3.28 0 0 0 3.227 1.798l6.17-.561A1 1 0 1 1 19.614 8H8.5a6.44 6.44 0 0 0-5.63 9.75A6.5 6.5 0 0 0 8.5 21c1.38 0 2-.5 2.5-1" ] [], S.path [ SA.d "M10 8a8.5 8.5 0 0 0 0 8" ] [], S.path [ SA.d "M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 0 1 0-5H12a7 7 0 0 0 7-7V8" ] [], S.path [ SA.d "M13 12h.01" ] [], S.path [ SA.d "M8 16c-2 0-4.5-4-4-6" ] [] ]
 
 
 {-| shrimp-off
 -}
 shrimpOffIcon : List (S.Attribute msg) -> H.Html msg
 shrimpOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2a3.28 3.28 0 003.227 1.798l6.17-.561A1 1 0 1119.614 8H13.5" ] [], S.path [ SA.d "M11 20c-.5.5-1.12 1-2.5 1a1 1 0 010-5H12a7 7 0 003.283-.817" ] [], S.path [ SA.d "M11 22c-.5-.5-1.12-1-2.5-1a6.5 6.5 0 01-5.63-3.25 6.44 6.44 0 015.236-9.744" ] [], S.path [ SA.d "M18.04 12.54A7 7 0 0019 9V8" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M8 16c-2 0-4.5-4-4-6" ] [], S.path [ SA.d "M9.43 9.33A8.5 8.5 0 0010 16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2a3.28 3.28 0 0 0 3.227 1.798l6.17-.561A1 1 0 1 1 19.614 8H13.5" ] [], S.path [ SA.d "M11 20c-.5.5-1.12 1-2.5 1a1 1 0 0 1 0-5H12a7 7 0 0 0 3.283-.817" ] [], S.path [ SA.d "M11 22c-.5-.5-1.12-1-2.5-1a6.5 6.5 0 0 1-5.63-3.25 6.44 6.44 0 0 1 5.236-9.744" ] [], S.path [ SA.d "M18.04 12.54A7 7 0 0 0 19 9V8" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M8 16c-2 0-4.5-4-4-6" ] [], S.path [ SA.d "M9.43 9.33A8.5 8.5 0 0 0 10 16" ] [] ]
 
 
 {-| shrink
@@ -12693,6 +13715,13 @@ shrubIcon options =
 shuffleIcon : List (S.Attribute msg) -> H.Html msg
 shuffleIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m18 14 4 4-4 4" ] [], S.path [ SA.d "m18 2 4 4-4 4" ] [], S.path [ SA.d "M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22" ] [], S.path [ SA.d "M2 6h1.972a4 4 0 0 1 3.6 2.2" ] [], S.path [ SA.d "M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45" ] [] ]
+
+
+{-| shuttlecock
+-}
+shuttlecockIcon : List (S.Attribute msg) -> H.Html msg
+shuttlecockIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12 18-6-6-2.796 2.796a1 1 0 0 0 6 6z" ] [], S.path [ SA.d "m19 10 2.316.772a1 1 0 0 1 .684.949v2.535a1 1 0 0 1-.713.958L12 18" ] [], S.path [ SA.d "m3.204 14.796 6 6" ] [], S.path [ SA.d "m6 12 2.786-9.287A1 1 0 0 1 9.744 2h2.535a1 1 0 0 1 .949.684L14 5" ] [], S.path [ SA.d "m8 14 6-9h4a1 1 0 0 1 1 1v4l-9 6" ] [] ]
 
 
 {-| panel-left
@@ -12727,7 +13756,7 @@ sigmaIcon options =
 -}
 sigmaSquareIcon : List (S.Attribute msg) -> H.Html msg
 sigmaSquareIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M16 8.9V7H8l4 5-4 5h8v-1.9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [], S.path [ SA.d "M15 9a1 1 0 0 0-.999-1H9.499a.5.5 0 0 0-.416.777l1.774 2.67a1 1 0 0 1 0 1.107l-1.774 2.67a.5.5 0 0 0 .416.776h4.602a.9.9 0 0 0 .9-.9" ] [] ]
 
 
 {-| signal
@@ -12825,7 +13854,7 @@ skipForwardIcon options =
 -}
 skullIcon : List (S.Attribute msg) -> H.Html msg
 skullIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12.5 17-.5-1-.5 1h1z" ] [], S.path [ SA.d "M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z" ] [], S.circle [ SA.cx "15", SA.cy "12", SA.r "1" ] [], S.circle [ SA.cx "9", SA.cy "12", SA.r "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12.5 17-.5-1-.5 1z" ] [], S.path [ SA.d "M15 22a1 1 0 0 0 1-1v-1a2 2 0 0 0 1.56-3.25 8 8 0 1 0-11.12 0A2 2 0 0 0 8 20v1a1 1 0 0 0 1 1z" ] [], S.circle [ SA.cx "15", SA.cy "12", SA.r "1" ] [], S.circle [ SA.cx "9", SA.cy "12", SA.r "1" ] [] ]
 
 
 {-| slash
@@ -12874,49 +13903,49 @@ slidersVerticalIcon options =
 -}
 smartphoneIcon : List (S.Attribute msg) -> H.Html msg
 smartphoneIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "14", SA.height "20", SA.x "5", SA.y "2", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M12 18h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.x "6", SA.y "2", SA.width "12", SA.height "20", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M12 18h.01" ] [] ]
 
 
 {-| smartphone-charging
 -}
 smartphoneChargingIcon : List (S.Attribute msg) -> H.Html msg
 smartphoneChargingIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "14", SA.height "20", SA.x "5", SA.y "2", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M12.667 8 10 12h4l-2.667 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.667 8 10 12h4l-2.667 4" ] [], S.rect [ SA.x "6", SA.y "2", SA.width "12", SA.height "20", SA.rx "2", SA.ry "2" ] [] ]
 
 
 {-| smartphone-nfc
 -}
 smartphoneNfcIcon : List (S.Attribute msg) -> H.Html msg
 smartphoneNfcIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "7", SA.height "12", SA.x "2", SA.y "6", SA.rx "1" ] [], S.path [ SA.d "M13 8.32a7.43 7.43 0 0 1 0 7.36" ] [], S.path [ SA.d "M16.46 6.21a11.76 11.76 0 0 1 0 11.58" ] [], S.path [ SA.d "M19.91 4.1a15.91 15.91 0 0 1 .01 15.8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "7", SA.height "12", SA.x "2", SA.y "6", SA.rx "2" ] [], S.path [ SA.d "M13 8.32a7.43 7.43 0 0 1 0 7.36" ] [], S.path [ SA.d "M16.46 6.21a11.76 11.76 0 0 1 0 11.58" ] [], S.path [ SA.d "M19.91 4.1a15.91 15.91 0 0 1 .01 15.8" ] [] ]
 
 
 {-| smartphone-user-round
 -}
 smartphoneUserRoundIcon : List (S.Attribute msg) -> H.Html msg
 smartphoneUserRoundIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 22H6a2 2 0 01-2-2V4a2 2 0 012-2h10a2 2 0 012 2v4" ] [], S.path [ SA.d "M11 18h.01" ] [], S.path [ SA.d "M22 22a4 4 0 00-8 0" ] [], S.circle [ SA.cx "18", SA.cy "15", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 18h.01" ] [], S.path [ SA.d "M21 22a4 4 0 0 0-8 0" ] [], S.path [ SA.d "M9 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4" ] [], S.circle [ SA.cx "17", SA.cy "15", SA.r "3" ] [] ]
 
 
 {-| face-slightly-smiling
 -}
 smileIcon : List (S.Attribute msg) -> H.Html msg
 smileIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16.472 15a6 6 0 01-8.943 0" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16.472 15a6 6 0 0 1-8.943 0" ] [], S.path [ SA.d "M9 10V9" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [] ]
 
 
 {-| face-slightly-smiling-plus
 -}
 smilePlusIcon : List (S.Attribute msg) -> H.Html msg
 smilePlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.267 2.08a10 10 0 108.653 8.653" ] [], S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "M16.472 15a6 6 0 01-8.943 0" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "M9 10V9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.267 2.08a10 10 0 1 0 8.653 8.653" ] [], S.path [ SA.d "M15 10V9" ] [], S.path [ SA.d "M16 5h6" ] [], S.path [ SA.d "M16.472 15a6 6 0 0 1-8.943 0" ] [], S.path [ SA.d "M19 2v6" ] [], S.path [ SA.d "M9 10V9" ] [] ]
 
 
 {-| snail
 -}
 snailIcon : List (S.Attribute msg) -> H.Html msg
 snailIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0" ] [], S.circle [ SA.cx "10", SA.cy "13", SA.r "8" ] [], S.path [ SA.d "M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6" ] [], S.path [ SA.d "M18 3 19.1 5.2" ] [], S.path [ SA.d "M22 3 20.9 5.2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 13a6 6 0 1 0 12 0 4 4 0 1 0-8 0 2 2 0 0 0 4 0" ] [], S.circle [ SA.cx "10", SA.cy "13", SA.r "8" ] [], S.path [ SA.d "M2 21h12c4.4 0 8-3.6 8-8V7a2 2 0 1 0-4 0v6" ] [], S.path [ SA.d "m18 3 1.1 2.2" ] [], S.path [ SA.d "m22 3-1.1 2.2" ] [] ]
 
 
 {-| snowflake
@@ -12965,7 +13994,7 @@ sortDescIcon options =
 -}
 soupIcon : List (S.Attribute msg) -> H.Html msg
 soupIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.248 3c.273.1.808.53.747 1.36-.05.83-.938 1.2-.989 2.02-.06.78.333 1.24.727 1.62" ] [], S.path [ SA.d "M16.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.725 1.62" ] [], S.path [ SA.d "M19.5 12 22 6" ] [], S.path [ SA.d "M4 12a1 1 0 00-.99 1.133A9 9 0 0012 21a9 9 0 008.99-7.867A1 1 0 0020 12z" ] [], S.path [ SA.d "M6.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.735 1.62" ] [], S.path [ SA.d "M7 21h10" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.248 3c.273.1.808.53.747 1.36-.05.83-.938 1.2-.989 2.02-.06.78.333 1.24.727 1.62" ] [], S.path [ SA.d "M16.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.725 1.62" ] [], S.path [ SA.d "M19.5 12 22 6" ] [], S.path [ SA.d "M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z" ] [], S.path [ SA.d "M6.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.735 1.62" ] [], S.path [ SA.d "M7 21h10" ] [] ]
 
 
 {-| space
@@ -13007,7 +14036,7 @@ speakerIcon options =
 -}
 speechIcon : List (S.Attribute msg) -> H.Html msg
 speechIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20" ] [], S.path [ SA.d "M19.8 17.8a7.5 7.5 0 0 0 .003-10.603" ] [], S.path [ SA.d "M17 15a3.5 3.5 0 0 0-.025-4.975" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.8 5.8 0 0 1 .029 2.758L2 20" ] [], S.path [ SA.d "M19.8 17.8a7.5 7.5 0 0 0 .003-10.603" ] [], S.path [ SA.d "M17 15a3.5 3.5 0 0 0-.025-4.975" ] [] ]
 
 
 {-| spell-check
@@ -13045,18 +14074,18 @@ splitIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 3h5v5" ] [], S.path [ SA.d "M8 3H3v5" ] [], S.path [ SA.d "M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" ] [], S.path [ SA.d "m15 9 6-6" ] [] ]
 
 
-{-| square-split-horizontal
+{-| square-axis-vertical
 -}
 splitSquareHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 splitSquareHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" ] [] ]
 
 
-{-| square-split-vertical
+{-| square-axis-horizontal
 -}
 splitSquareVerticalIcon : List (S.Attribute msg) -> H.Html msg
 splitSquareVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12h20" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M22 12H2" ] [] ]
 
 
 {-| spool
@@ -13084,7 +14113,7 @@ spotlightIcon options =
 -}
 sprayCanIcon : List (S.Attribute msg) -> H.Html msg
 sprayCanIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 3h.01" ] [], S.path [ SA.d "M7 5h.01" ] [], S.path [ SA.d "M11 7h.01" ] [], S.path [ SA.d "M3 7h.01" ] [], S.path [ SA.d "M7 9h.01" ] [], S.path [ SA.d "M3 11h.01" ] [], S.rect [ SA.width "4", SA.height "4", SA.x "15", SA.y "5" ] [], S.path [ SA.d "m19 9 2 2v10c0 .6-.4 1-1 1h-6c-.6 0-1-.4-1-1V11l2-2" ] [], S.path [ SA.d "m13 14 8-2" ] [], S.path [ SA.d "m13 19 8-2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12 19 8-3" ] [], S.path [ SA.d "M14 6h-2" ] [], S.path [ SA.d "M18 8.172V5a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.172" ] [], S.path [ SA.d "m20 11-8 3" ] [], S.path [ SA.d "M20 20a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-9a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3z" ] [], S.path [ SA.d "M4 10h.01" ] [], S.path [ SA.d "M4 2h.01" ] [], S.path [ SA.d "M4 6h.01" ] [], S.path [ SA.d "M8 4h.01" ] [], S.path [ SA.d "M8 8h.01" ] [] ]
 
 
 {-| sprout
@@ -13115,11 +14144,39 @@ squareArrowDownIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M12 8v8" ] [], S.path [ SA.d "m8 12 4 4 4-4" ] [] ]
 
 
+{-| square-arrow-down-enter
+-}
+squareArrowDownEnterIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowDownEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v10" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3" ] [], S.path [ SA.d "m8 9 4 4 4-4" ] [] ]
+
+
+{-| square-arrow-down-exit
+-}
+squareArrowDownExitIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowDownExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 11v10" ] [], S.path [ SA.d "M17.67 21H19a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h1.33" ] [], S.path [ SA.d "m8 17 4 4 4-4" ] [] ]
+
+
 {-| square-arrow-down-left
 -}
 squareArrowDownLeftIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowDownLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 15H9l6-6" ] [], S.path [ SA.d "M9 15V9" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+
+
+{-| square-arrow-down-left-enter
+-}
+squareArrowDownLeftEnterIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowDownLeftEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 7v6h6" ] [], S.path [ SA.d "m20 4-9 9" ] [], S.path [ SA.d "M21 8.67V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10.33" ] [] ]
+
+
+{-| square-arrow-down-left-exit
+-}
+squareArrowDownLeftExitIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowDownLeftExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 21h6a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6" ] [], S.path [ SA.d "m3 21 9-9" ] [], S.path [ SA.d "M9 21H3v-6" ] [] ]
 
 
 {-| square-arrow-down-right
@@ -13129,6 +14186,20 @@ squareArrowDownRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 15 9 9" ] [], S.path [ SA.d "M9 15h6V9" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
+{-| square-arrow-down-right-enter
+-}
+squareArrowDownRightEnterIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowDownRightEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 7v6H7" ] [], S.path [ SA.d "m4 4 9 9" ] [], S.path [ SA.d "M8.67 3H19a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8.67" ] [] ]
+
+
+{-| square-arrow-down-right-exit
+-}
+squareArrowDownRightExitIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowDownRightExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 11V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6" ] [], S.path [ SA.d "m21 21-9-9" ] [], S.path [ SA.d "M21 15v6h-6" ] [] ]
+
+
 {-| square-arrow-left
 -}
 squareArrowLeftIcon : List (S.Attribute msg) -> H.Html msg
@@ -13136,28 +14207,42 @@ squareArrowLeftIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "m12 8-4 4 4 4" ] [], S.path [ SA.d "M16 12H8" ] [] ]
 
 
-{-| square-arrow-out-down-left
+{-| square-arrow-left-enter
+-}
+squareArrowLeftEnterIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowLeftEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 8-4 4 4 4" ] [], S.path [ SA.d "M21 12H11" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3" ] [] ]
+
+
+{-| square-arrow-left-exit
+-}
+squareArrowLeftExitIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowLeftExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 12H3" ] [], S.path [ SA.d "M3 17.67V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v1.33" ] [], S.path [ SA.d "m7 8-4 4 4 4" ] [] ]
+
+
+{-| square-arrow-down-left-exit
 -}
 squareArrowOutDownLeftIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowOutDownLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 21h6a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6" ] [], S.path [ SA.d "m3 21 9-9" ] [], S.path [ SA.d "M9 21H3v-6" ] [] ]
 
 
-{-| square-arrow-out-down-right
+{-| square-arrow-down-right-exit
 -}
 squareArrowOutDownRightIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowOutDownRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 11V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6" ] [], S.path [ SA.d "m21 21-9-9" ] [], S.path [ SA.d "M21 15v6h-6" ] [] ]
 
 
-{-| square-arrow-out-up-left
+{-| square-arrow-up-left-exit
 -}
 squareArrowOutUpLeftIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowOutUpLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6" ] [], S.path [ SA.d "m3 3 9 9" ] [], S.path [ SA.d "M3 9V3h6" ] [] ]
 
 
-{-| square-arrow-out-up-right
+{-| square-arrow-up-right-exit
 -}
 squareArrowOutUpRightIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowOutUpRightIcon options =
@@ -13175,14 +14260,14 @@ squareArrowRightIcon options =
 -}
 squareArrowRightEnterIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowRightEnterIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 16 4-4-4-4" ] [], S.path [ SA.d "M3 12h11" ] [], S.path [ SA.d "M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 12h10" ] [], S.path [ SA.d "M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "m9 16 4-4-4-4" ] [] ]
 
 
 {-| square-arrow-right-exit
 -}
 squareArrowRightExitIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowRightExitIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12h11" ] [], S.path [ SA.d "m17 16 4-4-4-4" ] [], S.path [ SA.d "M21 6.344V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1.344" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 12h10" ] [], S.path [ SA.d "m17 16 4-4-4-4" ] [], S.path [ SA.d "M21 6.33V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-1.33" ] [] ]
 
 
 {-| square-arrow-up
@@ -13192,11 +14277,39 @@ squareArrowUpIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "m16 12-4-4-4 4" ] [], S.path [ SA.d "M12 16V8" ] [] ]
 
 
+{-| square-arrow-up-enter
+-}
+squareArrowUpEnterIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowUpEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 21V11" ] [], S.path [ SA.d "m16 15-4-4-4 4" ] [], S.path [ SA.d "M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [] ]
+
+
+{-| square-arrow-up-exit
+-}
+squareArrowUpExitIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowUpExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13V3" ] [], S.path [ SA.d "m16 7-4-4-4 4" ] [], S.path [ SA.d "M6.33 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1.33" ] [] ]
+
+
 {-| square-arrow-up-left
 -}
 squareArrowUpLeftIcon : List (S.Attribute msg) -> H.Html msg
 squareArrowUpLeftIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 15 9 9" ] [], S.path [ SA.d "M9 15V9h6" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+
+
+{-| square-arrow-up-left-enter
+-}
+squareArrowUpLeftEnterIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowUpLeftEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.33 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10.33" ] [], S.path [ SA.d "M17 11h-6v6" ] [], S.path [ SA.d "m20 20-9-9" ] [] ]
+
+
+{-| square-arrow-up-left-exit
+-}
+squareArrowUpLeftExitIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowUpLeftExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6" ] [], S.path [ SA.d "m3 3 9 9" ] [], S.path [ SA.d "M3 9V3h6" ] [] ]
 
 
 {-| square-arrow-up-right
@@ -13206,6 +14319,20 @@ squareArrowUpRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 15V9H9" ] [], S.path [ SA.d "m9 15 6-6" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
+{-| square-arrow-up-right-enter
+-}
+squareArrowUpRightEnterIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowUpRightEnterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13 17v-6H7" ] [], S.path [ SA.d "M3 15.33V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8.67" ] [], S.path [ SA.d "m4 20 9-9" ] [] ]
+
+
+{-| square-arrow-up-right-exit
+-}
+squareArrowUpRightExitIcon : List (S.Attribute msg) -> H.Html msg
+squareArrowUpRightExitIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6" ] [], S.path [ SA.d "m21 3-9 9" ] [], S.path [ SA.d "M15 3h6v6" ] [] ]
+
+
 {-| square-asterisk
 -}
 squareAsteriskIcon : List (S.Attribute msg) -> H.Html msg
@@ -13213,32 +14340,60 @@ squareAsteriskIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M12 8v8" ] [], S.path [ SA.d "m8.5 14 7-4" ] [], S.path [ SA.d "m8.5 10 7 4" ] [] ]
 
 
+{-| square-axis-dashed-horizontal
+-}
+squareAxisDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+squareAxisDashedHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [] ]
+
+
+{-| square-axis-dashed-vertical
+-}
+squareAxisDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
+squareAxisDashedVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" ] [] ]
+
+
+{-| square-axis-horizontal
+-}
+squareAxisHorizontalIcon : List (S.Attribute msg) -> H.Html msg
+squareAxisHorizontalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M22 12H2" ] [] ]
+
+
+{-| square-axis-vertical
+-}
+squareAxisVerticalIcon : List (S.Attribute msg) -> H.Html msg
+squareAxisVerticalIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" ] [] ]
+
+
 {-| square-bookmark
 -}
 squareBookmarkIcon : List (S.Attribute msg) -> H.Html msg
 squareBookmarkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 3v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 3v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834a.25.25 0 0 0 .406-.195V3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-bottom-dashed-scissors
 -}
 squareBottomDashedScissorsIcon : List (S.Attribute msg) -> H.Html msg
 squareBottomDashedScissorsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21h1" ] [], S.path [ SA.d "m17 17-2.18-2.18" ] [], S.path [ SA.d "M5 21a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9.56 14.44 17 7" ] [], S.path [ SA.d "M9.56 9.56 12 12" ] [], S.circle [ SA.cx "8.5", SA.cy "15.5", SA.r "1.5" ] [], S.circle [ SA.cx "8.5", SA.cy "8.5", SA.r "1.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21h1" ] [], S.path [ SA.d "m17 17-2.18-2.18" ] [], S.path [ SA.d "M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9.56 14.44 17 7" ] [], S.path [ SA.d "M9.56 9.56 12 12" ] [], S.circle [ SA.cx "8.5", SA.cy "15.5", SA.r "1.5" ] [], S.circle [ SA.cx "8.5", SA.cy "8.5", SA.r "1.5" ] [] ]
 
 
-{-| square-centerline-dashed-horizontal
+{-| square-axis-dashed-vertical
 -}
 squareCenterlineDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 squareCenterlineDashedHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h3" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M12 2v2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" ] [] ]
 
 
-{-| square-centerline-dashed-vertical
+{-| square-axis-dashed-horizontal
 -}
 squareCenterlineDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
 squareCenterlineDashedVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [] ]
 
 
 {-| square-chart-gantt
@@ -13294,28 +14449,28 @@ squareChevronUpIcon options =
 -}
 squareChevronsDownIcon : List (S.Attribute msg) -> H.Html msg
 squareChevronsDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 14L12 17L15 14" ] [], S.path [ SA.d "M9 8L12 11L15 8" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m9 14 3 3 3-3" ] [], S.path [ SA.d "m9 8 3 3 3-3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-chevrons-left
 -}
 squareChevronsLeftIcon : List (S.Attribute msg) -> H.Html msg
 squareChevronsLeftIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 9L7 12L10 15" ] [], S.path [ SA.d "M16 9L13 12L16 15" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m10 9-3 3 3 3" ] [], S.path [ SA.d "m16 9-3 3 3 3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-chevrons-right
 -}
 squareChevronsRightIcon : List (S.Attribute msg) -> H.Html msg
 squareChevronsRightIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 15L17 12L14 9" ] [], S.path [ SA.d "M8 15L11 12L8 9" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14 15 3-3-3-3" ] [], S.path [ SA.d "m8 15 3-3-3-3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-chevrons-up
 -}
 squareChevronsUpIcon : List (S.Attribute msg) -> H.Html msg
 squareChevronsUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 10L12 7L9 10" ] [], S.path [ SA.d "M15 16L12 13L9 16" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m15 10-3-3-3 3" ] [], S.path [ SA.d "m15 16-3-3-3 3" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-code
@@ -13371,7 +14526,7 @@ squareDashedPlusIcon options =
 -}
 squareDashedSearchIcon : List (S.Attribute msg) -> H.Html msg
 squareDashedSearchIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 3h1" ] [], S.path [ SA.d "M19 3a2 2 0 012 2" ] [], S.path [ SA.d "m21 21-1.875-1.875" ] [], S.path [ SA.d "M21 9v1" ] [], S.path [ SA.d "M3 14v1" ] [], S.path [ SA.d "M3 9v1" ] [], S.path [ SA.d "M5 21a2 2 0 01-2-2" ] [], S.path [ SA.d "M5 3a2 2 0 00-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9 3h1" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 3h1" ] [], S.path [ SA.d "M19 3a2 2 0 0 1 2 2" ] [], S.path [ SA.d "m21 21-1.875-1.875" ] [], S.path [ SA.d "M21 9v1" ] [], S.path [ SA.d "M3 14v1" ] [], S.path [ SA.d "M3 9v1" ] [], S.path [ SA.d "M5 21a2 2 0 0 1-2-2" ] [], S.path [ SA.d "M5 3a2 2 0 0 0-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9 3h1" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "3" ] [] ]
 
 
 {-| square-dashed-text
@@ -13392,14 +14547,14 @@ squareDashedTopSolidIcon options =
 -}
 squareDashedXIcon : List (S.Attribute msg) -> H.Html msg
 squareDashedXIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21h1" ] [], S.path [ SA.d "M14 3h1" ] [], S.path [ SA.d "M19 3a2 2 0 012 2" ] [], S.path [ SA.d "M21 14v1" ] [], S.path [ SA.d "M21 19a2 2 0 01-2 2" ] [], S.path [ SA.d "M21 9v1" ] [], S.path [ SA.d "M3 14v1" ] [], S.path [ SA.d "M3 9v1" ] [], S.path [ SA.d "M5 21a2 2 0 01-2-2" ] [], S.path [ SA.d "M5 3a2 2 0 00-2 2" ] [], S.path [ SA.d "m9 15 6-6" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9 3h1" ] [], S.path [ SA.d "m9 9 6 6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21h1" ] [], S.path [ SA.d "M14 3h1" ] [], S.path [ SA.d "M19 3a2 2 0 0 1 2 2" ] [], S.path [ SA.d "M21 14v1" ] [], S.path [ SA.d "M21 19a2 2 0 0 1-2 2" ] [], S.path [ SA.d "M21 9v1" ] [], S.path [ SA.d "M3 14v1" ] [], S.path [ SA.d "M3 9v1" ] [], S.path [ SA.d "M5 21a2 2 0 0 1-2-2" ] [], S.path [ SA.d "M5 3a2 2 0 0 0-2 2" ] [], S.path [ SA.d "m9 15 6-6" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9 3h1" ] [], S.path [ SA.d "m9 9 6 6" ] [] ]
 
 
 {-| square-dashed-x-corner
 -}
 squareDashedXCornerIcon : List (S.Attribute msg) -> H.Html msg
 squareDashedXCornerIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 3h1" ] [], S.path [ SA.d "m16 16 5 5" ] [], S.path [ SA.d "M19 3a2 2 0 012 2" ] [], S.path [ SA.d "m21 16-5 5" ] [], S.path [ SA.d "M21 9v1" ] [], S.path [ SA.d "M3 14v1" ] [], S.path [ SA.d "M3 9v1" ] [], S.path [ SA.d "M5 21a2 2 0 01-2-2" ] [], S.path [ SA.d "M5 3a2 2 0 00-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9 3h1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 3h1" ] [], S.path [ SA.d "m16 16 5 5" ] [], S.path [ SA.d "M19 3a2 2 0 0 1 2 2" ] [], S.path [ SA.d "m21 16-5 5" ] [], S.path [ SA.d "M21 9v1" ] [], S.path [ SA.d "M3 14v1" ] [], S.path [ SA.d "M3 9v1" ] [], S.path [ SA.d "M5 21a2 2 0 0 1-2-2" ] [], S.path [ SA.d "M5 3a2 2 0 0 0-2 2" ] [], S.path [ SA.d "M9 21h1" ] [], S.path [ SA.d "M9 3h1" ] [] ]
 
 
 {-| square-dimensions
@@ -13462,7 +14617,7 @@ squareKanbanIcon options =
 -}
 squareKanbanPlusIcon : List (S.Attribute msg) -> H.Html msg
 squareKanbanPlusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 7v4" ] [], S.path [ SA.d "M12.354 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v7.354" ] [], S.path [ SA.d "M15 18h6" ] [], S.path [ SA.d "M16 7v4.536" ] [], S.path [ SA.d "M18 21v-6" ] [], S.path [ SA.d "M8 7v7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 7v4" ] [], S.path [ SA.d "M12.354 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.354" ] [], S.path [ SA.d "M15 18h6" ] [], S.path [ SA.d "M16 7v4.536" ] [], S.path [ SA.d "M18 21v-6" ] [], S.path [ SA.d "M8 7v7" ] [] ]
 
 
 {-| square-letter-a
@@ -13476,7 +14631,7 @@ squareLetterAIcon options =
 -}
 squareLetterBIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterBIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 12h4.846a2.24 2.24 0 011.523.586 2 2 0 01.001 2.828 2.24 2.24 0 01-1.524.586H9.5a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5H13a2 2 0 010 4" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 12h4.846a2.24 2.24 0 0 1 1.523.586 2 2 0 0 1 .001 2.828 2.24 2.24 0 0 1-1.524.586H9.5a.5.5 0 0 1-.5-.5v-7a.5.5 0 0 1 .5-.5H13a2 2 0 0 1 0 4" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-letter-c
@@ -13490,7 +14645,7 @@ squareLetterCIcon options =
 -}
 squareLetterDIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterDIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8a4 4 0 010 8H9.412A.41.41 0 019 15.588V8.412A.41.41 0 019.412 8z" ] [], S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 8a4 4 0 0 1 0 8H9.412A.41.41 0 0 1 9 15.588V8.412A.41.41 0 0 1 9.412 8z" ] [], S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [] ]
 
 
 {-| square-letter-e
@@ -13511,7 +14666,7 @@ squareLetterFIcon options =
 -}
 squareLetterGIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterGIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 12H15v2.268a.88.88 0 01-.263.65A4 4 0 1112 8h2.5" ] [], S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.5 12H15v2.268a.88.88 0 0 1-.263.65A4 4 0 1 1 12 8h2.5" ] [], S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [] ]
 
 
 {-| square-letter-h
@@ -13532,7 +14687,7 @@ squareLetterIIcon options =
 -}
 squareLetterJIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterJIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 8v5.5a1 1 0 01-5 0V13" ] [], S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 8v5.5a1 1 0 0 1-5 0V13" ] [], S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [] ]
 
 
 {-| square-letter-k
@@ -13560,7 +14715,7 @@ squareLetterMIcon options =
 -}
 squareLetterNIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterNIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 16V8.576a.496.496 0 01.937-.243l4.126 7.43A.496.496 0 0015 15.52V8" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 16V8.576a.496.496 0 0 1 .937-.243l4.126 7.43A.496.496 0 0 0 15 15.52V8" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-letter-o
@@ -13581,7 +14736,7 @@ squareLetterPIcon options =
 -}
 squareLetterPOffIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterPOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" ] [], S.path [ SA.d "M15.343 21H5a2 2 0 01-2-2V8.657" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 015 3h14a2 2 0 012 2v14a2 2 0 01-.586 1.414" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" ] [], S.path [ SA.d "M15.343 21H5a2 2 0 0 1-2-2V8.657" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 0 1 5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-.586 1.414" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
 
 
 {-| square-letter-q
@@ -13602,7 +14757,7 @@ squareLetterRIcon options =
 -}
 squareLetterSIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterSIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.5 8H11a2 2 0 100 4h2a2 2 0 110 4H9" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.5 8H11a2 2 0 1 0 0 4h2a2 2 0 1 1 0 4H9" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-letter-t
@@ -13630,7 +14785,7 @@ squareLetterVIcon options =
 -}
 squareLetterWIcon : List (S.Attribute msg) -> H.Html msg
 squareLetterWIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 8-1.591 7.598a.497.497 0 01-.97.038l-.96-3.276a.5.5 0 00-.959 0l-.96 3.276a.496.496 0 01-.969-.038L8 8" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 8-1.591 7.598a.497.497 0 0 1-.97.038l-.96-3.276a.5.5 0 0 0-.959 0l-.96 3.276a.496.496 0 0 1-.969-.038L8 8" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| square-letter-x
@@ -13659,6 +14814,13 @@ squareLetterZIcon options =
 squareLibraryIcon : List (S.Attribute msg) -> H.Html msg
 squareLibraryIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M7 7v10" ] [], S.path [ SA.d "M11 7v10" ] [], S.path [ SA.d "m15 7 2 10" ] [] ]
+
+
+{-| square-list
+-}
+squareListIcon : List (S.Attribute msg) -> H.Html msg
+squareListIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [], S.path [ SA.d "M12 12h4" ] [], S.path [ SA.d "M12 16h4" ] [], S.path [ SA.d "M12 8h4" ] [], S.path [ SA.d "M8 12h.01" ] [], S.path [ SA.d "M8 16h.01" ] [], S.path [ SA.d "M8 8h.01" ] [] ]
 
 
 {-| square-letter-m
@@ -13693,7 +14855,7 @@ squareMousePointerIcon options =
 -}
 squareOffIcon : List (S.Attribute msg) -> H.Html msg
 squareOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20.4 20.4a2 2 0 01-1.4.6H5a2 2 0 01-2-2V5a2 2 0 01.59-1.41" ] [], S.path [ SA.d "M21 15.3V5a2 2 0 00-2-2H8.7" ] [], S.path [ SA.d "M22 22 2 2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20.4 20.4a2 2 0 0 1-1.4.6H5a2 2 0 0 1-2-2V5a2 2 0 0 1 .59-1.41" ] [], S.path [ SA.d "M21 15.3V5a2 2 0 0 0-2-2H8.7" ] [], S.path [ SA.d "M22 22 2 2" ] [] ]
 
 
 {-| square-padding
@@ -13756,7 +14918,7 @@ squareParkingIcon options =
 -}
 squareParkingOffIcon : List (S.Attribute msg) -> H.Html msg
 squareParkingOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 000-4H9.5a.5.5 0 00-.5.5V9" ] [], S.path [ SA.d "M15.343 21H5a2 2 0 01-2-2V8.657" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 015 3h14a2 2 0 012 2v14a2 2 0 01-.586 1.414" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12h1a2 2 0 0 0 0-4H9.5a.5.5 0 0 0-.5.5V9" ] [], S.path [ SA.d "M15.343 21H5a2 2 0 0 1-2-2V8.657" ] [], S.path [ SA.d "M22 22 2 2" ] [], S.path [ SA.d "M3.586 3.586A2 2 0 0 1 5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-.586 1.414" ] [], S.path [ SA.d "M9 14.657V16" ] [] ]
 
 
 {-| square-pause
@@ -13808,6 +14970,13 @@ squarePlusIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M8 12h8" ] [], S.path [ SA.d "M12 8v8" ] [] ]
 
 
+{-| square-plus-corner
+-}
+squarePlusCornerIcon : List (S.Attribute msg) -> H.Html msg
+squarePlusCornerIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.354 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7.354" ] [], S.path [ SA.d "M15 18h6" ] [], S.path [ SA.d "M18 15v6" ] [] ]
+
+
 {-| square-power
 -}
 squarePowerIcon : List (S.Attribute msg) -> H.Html msg
@@ -13840,7 +15009,7 @@ squareScissorsIcon options =
 -}
 squareSigmaIcon : List (S.Attribute msg) -> H.Html msg
 squareSigmaIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M16 8.9V7H8l4 5-4 5h8v-1.9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [], S.path [ SA.d "M15 9a1 1 0 0 0-.999-1H9.499a.5.5 0 0 0-.416.777l1.774 2.67a1 1 0 0 1 0 1.107l-1.774 2.67a.5.5 0 0 0 .416.776h4.602a.9.9 0 0 0 .9-.9" ] [] ]
 
 
 {-| square-slash
@@ -13854,21 +15023,21 @@ squareSlashIcon options =
 -}
 squareSparklesIcon : List (S.Attribute msg) -> H.Html msg
 squareSparklesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 15H7" ] [], S.path [ SA.d "M15.41 2.49a.6.6 0 011.18 0l.63 3.334a1.2 1.2 0 00.956.955l3.334.631a.6.6 0 010 1.18l-3.334.63a1.2 1.2 0 00-.955.956l-.631 3.334a.6.6 0 01-1.18 0l-.63-3.334a1.2 1.2 0 00-.956-.955L10.49 8.59a.6.6 0 010-1.18l3.334-.63a1.2 1.2 0 00.955-.956z" ] [], S.path [ SA.d "M21 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h6" ] [], S.path [ SA.d "M9 13v4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 15H7" ] [], S.path [ SA.d "M15.41 2.49a.6.6 0 0 1 1.18 0l.63 3.334a1.2 1.2 0 0 0 .956.955l3.334.631a.6.6 0 0 1 0 1.18l-3.334.63a1.2 1.2 0 0 0-.955.956l-.631 3.334a.6.6 0 0 1-1.18 0l-.63-3.334a1.2 1.2 0 0 0-.956-.955L10.49 8.59a.6.6 0 0 1 0-1.18l3.334-.63a1.2 1.2 0 0 0 .955-.956z" ] [], S.path [ SA.d "M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6" ] [], S.path [ SA.d "M9 13v4" ] [] ]
 
 
-{-| square-split-horizontal
+{-| square-axis-vertical
 -}
 squareSplitHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 squareSplitHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v20" ] [], S.path [ SA.d "M16 3h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-3" ] [], S.path [ SA.d "M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3" ] [] ]
 
 
-{-| square-split-vertical
+{-| square-axis-horizontal
 -}
 squareSplitVerticalIcon : List (S.Attribute msg) -> H.Html msg
 squareSplitVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 12h20" ] [], S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M3 8V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 16v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3" ] [], S.path [ SA.d "M21 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v3" ] [], S.path [ SA.d "M22 12H2" ] [] ]
 
 
 {-| square-square
@@ -13913,6 +15082,69 @@ squareTextIcon options =
     S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M7 8h8" ] [], S.path [ SA.d "M7 12h10" ] [], S.path [ SA.d "M7 16h6" ] [] ]
 
 
+{-| square-text-align-bottom-center
+-}
+squareTextAlignBottomCenterIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignBottomCenterIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M8 13h8" ] [], S.path [ SA.d "M10 17h4" ] [] ]
+
+
+{-| square-text-align-bottom-left
+-}
+squareTextAlignBottomLeftIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignBottomLeftIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M7 13h8" ] [], S.path [ SA.d "M7 17h3" ] [] ]
+
+
+{-| square-text-align-bottom-right
+-}
+squareTextAlignBottomRightIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignBottomRightIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M9 13h8" ] [], S.path [ SA.d "M13 17h4" ] [] ]
+
+
+{-| square-text-align-middle-center
+-}
+squareTextAlignMiddleCenterIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignMiddleCenterIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M8 10h8" ] [], S.path [ SA.d "M10 14h4" ] [] ]
+
+
+{-| square-text-align-middle-left
+-}
+squareTextAlignMiddleLeftIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignMiddleLeftIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M7 10h8" ] [], S.path [ SA.d "M7 14h3" ] [] ]
+
+
+{-| square-text-align-middle-right
+-}
+squareTextAlignMiddleRightIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignMiddleRightIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M9 10h8" ] [], S.path [ SA.d "M13 14h4" ] [] ]
+
+
+{-| square-text-align-top-center
+-}
+squareTextAlignTopCenterIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignTopCenterIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M8 7h8" ] [], S.path [ SA.d "M10 11h4" ] [] ]
+
+
+{-| square-text-align-top-left
+-}
+squareTextAlignTopLeftIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignTopLeftIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M7 7h8" ] [], S.path [ SA.d "M7 11h3" ] [] ]
+
+
+{-| square-text-align-top-right
+-}
+squareTextAlignTopRightIcon : List (S.Attribute msg) -> H.Html msg
+squareTextAlignTopRightIcon options =
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "18", SA.x "3", SA.y "3", SA.rx "2" ] [], S.path [ SA.d "M9 7h8" ] [], S.path [ SA.d "M13 11h4" ] [] ]
+
+
 {-| square-user
 -}
 squareUserIcon : List (S.Attribute msg) -> H.Html msg
@@ -13938,7 +15170,7 @@ squareXIcon options =
 -}
 squaresExcludeIcon : List (S.Attribute msg) -> H.Html msg
 squaresExcludeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2h0" ] [], S.path [ SA.d "M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 12v2a2 2 0 0 1-2 2H9a1 1 0 0 0-1 1v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2" ] [], S.path [ SA.d "M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 1-1 1h-5a2 2 0 0 0-2 2v2" ] [] ]
 
 
 {-| squares-intersect
@@ -13983,6 +15215,20 @@ squirrelIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.236 22a3 3 0 0 0-2.2-5" ] [], S.path [ SA.d "M16 20a3 3 0 0 1 3-3h1a2 2 0 0 0 2-2v-2a4 4 0 0 0-4-4V4" ] [], S.path [ SA.d "M18 13h.01" ] [], S.path [ SA.d "M18 6a4 4 0 0 0-4 4 7 7 0 0 0-7 7c0-5 4-5 4-10.5a4.5 4.5 0 1 0-9 0 2.5 2.5 0 0 0 5 0C7 10 3 11 3 17c0 2.8 2.2 5 5 5h10" ] [] ]
 
 
+{-| stairs-arrow-down-left
+-}
+stairsArrowDownLeftIcon : List (S.Attribute msg) -> H.Html msg
+stairsArrowDownLeftIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 21h4a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1V7a1 1 0 0 1 1-1h4" ] [], S.path [ SA.d "m3 9 6-6" ] [], S.path [ SA.d "M7 9H3V5" ] [] ]
+
+
+{-| stairs-arrow-up-right
+-}
+stairsArrowUpRightIcon : List (S.Attribute msg) -> H.Html msg
+stairsArrowUpRightIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 21h4a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1v-3a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1V7a1 1 0 0 1 1-1h4" ] [], S.path [ SA.d "M5 3h4v4" ] [], S.path [ SA.d "M9 3 3 9" ] [] ]
+
+
 {-| stamp
 -}
 stampIcon : List (S.Attribute msg) -> H.Html msg
@@ -13994,7 +15240,7 @@ stampIcon options =
 -}
 starIcon : List (S.Attribute msg) -> H.Html msg
 starIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z" ] [] ]
 
 
 {-| star-check
@@ -14044,6 +15290,13 @@ starXIcon options =
 starsIcon : List (S.Attribute msg) -> H.Html msg
 starsIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" ] [], S.path [ SA.d "M20 2v4" ] [], S.path [ SA.d "M22 4h-4" ] [], S.circle [ SA.cx "4", SA.cy "20", SA.r "2" ] [] ]
+
+
+{-| steering-wheel
+-}
+steeringWheelIcon : List (S.Attribute msg) -> H.Html msg
+steeringWheelIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.07 11.483 2.341 9.412" ] [], S.path [ SA.d "M12 22v-8" ] [], S.path [ SA.d "m13.933 11.483 7.728-2.071" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.circle [ SA.cx "12", SA.cy "12", SA.r "2" ] [] ]
 
 
 {-| step-back
@@ -14165,6 +15418,55 @@ strikethroughIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 4H9a3 3 0 0 0-2.83 4" ] [], S.path [ SA.d "M14 12a4 4 0 0 1 0 8H6" ] [], S.line [ SA.x1 "4", SA.x2 "20", SA.y1 "12", SA.y2 "12" ] [] ]
 
 
+{-| stroke-line-cap-butt
+-}
+strokeLineCapButtIcon : List (S.Attribute msg) -> H.Html msg
+strokeLineCapButtIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 12h2" ] [], S.path [ SA.d "M2 12h2" ] [], S.path [ SA.d "M2 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2" ] [], S.path [ SA.d "M20 12h2" ] [], S.path [ SA.d "M8 12h2" ] [] ]
+
+
+{-| stroke-line-cap-round
+-}
+strokeLineCapRoundIcon : List (S.Attribute msg) -> H.Html msg
+strokeLineCapRoundIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.99 12H14" ] [], S.path [ SA.d "M2 12h2" ] [], S.path [ SA.d "M2 4h12a8 8 0 0 1 0 16H2" ] [], S.path [ SA.d "M8 12h2" ] [] ]
+
+
+{-| stroke-line-cap-square
+-}
+strokeLineCapSquareIcon : List (S.Attribute msg) -> H.Html msg
+strokeLineCapSquareIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.99 12H14" ] [], S.path [ SA.d "M2 12h2" ] [], S.path [ SA.d "M2 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2" ] [], S.path [ SA.d "M8 12h2" ] [] ]
+
+
+{-| stroke-line-join-bevel
+-}
+strokeLineJoinBevelIcon : List (S.Attribute msg) -> H.Html msg
+strokeLineJoinBevelIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 21v-2.002" ] [], S.path [ SA.d "M3 3h8.002a2.4 2.4 0 0 1 1.704.706l7.588 7.588A2.4 2.4 0 0 1 21 12.998V21" ] [], S.path [ SA.d "M5 13H3" ] [], S.path [ SA.d "M9 13h1a1 1 0 0 1 1 1v1" ] [] ]
+
+
+{-| stroke-line-join-miter
+-}
+strokeLineJoinMiterIcon : List (S.Attribute msg) -> H.Html msg
+strokeLineJoinMiterIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 21v-2.002" ] [], S.path [ SA.d "M3 3h16a2 2 0 0 1 2 2v16" ] [], S.path [ SA.d "M5 13H3" ] [], S.path [ SA.d "M9 13h1a1 1 0 0 1 1 1v1" ] [] ]
+
+
+{-| stroke-line-join-round
+-}
+strokeLineJoinRoundIcon : List (S.Attribute msg) -> H.Html msg
+strokeLineJoinRoundIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 21v-2.002" ] [], S.path [ SA.d "M3 3h8a10 10 0 0 1 10 10v8" ] [], S.path [ SA.d "M5 13H3" ] [], S.path [ SA.d "M9 13h1a1 1 0 0 1 1 1v1" ] [] ]
+
+
+{-| stroke-width
+-}
+strokeWidthIcon : List (S.Attribute msg) -> H.Html msg
+strokeWidthIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.25 3h17.5" ] [], S.rect [ SA.x "3", SA.y "7", SA.width "18", SA.height "4", SA.rx "1" ] [], S.rect [ SA.x "3", SA.y "15", SA.width "18", SA.height "6", SA.rx "1" ] [] ]
+
+
 {-| subscript
 -}
 subscriptIcon : List (S.Attribute msg) -> H.Html msg
@@ -14176,7 +15478,7 @@ subscriptIcon options =
 -}
 subtitlesIcon : List (S.Attribute msg) -> H.Html msg
 subtitlesIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "14", SA.x "3", SA.y "5", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M7 15h4M15 15h2M7 11h2M13 11h4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.rect [ SA.width "18", SA.height "14", SA.x "3", SA.y "5", SA.rx "2", SA.ry "2" ] [], S.path [ SA.d "M7 15h4m4 0h2M7 11h2m4 0h4" ] [] ]
 
 
 {-| summary
@@ -14225,14 +15527,14 @@ sunSnowIcon options =
 -}
 sunriseIcon : List (S.Attribute msg) -> H.Html msg
 sunriseIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v8" ] [], S.path [ SA.d "m4.93 10.93 1.41 1.41" ] [], S.path [ SA.d "M2 18h2" ] [], S.path [ SA.d "M20 18h2" ] [], S.path [ SA.d "m19.07 10.93-1.41 1.41" ] [], S.path [ SA.d "M22 22H2" ] [], S.path [ SA.d "m8 6 4-4 4 4" ] [], S.path [ SA.d "M16 18a4 4 0 0 0-8 0" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v6" ] [], S.path [ SA.d "M16 17a4 4 0 0 0-8 0" ] [], S.path [ SA.d "m19.07 9.93-1.41 1.41" ] [], S.path [ SA.d "M2 17h2" ] [], S.path [ SA.d "M20 17h2" ] [], S.path [ SA.d "M22 21H2" ] [], S.path [ SA.d "m4.93 9.93 1.41 1.41" ] [], S.path [ SA.d "m9 6 3-3 3 3" ] [] ]
 
 
 {-| sunset
 -}
 sunsetIcon : List (S.Attribute msg) -> H.Html msg
 sunsetIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10V2" ] [], S.path [ SA.d "m4.93 10.93 1.41 1.41" ] [], S.path [ SA.d "M2 18h2" ] [], S.path [ SA.d "M20 18h2" ] [], S.path [ SA.d "m19.07 10.93-1.41 1.41" ] [], S.path [ SA.d "M22 22H2" ] [], S.path [ SA.d "m16 6-4 4-4-4" ] [], S.path [ SA.d "M16 18a4 4 0 0 0-8 0" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 9V3" ] [], S.path [ SA.d "m15 6-3 3-3-3" ] [], S.path [ SA.d "M16 17a4 4 0 0 0-8 0" ] [], S.path [ SA.d "m19.07 9.93-1.41 1.41" ] [], S.path [ SA.d "M2 17h2" ] [], S.path [ SA.d "M20 17h2" ] [], S.path [ SA.d "M22 21H2" ] [], S.path [ SA.d "m4.93 9.93 1.41 1.41" ] [] ]
 
 
 {-| superscript
@@ -14246,14 +15548,14 @@ superscriptIcon options =
 -}
 swatchBookIcon : List (S.Attribute msg) -> H.Html msg
 swatchBookIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z" ] [], S.path [ SA.d "M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7" ] [], S.path [ SA.d "M 7 17h.01" ] [], S.path [ SA.d "m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z" ] [], S.path [ SA.d "M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7" ] [], S.path [ SA.d "M7 17h.01" ] [], S.path [ SA.d "m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8" ] [] ]
 
 
 {-| swiss-franc
 -}
 swissFrancIcon : List (S.Attribute msg) -> H.Html msg
 swissFrancIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10h7" ] [], S.path [ SA.d "M10 20V5a1 1 0 011-1h7" ] [], S.path [ SA.d "M6 16h9" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10h7" ] [], S.path [ SA.d "M10 20V5a1 1 0 0 1 1-1h7" ] [], S.path [ SA.d "M6 16h9" ] [] ]
 
 
 {-| switch-camera
@@ -14267,14 +15569,14 @@ switchCameraIcon options =
 -}
 swordIcon : List (S.Attribute msg) -> H.Html msg
 swordIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 19-6-6" ] [], S.path [ SA.d "m5 21-2-2" ] [], S.path [ SA.d "m8 16-4 4" ] [], S.path [ SA.d "M9.5 17.5 20.414 6.586A2 2 0 0021 5.172V3h-2.172a2 2 0 00-1.414.586L6.5 14.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 19-6-6" ] [], S.path [ SA.d "m5 21-2-2" ] [], S.path [ SA.d "m8 16-4 4" ] [], S.path [ SA.d "M9.5 17.5 20.414 6.586A2 2 0 0 0 21 5.172V3h-2.172a2 2 0 0 0-1.414.586L6.5 14.5" ] [] ]
 
 
 {-| swords
 -}
 swordsIcon : List (S.Attribute msg) -> H.Html msg
 swordsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m13 19 6-6" ] [], S.path [ SA.d "M14.5 17.5 3.586 6.586A2 2 0 013 5.172V3h2.172a2 2 0 011.414.586L17.5 14.5" ] [], S.path [ SA.d "m14.828 6.172 2.586-2.586A2 2 0 0118.828 3H21v2.172a2 2 0 01-.586 1.414l-2.586 2.586" ] [], S.path [ SA.d "m16 16 4 4" ] [], S.path [ SA.d "m19 21 2-2" ] [], S.path [ SA.d "m5 14 4 4" ] [], S.path [ SA.d "m5 21-2-2" ] [], S.path [ SA.d "M7.5 16.5 4 20" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m13 19 6-6" ] [], S.path [ SA.d "M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5" ] [], S.path [ SA.d "m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586" ] [], S.path [ SA.d "m16 16 4 4" ] [], S.path [ SA.d "m19 21 2-2" ] [], S.path [ SA.d "m5 14 4 4" ] [], S.path [ SA.d "m5 21-2-2" ] [], S.path [ SA.d "M7.5 16.5 4 20" ] [] ]
 
 
 {-| syringe
@@ -14323,7 +15625,14 @@ tableColumnsSplitIcon options =
 -}
 tableConfigIcon : List (S.Attribute msg) -> H.Html msg
 tableConfigIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "M15 3v7.6" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 3v18" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.6 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.6" ] [], S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "M15 3v7.6" ] [], S.path [ SA.d "m15.229 16.852-.924-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "m20.773 16.852.922-.383" ] [], S.path [ SA.d "m20.773 19.148.922.383" ] [], S.path [ SA.d "M9 3v18" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+
+
+{-| table-dictionary
+-}
+tableDictionaryIcon : List (S.Attribute msg) -> H.Html msg
+tableDictionaryIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 15h18" ] [], S.path [ SA.d "M3 9h18" ] [], S.path [ SA.d "M9 3v18" ] [], S.rect [ SA.x "3", SA.y "3", SA.width "18", SA.height "18", SA.rx "2" ] [] ]
 
 
 {-| table-of-contents
@@ -14347,6 +15656,13 @@ tableRowsSplitIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 10h2" ] [], S.path [ SA.d "M15 22v-8" ] [], S.path [ SA.d "M15 2v4" ] [], S.path [ SA.d "M2 10h2" ] [], S.path [ SA.d "M20 10h2" ] [], S.path [ SA.d "M3 19h18" ] [], S.path [ SA.d "M3 22v-6a2 2 135 0 1 2-2h14a2 2 45 0 1 2 2v6" ] [], S.path [ SA.d "M3 2v2a2 2 45 0 0 2 2h14a2 2 135 0 0 2-2V2" ] [], S.path [ SA.d "M8 10h2" ] [], S.path [ SA.d "M9 22v-8" ] [], S.path [ SA.d "M9 2v4" ] [] ]
 
 
+{-| table-tennis
+-}
+tableTennisIcon : List (S.Attribute msg) -> H.Html msg
+tableTennisIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20.925 15.271A9 9 0 0 0 6.636 4.636L4.775 6.497a6 6 0 0 0 0 8.486l.267.267a.5.5 0 0 1 0 .707l-2.416 2.416a1 1 0 1 0 3.001 3l2.42-2.422a.5.5 0 0 1 .708 0l.267.267a6 6 0 0 0 6.03 1.487" ] [], S.path [ SA.d "M3.79 7.79 14 18" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "4" ] [] ]
+
+
 {-| tablet
 -}
 tabletIcon : List (S.Attribute msg) -> H.Html msg
@@ -14358,7 +15674,7 @@ tabletIcon options =
 -}
 tabletSmartphoneIcon : List (S.Attribute msg) -> H.Html msg
 tabletSmartphoneIcon options =
-    S.svg (baseOptions ++ options) [ S.rect [ SA.width "10", SA.height "14", SA.x "3", SA.y "8", SA.rx "2" ] [], S.path [ SA.d "M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-2.4" ] [], S.path [ SA.d "M8 18h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M5 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2h-4.4" ] [], S.path [ SA.d "M7 18h.01" ] [], S.rect [ SA.x "3", SA.y "8", SA.width "8", SA.height "14", SA.rx "2" ] [] ]
 
 
 {-| tablets
@@ -14452,6 +15768,13 @@ telescopeIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44" ] [], S.path [ SA.d "m13.56 11.747 4.332-.924" ] [], S.path [ SA.d "m16 21-3.105-6.21" ] [], S.path [ SA.d "M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z" ] [], S.path [ SA.d "m6.158 8.633 1.114 4.456" ] [], S.path [ SA.d "m8 21 3.105-6.21" ] [], S.circle [ SA.cx "12", SA.cy "13", SA.r "2" ] [] ]
 
 
+{-| tennis-ball
+-}
+tennisBallIcon : List (S.Attribute msg) -> H.Html msg
+tennisBallIcon options =
+    S.svg (baseOptions ++ options) [ S.circle [ SA.cx "12", SA.cy "12", SA.r "10" ] [], S.path [ SA.d "M2 12A10 10 0 0 0 12 2" ] [], S.path [ SA.d "M22 12a10 10 0 0 0-10 10" ] [] ]
+
+
 {-| tent
 -}
 tentIcon : List (S.Attribute msg) -> H.Html msg
@@ -14484,28 +15807,28 @@ terminalSquareIcon options =
 -}
 testTubeIcon : List (S.Attribute msg) -> H.Html msg
 testTubeIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2" ] [], S.path [ SA.d "M8.5 2h7" ] [], S.path [ SA.d "M14.5 16h-5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2" ] [], S.path [ SA.d "M8.5 2h7" ] [], S.path [ SA.d "M14.5 16h-5" ] [] ]
 
 
 {-| test-tube-diagonal
 -}
 testTube2Icon : List (S.Attribute msg) -> H.Html msg
 testTube2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3" ] [], S.path [ SA.d "m16 2 6 6" ] [], S.path [ SA.d "M12 16H4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01 2.83 2.83 0 0 1 0-4L17 3" ] [], S.path [ SA.d "m16 2 6 6" ] [], S.path [ SA.d "M12 16H4" ] [] ]
 
 
 {-| test-tube-diagonal
 -}
 testTubeDiagonalIcon : List (S.Attribute msg) -> H.Html msg
 testTubeDiagonalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01a2.83 2.83 0 0 1 0-4L17 3" ] [], S.path [ SA.d "m16 2 6 6" ] [], S.path [ SA.d "M12 16H4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 7 6.82 21.18a2.83 2.83 0 0 1-3.99-.01 2.83 2.83 0 0 1 0-4L17 3" ] [], S.path [ SA.d "m16 2 6 6" ] [], S.path [ SA.d "M12 16H4" ] [] ]
 
 
 {-| test-tubes
 -}
 testTubesIcon : List (S.Attribute msg) -> H.Html msg
 testTubesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 2v17.5A2.5 2.5 0 0 1 6.5 22A2.5 2.5 0 0 1 4 19.5V2" ] [], S.path [ SA.d "M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5a2.5 2.5 0 0 1-2.5-2.5V2" ] [], S.path [ SA.d "M3 2h7" ] [], S.path [ SA.d "M14 2h7" ] [], S.path [ SA.d "M9 16H4" ] [], S.path [ SA.d "M20 16h-5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 2v17.5A2.5 2.5 0 0 1 6.5 22 2.5 2.5 0 0 1 4 19.5V2" ] [], S.path [ SA.d "M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5 2.5 2.5 0 0 1-2.5-2.5V2" ] [], S.path [ SA.d "M3 2h7" ] [], S.path [ SA.d "M14 2h7" ] [], S.path [ SA.d "M9 16H4" ] [], S.path [ SA.d "M20 16h-5" ] [] ]
 
 
 {-| text-align-start
@@ -14585,6 +15908,13 @@ textInitialIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 5h6" ] [], S.path [ SA.d "M15 12h6" ] [], S.path [ SA.d "M3 19h18" ] [], S.path [ SA.d "m3 12 3.553-7.724a.5.5 0 0 1 .894 0L11 12" ] [], S.path [ SA.d "M3.92 10h6.16" ] [] ]
 
 
+{-| text-pen
+-}
+textPenIcon : List (S.Attribute msg) -> H.Html msg
+textPenIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 12H3" ] [], S.path [ SA.d "M21 5H3" ] [], S.path [ SA.d "M21.377 14.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" ] [], S.path [ SA.d "M8 19H3" ] [] ]
+
+
 {-| text-quote
 -}
 textQuoteIcon : List (S.Attribute msg) -> H.Html msg
@@ -14631,7 +15961,7 @@ theaterIcon options =
 -}
 thermometerIcon : List (S.Attribute msg) -> H.Html msg
 thermometerIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0" ] [] ]
 
 
 {-| thermometer-snowflake
@@ -14652,14 +15982,14 @@ thermometerSunIcon options =
 -}
 thumbsDownIcon : List (S.Attribute msg) -> H.Html msg
 thumbsDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z" ] [], S.path [ SA.d "M17 14V2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88" ] [], S.path [ SA.d "M17 14V2" ] [] ]
 
 
 {-| thumbs-up
 -}
 thumbsUpIcon : List (S.Attribute msg) -> H.Html msg
 thumbsUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z" ] [], S.path [ SA.d "M7 10v12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88" ] [], S.path [ SA.d "M7 10v12" ] [] ]
 
 
 {-| tic-tac-toe
@@ -14785,35 +16115,35 @@ toiletIcon options =
 -}
 tombstoneIcon : List (S.Attribute msg) -> H.Html msg
 tombstoneIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 10h2" ] [], S.path [ SA.d "M19 21V10a7 7 0 00-14 0v11" ] [], S.path [ SA.d "M2 21h20" ] [], S.path [ SA.d "M9 14h6" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 10h2" ] [], S.path [ SA.d "M19 21V10a7 7 0 0 0-14 0v11" ] [], S.path [ SA.d "M2 21h20" ] [], S.path [ SA.d "M9 14h6" ] [] ]
 
 
 {-| tool-case
 -}
 toolCaseIcon : List (S.Attribute msg) -> H.Html msg
 toolCaseIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 15h4" ] [], S.path [ SA.d "m14.5 4.058.571-1.429a1 1 0 011.3-.558l5 2a1 1 0 01.549.534.88.88 0 01.01.765l-2.332 5.83" ] [], S.path [ SA.d "M15.634 11a2 2 0 00-.186-.34l-1.17-1.757 1.31-1.656a2 2 0 00-2.109-3.165l-2.032.57-1.17-1.758a2 2 0 00-3.664 1.028l-.086 2.11-2.032.568a2 2 0 00-.155 3.8l1.617.6" ] [], S.path [ SA.d "M4 12.006A1 1 0 014.994 11H19a1 1 0 011 1v7a2 2 0 01-2 2H6a2 2 0 01-2-2z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 15h4" ] [], S.path [ SA.d "m14.5 4.058.571-1.429a1 1 0 0 1 1.3-.558l5 2a1 1 0 0 1 .549.534.88.88 0 0 1 .01.765l-2.332 5.83" ] [], S.path [ SA.d "M15.634 11a2 2 0 0 0-.186-.34l-1.17-1.757 1.31-1.656a2 2 0 0 0-2.109-3.165l-2.032.57-1.17-1.758a2 2 0 0 0-3.664 1.028l-.086 2.11-2.032.568a2 2 0 0 0-.155 3.8l1.617.6" ] [], S.path [ SA.d "M4 12.006A1 1 0 0 1 4.994 11H19a1 1 0 0 1 1 1v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" ] [] ]
 
 
 {-| toolbox
 -}
 toolboxIcon : List (S.Attribute msg) -> H.Html msg
 toolboxIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 12v4" ] [], S.path [ SA.d "M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" ] [], S.path [ SA.d "M17 6a2 2 0 011.414.586l3 3A2 2 0 0122 11v8a2 2 0 01-2 2H4a2 2 0 01-2-2v-8a2 2 0 01.586-1.414l3-3A2 2 0 017 6z" ] [], S.path [ SA.d "M2 14h20" ] [], S.path [ SA.d "M8 12v4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 12v4" ] [], S.path [ SA.d "M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M17 6a2 2 0 0 1 1.414.586l3 3A2 2 0 0 1 22 11v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 .586-1.414l3-3A2 2 0 0 1 7 6z" ] [], S.path [ SA.d "M2 14h20" ] [], S.path [ SA.d "M8 12v4" ] [] ]
 
 
 {-| toothbrush
 -}
 toothbrushIcon : List (S.Attribute msg) -> H.Html msg
 toothbrushIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 11c-2 2-4 2-6 4l-7 7" ] [], S.path [ SA.d "m22 4-7.414 7.414-2-2A2 2 0 0114 6c0-.512.196-1.024.586-1.414A2 2 0 0116 4a2 2 0 013.262-1.552l2.152 2.138" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 11c-2 2-4 2-6 4l-7 7" ] [], S.path [ SA.d "m22 4-7.414 7.414-2-2A2 2 0 0 1 14 6c0-.512.196-1.024.586-1.414A2 2 0 0 1 16 4a2 2 0 0 1 3.262-1.552l2.152 2.138" ] [] ]
 
 
 {-| toothbrush-sparkles
 -}
 toothbrushSparklesIcon : List (S.Attribute msg) -> H.Html msg
 toothbrushSparklesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 3H8" ] [], S.path [ SA.d "M14.586 11.414 22 4" ] [], S.path [ SA.d "M15 11a8 8 0 01-.429.4" ] [], S.path [ SA.d "m2 22 7-7c1.857-1.857 3.714-1.99 5.571-3.6l-1.985-1.986A2 2 0 0114 6a2 2 0 012-2 2 2 0 013.262-1.552l2.152 2.138" ] [], S.path [ SA.d "M20 15v4" ] [], S.path [ SA.d "M22 17h-4" ] [], S.path [ SA.d "M4 5v4" ] [], S.path [ SA.d "M6 7H2" ] [], S.path [ SA.d "M9 2v2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 3H8" ] [], S.path [ SA.d "M14.586 11.414 22 4" ] [], S.path [ SA.d "M15 11a8 8 0 0 1-.429.4" ] [], S.path [ SA.d "m2 22 7-7c1.857-1.857 3.714-1.99 5.571-3.6l-1.985-1.986A2 2 0 0 1 14 6a2 2 0 0 1 2-2 2 2 0 0 1 3.262-1.552l2.152 2.138" ] [], S.path [ SA.d "M20 15v4" ] [], S.path [ SA.d "M22 17h-4" ] [], S.path [ SA.d "M4 5v4" ] [], S.path [ SA.d "M6 7H2" ] [], S.path [ SA.d "M9 2v2" ] [] ]
 
 
 {-| tornado
@@ -14883,7 +16213,7 @@ trafficConeIcon options =
 -}
 trailerIcon : List (S.Attribute msg) -> H.Html msg
 trailerIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11.341V10" ] [], S.path [ SA.d "M14 13v-3" ] [], S.path [ SA.d "M18 17V8a2 2 0 00-2-2H4a2 2 0 00-2 2v7a2 2 0 002 2h2" ] [], S.path [ SA.d "M22 15v1a1 1 0 01-1 1H10" ] [], S.path [ SA.d "M6 11.341V10" ] [], S.circle [ SA.cx "8", SA.cy "17", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11.341V10" ] [], S.path [ SA.d "M14 13v-3" ] [], S.path [ SA.d "M18 17V8a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2" ] [], S.path [ SA.d "M22 15v1a1 1 0 0 1-1 1H10" ] [], S.path [ SA.d "M6 11.341V10" ] [], S.circle [ SA.cx "8", SA.cy "17", SA.r "2" ] [] ]
 
 
 {-| tram-front
@@ -14905,6 +16235,13 @@ trainFrontIcon options =
 trainFrontTunnelIcon : List (S.Attribute msg) -> H.Html msg
 trainFrontTunnelIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 22V12a10 10 0 1 1 20 0v10" ] [], S.path [ SA.d "M15 6.8v1.4a3 2.8 0 1 1-6 0V6.8" ] [], S.path [ SA.d "M10 15h.01" ] [], S.path [ SA.d "M14 15h.01" ] [], S.path [ SA.d "M10 19a4 4 0 0 1-4-4v-3a6 6 0 1 1 12 0v3a4 4 0 0 1-4 4Z" ] [], S.path [ SA.d "m9 19-2 3" ] [], S.path [ SA.d "m15 19 2 3" ] [] ]
+
+
+{-| train-high-speed
+-}
+trainHighSpeedIcon : List (S.Attribute msg) -> H.Html msg
+trainHighSpeedIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 21h20" ] [], S.path [ SA.d "M2 3c4 0 11 0 18 7 2 2 4 7-2 7H2" ] [], S.path [ SA.d "M2 9h3a1 1 0 0 1 0 4H2" ] [], S.path [ SA.d "M9 4c0 4 3 7 11 7" ] [] ]
 
 
 {-| train-track
@@ -14942,11 +16279,18 @@ trash2Icon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v6" ] [], S.path [ SA.d "M14 11v6" ] [], S.path [ SA.d "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" ] [], S.path [ SA.d "M3 6h18" ] [], S.path [ SA.d "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" ] [] ]
 
 
+{-| trash-leaf
+-}
+trashLeafIcon : List (S.Attribute msg) -> H.Html msg
+trashLeafIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v3.123" ] [], S.path [ SA.d "M12 22c0-1.333.84-2.382 2.31-2.667 1.1-.213 2.236-.889 2.69-1.333" ] [], S.path [ SA.d "M14 11h.01" ] [], S.path [ SA.d "M17 22a4 4 0 0 1-.847-7.91c2.723-.587 3.621-.885 4.568-1.996a.253.253 0 0 1 .426.053c.46 1.067.853 2.459.853 4.353 0 3-2.239 5.5-5 5.5" ] [], S.path [ SA.d "M19 6v2.483" ] [], S.path [ SA.d "M3 6h18" ] [], S.path [ SA.d "M8 22H7a2 2 0 0 1-2-2V6" ] [], S.path [ SA.d "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" ] [] ]
+
+
 {-| trash-off
 -}
 trashOffIcon : List (S.Attribute msg) -> H.Html msg
 trashOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v6" ] [], S.path [ SA.d "M14 17v-3" ] [], S.path [ SA.d "M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-1.576.768" ] [], S.path [ SA.d "M19 6v7.344" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21 6h-9.344" ] [], S.path [ SA.d "M3 6h3" ] [], S.path [ SA.d "M5 6v14a2 2 0 002 2h10a2 2 0 002-2v-1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 11v6" ] [], S.path [ SA.d "M14 17v-3" ] [], S.path [ SA.d "M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-1.576.768" ] [], S.path [ SA.d "M19 6v7.344" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M21 6h-9.344" ] [], S.path [ SA.d "M3 6h3" ] [], S.path [ SA.d "M5 6v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-1" ] [] ]
 
 
 {-| tree-deciduous
@@ -14967,14 +16311,14 @@ treePalmIcon options =
 -}
 treePineIcon : List (S.Attribute msg) -> H.Html msg
 treePineIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17Z" ] [], S.path [ SA.d "M12 22v-3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7z" ] [], S.path [ SA.d "M12 22v-3" ] [] ]
 
 
 {-| trees
 -}
 treesIcon : List (S.Attribute msg) -> H.Html msg
 treesIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0Z" ] [], S.path [ SA.d "M7 16v6" ] [], S.path [ SA.d "M13 19v3" ] [], S.path [ SA.d "M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" ] [], S.path [ SA.d "M7 16v6" ] [], S.path [ SA.d "M13 19v3" ] [], S.path [ SA.d "M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" ] [] ]
 
 
 {-| trending-down
@@ -15033,18 +16377,18 @@ triangleRightIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M22 18a2 2 0 0 1-2 2H3c-1.1 0-1.3-.6-.4-1.3L20.4 4.3c.9-.7 1.6-.4 1.6.7Z" ] [] ]
 
 
-{-| triangles-centerline-dashed-horizontal
+{-| carets-to-axis-dashed-horizontal
 -}
 trianglesCenterlineDashedHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 trianglesCenterlineDashedHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M7.298 20.288A1 1 0 008 22h8a1 1 0 00.703-1.712l-3.991-3.99a1 1 0 00-1.424-.001z" ] [], S.path [ SA.d "M7.298 3.712A1 1 0 018 2h8a1 1 0 01.703 1.712l-3.991 3.99a1 1 0 01-1.424.001z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M7.298 20.288A1 1 0 0 0 8 22h8a1 1 0 0 0 .703-1.712l-3.991-3.99a1 1 0 0 0-1.424-.001z" ] [], S.path [ SA.d "M7.298 3.712A1 1 0 0 1 8 2h8a1 1 0 0 1 .703 1.712l-3.991 3.99a1 1 0 0 1-1.424.001z" ] [] ]
 
 
-{-| triangles-centerline-dashed-vertical
+{-| carets-to-axis-dashed-vertical
 -}
 trianglesCenterlineDashedVerticalIcon : List (S.Attribute msg) -> H.Html msg
 trianglesCenterlineDashedVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M20.288 16.703A1 1 0 0022 16V8a1 1 0 00-1.712-.703l-3.99 3.991a1 1 0 00-.001 1.424z" ] [], S.path [ SA.d "M3.712 16.703A1 1 0 012 16V8a1 1 0 011.712-.703l3.99 3.991a1 1 0 01.001 1.424z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M20.288 16.703A1 1 0 0 0 22 16V8a1 1 0 0 0-1.712-.703l-3.99 3.991a1 1 0 0 0-.001 1.424z" ] [], S.path [ SA.d "M3.712 16.703A1 1 0 0 1 2 16V8a1 1 0 0 1 1.712-.703l3.99 3.991a1 1 0 0 1 .001 1.424z" ] [] ]
 
 
 {-| trophy
@@ -15052,6 +16396,13 @@ trianglesCenterlineDashedVerticalIcon options =
 trophyIcon : List (S.Attribute msg) -> H.Html msg
 trophyIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" ] [], S.path [ SA.d "M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" ] [], S.path [ SA.d "M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" ] [], S.path [ SA.d "M4 22h16" ] [], S.path [ SA.d "M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" ] [], S.path [ SA.d "M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" ] [] ]
+
+
+{-| trowel
+-}
+trowelIcon : List (S.Attribute msg) -> H.Html msg
+trowelIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11.612 6.64A1.414 1.414 0 0 0 11 9l6 6a1.414 1.414 0 0 0 2.36-.612l2.602-9.113a1 1 0 0 0-1.237-1.237z" ] [], S.path [ SA.d "M5.627 19.373a1 1 0 0 1-3-3l2.746-2.746a1 1 0 0 1 3 3z" ] [], S.path [ SA.d "M8.379 13.621 9 13a1.414 1.414 0 0 1 2 0 1.414 1.414 0 0 0 2 0l3-3" ] [] ]
 
 
 {-| truck
@@ -15079,7 +16430,7 @@ tubeLotionIcon options =
 -}
 turkishLiraIcon : List (S.Attribute msg) -> H.Html msg
 turkishLiraIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14 10-8 4" ] [], S.path [ SA.d "M14 5 6 9" ] [], S.path [ SA.d "M18 12a8 8 0 01-7.003 7.937c-.547.07-.997-.385-.997-.937V4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14 10-8 4" ] [], S.path [ SA.d "M14 5 6 9" ] [], S.path [ SA.d "M18 12a8 8 0 0 1-7.003 7.937c-.547.07-.997-.385-.997-.937V4" ] [] ]
 
 
 {-| turntable
@@ -15093,7 +16444,7 @@ turntableIcon options =
 -}
 turtleIcon : List (S.Attribute msg) -> H.Html msg
 turtleIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12 10 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a8 8 0 1 0-16 0v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3l2-4h4Z" ] [], S.path [ SA.d "M4.82 7.9 8 10" ] [], S.path [ SA.d "M15.18 7.9 12 10" ] [], S.path [ SA.d "M16.93 10H20a2 2 0 0 1 0 4H2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m12 10 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a8 8 0 1 0-16 0v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3l2-4z" ] [], S.path [ SA.d "M4.82 7.9 8 10" ] [], S.path [ SA.d "M15.18 7.9 12 10" ] [], S.path [ SA.d "M16.93 10H20a2 2 0 0 1 0 4H2" ] [] ]
 
 
 {-| tv
@@ -15170,7 +16521,7 @@ undoIcon options =
 -}
 undo2Icon : List (S.Attribute msg) -> H.Html msg
 undo2Icon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 14 4 9l5-5" ] [], S.path [ SA.d "M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M9 14 4 9l5-5" ] [], S.path [ SA.d "M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11" ] [] ]
 
 
 {-| undo-dot
@@ -15180,18 +16531,18 @@ undoDotIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M21 17a9 9 0 0 0-15-6.7L3 13" ] [], S.path [ SA.d "M3 7v6h6" ] [], S.circle [ SA.cx "12", SA.cy "17", SA.r "1" ] [] ]
 
 
-{-| unfold-horizontal
+{-| arrows-from-axis-dashed-vertical
 -}
 unfoldHorizontalIcon : List (S.Attribute msg) -> H.Html msg
 unfoldHorizontalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M16 12h6" ] [], S.path [ SA.d "M8 12H2" ] [], S.path [ SA.d "M12 2v2" ] [], S.path [ SA.d "M12 8v2" ] [], S.path [ SA.d "M12 14v2" ] [], S.path [ SA.d "M12 20v2" ] [], S.path [ SA.d "m19 15 3-3-3-3" ] [], S.path [ SA.d "m5 9-3 3 3 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10V8" ] [], S.path [ SA.d "M12 16v-2" ] [], S.path [ SA.d "M12 22v-2" ] [], S.path [ SA.d "M12 4V2" ] [], S.path [ SA.d "m19 15 3-3-3-3" ] [], S.path [ SA.d "M22 12h-6" ] [], S.path [ SA.d "m5 15-3-3 3-3" ] [], S.path [ SA.d "M8 12H2" ] [] ]
 
 
-{-| unfold-vertical
+{-| arrows-from-axis-dashed-horizontal
 -}
 unfoldVerticalIcon : List (S.Attribute msg) -> H.Html msg
 unfoldVerticalIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 22v-6" ] [], S.path [ SA.d "M12 8V2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "m15 19-3 3-3-3" ] [], S.path [ SA.d "m15 5-3-3-3 3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 12H8" ] [], S.path [ SA.d "M12 16v6" ] [], S.path [ SA.d "M12 2v6" ] [], S.path [ SA.d "M16 12h-2" ] [], S.path [ SA.d "M22 12h-2" ] [], S.path [ SA.d "M4 12H2" ] [], S.path [ SA.d "m9 19 3 3 3-3" ] [], S.path [ SA.d "m9 5 3-3 3 3" ] [] ]
 
 
 {-| ungroup
@@ -15208,14 +16559,14 @@ universityIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M14 21v-3a2 2 0 0 0-4 0v3" ] [], S.path [ SA.d "M18 12h.01" ] [], S.path [ SA.d "M18 16h.01" ] [], S.path [ SA.d "M22 7a1 1 0 0 0-1-1h-2a2 2 0 0 1-1.143-.359L13.143 2.36a2 2 0 0 0-2.286-.001L6.143 5.64A2 2 0 0 1 5 6H3a1 1 0 0 0-1 1v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2z" ] [], S.path [ SA.d "M6 12h.01" ] [], S.path [ SA.d "M6 16h.01" ] [], S.circle [ SA.cx "12", SA.cy "10", SA.r "2" ] [] ]
 
 
-{-| unlink
+{-| link-broken
 -}
 unlinkIcon : List (S.Attribute msg) -> H.Html msg
 unlinkIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m18.84 12.25 1.72-1.71h-.02a5.004 5.004 0 0 0-.12-7.07 5.006 5.006 0 0 0-6.95 0l-1.72 1.71" ] [], S.path [ SA.d "m5.17 11.75-1.71 1.71a5.004 5.004 0 0 0 .12 7.07 5.006 5.006 0 0 0 6.95 0l1.71-1.71" ] [], S.line [ SA.x1 "8", SA.x2 "8", SA.y1 "2", SA.y2 "5" ] [], S.line [ SA.x1 "2", SA.x2 "5", SA.y1 "8", SA.y2 "8" ] [], S.line [ SA.x1 "16", SA.x2 "16", SA.y1 "19", SA.y2 "22" ] [], S.line [ SA.x1 "19", SA.x2 "22", SA.y1 "16", SA.y2 "16" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13" ] [], S.path [ SA.d "m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11" ] [], S.path [ SA.d "M17 20v2" ] [], S.path [ SA.d "M2 7h2" ] [], S.path [ SA.d "M20 17h2" ] [], S.path [ SA.d "M7 2v2" ] [] ]
 
 
-{-| unlink-2
+{-| link-horizontal-broken
 -}
 unlink2Icon : List (S.Attribute msg) -> H.Html msg
 unlink2Icon options =
@@ -15254,7 +16605,7 @@ uploadIcon options =
 -}
 uploadCloudIcon : List (S.Attribute msg) -> H.Html msg
 uploadCloudIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8" ] [], S.path [ SA.d "M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" ] [], S.path [ SA.d "m8 17 4-4 4 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 13v8" ] [], S.path [ SA.d "M5 16.75A7 7 0 1 1 15.71 9h1.79a4.5 4.5 0 0 1 1.5 8.742" ] [], S.path [ SA.d "m9 16 3-3 3 3" ] [] ]
 
 
 {-| usb
@@ -15331,14 +16682,14 @@ userCog2Icon options =
 -}
 userExclamationPointIcon : List (S.Attribute msg) -> H.Html msg
 userExclamationPointIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 15H9a4 4 0 00-4 4v2" ] [], S.path [ SA.d "M18.988 13v4" ] [], S.path [ SA.d "M18.988 21h.01" ] [], S.circle [ SA.cx "12", SA.cy "7", SA.r "4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15 15H9a4 4 0 0 0-4 4v2" ] [], S.path [ SA.d "M18.988 13v4" ] [], S.path [ SA.d "M18.988 21h.01" ] [], S.circle [ SA.cx "12", SA.cy "7", SA.r "4" ] [] ]
 
 
 {-| user-group
 -}
 userGroupIcon : List (S.Attribute msg) -> H.Html msg
 userGroupIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 21v-1a2 2 0 00-2-2H9a2 2 0 00-2 2v1" ] [], S.path [ SA.d "M19 10h1a2 2 0 012 2v1" ] [], S.path [ SA.d "M5 10H4a2 2 0 00-2 2v1" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "3" ] [], S.circle [ SA.cx "18", SA.cy "4", SA.r "2" ] [], S.circle [ SA.cx "6", SA.cy "4", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 21v-1a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v1" ] [], S.path [ SA.d "M19 10h1a2 2 0 0 1 2 2v1" ] [], S.path [ SA.d "M5 10H4a2 2 0 0 0-2 2v1" ] [], S.circle [ SA.cx "12", SA.cy "11", SA.r "3" ] [], S.circle [ SA.cx "18", SA.cy "4", SA.r "2" ] [], S.circle [ SA.cx "6", SA.cy "4", SA.r "2" ] [] ]
 
 
 {-| user-key
@@ -15390,6 +16741,13 @@ userPlus2Icon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 21a8 8 0 0 1 13.292-6" ] [], S.circle [ SA.cx "10", SA.cy "8", SA.r "5" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M22 19h-6" ] [] ]
 
 
+{-| user-question-mark
+-}
+userQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
+userQuestionMarkIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M13.15 15H8a4 4 0 0 0-4 4v2" ] [], S.path [ SA.d "M18.988 21h.01" ] [], S.path [ SA.d "M19 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" ] [], S.circle [ SA.cx "11", SA.cy "7", SA.r "4" ] [] ]
+
+
 {-| user-round
 -}
 userRoundIcon : List (S.Attribute msg) -> H.Html msg
@@ -15411,6 +16769,13 @@ userRoundCheckIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 21a8 8 0 0 1 13.292-6" ] [], S.circle [ SA.cx "10", SA.cy "8", SA.r "5" ] [], S.path [ SA.d "m16 19 2 2 4-4" ] [] ]
 
 
+{-| user-round-clock
+-}
+userRoundClockIcon : List (S.Attribute msg) -> H.Html msg
+userRoundClockIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 15.5v1.7l1 .625" ] [], S.path [ SA.d "M2 21a8 8 0 0 1 6.898-7.924" ] [], S.path [ SA.d "M8.987 12.897a5 5 0 1 1 6.008-4.673" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "5" ] [] ]
+
+
 {-| user-round-cog
 -}
 userRoundCogIcon : List (S.Attribute msg) -> H.Html msg
@@ -15422,14 +16787,14 @@ userRoundCogIcon options =
 -}
 userRoundExclamationPointIcon : List (S.Attribute msg) -> H.Html msg
 userRoundExclamationPointIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.99 13v4" ] [], S.path [ SA.d "M19.99 21H20" ] [], S.path [ SA.d "M4 21a8 8 0 0111.99-6.934" ] [], S.circle [ SA.cx "12", SA.cy "8", SA.r "5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.99 13v4" ] [], S.path [ SA.d "M19.99 21H20" ] [], S.path [ SA.d "M4 21a8 8 0 0 1 11.99-6.934" ] [], S.circle [ SA.cx "12", SA.cy "8", SA.r "5" ] [] ]
 
 
 {-| user-round-group
 -}
 userRoundGroupIcon : List (S.Attribute msg) -> H.Html msg
 userRoundGroupIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 21a5 5 0 00-10 0" ] [], S.path [ SA.d "M22 10.5a3.5 3.5 0 00-5.507-2.868" ] [], S.path [ SA.d "M7.507 7.632A3.5 3.5 0 002 10.5" ] [], S.circle [ SA.cx "12", SA.cy "13", SA.r "3" ] [], S.circle [ SA.cx "18.5", SA.cy "4.5", SA.r "2.5" ] [], S.circle [ SA.cx "5.5", SA.cy "4.5", SA.r "2.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17 21a5 5 0 0 0-10 0" ] [], S.path [ SA.d "M22 10.5a3.5 3.5 0 0 0-5.507-2.868" ] [], S.path [ SA.d "M7.507 7.632A3.5 3.5 0 0 0 2 10.5" ] [], S.circle [ SA.cx "12", SA.cy "13", SA.r "3" ] [], S.circle [ SA.cx "18.5", SA.cy "4.5", SA.r "2.5" ] [], S.circle [ SA.cx "5.5", SA.cy "4.5", SA.r "2.5" ] [] ]
 
 
 {-| user-round-key
@@ -15460,6 +16825,13 @@ userRoundPlusIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 21a8 8 0 0 1 13.292-6" ] [], S.circle [ SA.cx "10", SA.cy "8", SA.r "5" ] [], S.path [ SA.d "M19 16v6" ] [], S.path [ SA.d "M22 19h-6" ] [] ]
 
 
+{-| user-round-question-mark
+-}
+userRoundQuestionMarkIcon : List (S.Attribute msg) -> H.Html msg
+userRoundQuestionMarkIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M19.99 21H20" ] [], S.path [ SA.d "M20 17.5c.5-1 2-1 2-2.5a2 2 0 0 0-2-2 2.5 2.5 0 0 0-2 1" ] [], S.path [ SA.d "M3 21a8 8 0 0 1 11.021-7.408" ] [], S.circle [ SA.cx "11", SA.cy "8", SA.r "5" ] [] ]
+
+
 {-| user-round-search
 -}
 userRoundSearchIcon : List (S.Attribute msg) -> H.Html msg
@@ -15479,6 +16851,13 @@ userRoundShieldIcon options =
 userRoundStarIcon : List (S.Attribute msg) -> H.Html msg
 userRoundStarIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M16.051 12.616a1 1 0 0 1 1.909.024l.737 1.452a1 1 0 0 0 .737.535l1.634.256a1 1 0 0 1 .588 1.806l-1.172 1.168a1 1 0 0 0-.282.866l.259 1.613a1 1 0 0 1-1.541 1.134l-1.465-.75a1 1 0 0 0-.912 0l-1.465.75a1 1 0 0 1-1.539-1.133l.258-1.613a1 1 0 0 0-.282-.867l-1.156-1.152a1 1 0 0 1 .572-1.822l1.633-.256a1 1 0 0 0 .737-.535z" ] [], S.path [ SA.d "M2 21a8 8 0 0 1 6.778-7.905" ] [], S.path [ SA.d "M8.927 12.885a5 5 0 1 1 6.061-4.535" ] [] ]
+
+
+{-| user-round-stethoscope
+-}
+userRoundStethoscopeIcon : List (S.Attribute msg) -> H.Html msg
+userRoundStethoscopeIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 21a2 2.5 0 0 1 4 0" ] [], S.path [ SA.d "M14 13.258V18.5" ] [], S.path [ SA.d "M20 21a8 8 0 0 0-16 0" ] [], S.path [ SA.d "M8 14.08V19" ] [], S.circle [ SA.cx "12", SA.cy "8", SA.r "5" ] [] ]
 
 
 {-| user-round-x
@@ -15555,7 +16934,7 @@ users2Icon options =
 -}
 usersCollaborationIcon : List (S.Attribute msg) -> H.Html msg
 usersCollaborationIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.925 3.047a9 9 0 017.616 6.11" ] [], S.path [ SA.d "M13 22a2 2 0 012-2h4a2 2 0 012 2" ] [], S.path [ SA.d "M3 12a2 2 0 012-2h4a2 2 0 012 2" ] [], S.path [ SA.d "M3.889 15.9a9 9 0 005.247 4.632" ] [], S.circle [ SA.cx "17", SA.cy "14", SA.r "2" ] [], S.circle [ SA.cx "7", SA.cy "4", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12.925 3.047a9 9 0 0 1 7.616 6.11" ] [], S.path [ SA.d "M13 22a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2" ] [], S.path [ SA.d "M3 12a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2" ] [], S.path [ SA.d "M3.889 15.9a9 9 0 0 0 5.247 4.632" ] [], S.circle [ SA.cx "17", SA.cy "14", SA.r "2" ] [], S.circle [ SA.cx "7", SA.cy "4", SA.r "2" ] [] ]
 
 
 {-| users-round
@@ -15569,21 +16948,21 @@ usersRoundIcon options =
 -}
 usersRoundCollaborationIcon : List (S.Attribute msg) -> H.Html msg
 usersRoundCollaborationIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20.453 8.911a9 9 0 00-6.696-5.738" ] [], S.path [ SA.d "M21 22a4 4 0 00-8 0" ] [], S.path [ SA.d "M3 12a4 4 0 017.963-.543" ] [], S.path [ SA.d "M3.889 15.9a9 9 0 005.247 4.632" ] [], S.circle [ SA.cx "17", SA.cy "15", SA.r "3" ] [], S.circle [ SA.cx "7", SA.cy "5", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M20.453 8.911a9 9 0 0 0-6.696-5.738" ] [], S.path [ SA.d "M21 22a4 4 0 0 0-8 0" ] [], S.path [ SA.d "M3 12a4 4 0 0 1 7.963-.543" ] [], S.path [ SA.d "M3.889 15.9a9 9 0 0 0 5.247 4.632" ] [], S.circle [ SA.cx "17", SA.cy "15", SA.r "3" ] [], S.circle [ SA.cx "7", SA.cy "5", SA.r "3" ] [] ]
 
 
 {-| utensils
 -}
 utensilsIcon : List (S.Attribute msg) -> H.Html msg
 utensilsIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" ] [], S.path [ SA.d "M7 2v20" ] [], S.path [ SA.d "M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" ] [], S.path [ SA.d "M7 2v20" ] [], S.path [ SA.d "M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" ] [] ]
 
 
 {-| utensils-crossed
 -}
 utensilsCrossedIcon : List (S.Attribute msg) -> H.Html msg
 utensilsCrossedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8" ] [], S.path [ SA.d "M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7" ] [], S.path [ SA.d "m2.1 21.8 6.4-6.3" ] [], S.path [ SA.d "m19 5-7 7" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8" ] [], S.path [ SA.d "M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0zm0 0 7 7" ] [], S.path [ SA.d "m2.1 21.8 6.4-6.3" ] [], S.path [ SA.d "m19 5-7 7" ] [] ]
 
 
 {-| utility-pole
@@ -15625,7 +17004,7 @@ vectorPolygonIcon options =
 -}
 vectorSquareIcon : List (S.Attribute msg) -> H.Html msg
 vectorSquareIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.055 4.533a24 24 0 00-10.11 0" ] [], S.path [ SA.d "M19.467 17.055a24 24 0 000-10.11" ] [], S.path [ SA.d "M4.533 6.945a24 24 0 000 10.11" ] [], S.path [ SA.d "M6.945 19.467a24 24 0 0010.11 0" ] [], S.circle [ SA.cx "19", SA.cy "19", SA.r "2" ] [], S.circle [ SA.cx "19", SA.cy "5", SA.r "2" ] [], S.circle [ SA.cx "5", SA.cy "19", SA.r "2" ] [], S.circle [ SA.cx "5", SA.cy "5", SA.r "2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M17.055 4.533a24 24 0 0 0-10.11 0" ] [], S.path [ SA.d "M19.467 17.055a24 24 0 0 0 0-10.11" ] [], S.path [ SA.d "M4.533 6.945a24 24 0 0 0 0 10.11" ] [], S.path [ SA.d "M6.945 19.467a24 24 0 0 0 10.11 0" ] [], S.circle [ SA.cx "19", SA.cy "19", SA.r "2" ] [], S.circle [ SA.cx "19", SA.cy "5", SA.r "2" ] [], S.circle [ SA.cx "5", SA.cy "19", SA.r "2" ] [], S.circle [ SA.cx "5", SA.cy "5", SA.r "2" ] [] ]
 
 
 {-| vegan
@@ -15660,21 +17039,21 @@ venusAndMarsIcon options =
 -}
 verifiedIcon : List (S.Attribute msg) -> H.Html msg
 verifiedIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76" ] [], S.path [ SA.d "m16 9-5.5 5.5L8 12" ] [] ]
 
 
 {-| vibrate
 -}
 vibrateIcon : List (S.Attribute msg) -> H.Html msg
 vibrateIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 8 2 2-2 2 2 2-2 2" ] [], S.path [ SA.d "m22 8-2 2 2 2-2 2 2 2" ] [], S.rect [ SA.width "8", SA.height "14", SA.x "8", SA.y "5", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 8 2 2-2 2 2 2-2 2" ] [], S.path [ SA.d "m22 8-2 2 2 2-2 2 2 2" ] [], S.rect [ SA.x "8", SA.y "5", SA.width "8", SA.height "14", SA.rx "2" ] [] ]
 
 
 {-| vibrate-off
 -}
 vibrateOffIcon : List (S.Attribute msg) -> H.Html msg
 vibrateOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 8 2 2-2 2 2 2-2 2" ] [], S.path [ SA.d "m22 8-2 2 2 2-2 2 2 2" ] [], S.path [ SA.d "M8 8v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2" ] [], S.path [ SA.d "M16 10.34V6c0-.55-.45-1-1-1h-4.34" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.657 5H14a2 2 0 0 1 2 2v3.343" ] [], S.path [ SA.d "M16 16v1a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "m2 8 2 2-2 2 2 2-2 2" ] [], S.path [ SA.d "m22 8-2 2 2 2-2 2 2 2" ] [] ]
 
 
 {-| video
@@ -15716,7 +17095,7 @@ virusIcon options =
 -}
 virusOffIcon : List (S.Attribute msg) -> H.Html msg
 virusOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.01 10h.01" ] [], S.path [ SA.d "M12 14.991h.01" ] [], S.path [ SA.d "M12 22v-3" ] [], S.path [ SA.d "M12 2v3" ] [], S.path [ SA.d "M13 22h-2" ] [], S.path [ SA.d "M13 2h-2" ] [], S.path [ SA.d "m16.5 19.794-1-1.733" ] [], S.path [ SA.d "m16.5 4.205-1 1.732" ] [], S.path [ SA.d "M18.891 13.235a7 7 0 00-8.126-8.126" ] [], S.path [ SA.d "m19.794 7.5-1.732 1" ] [], S.path [ SA.d "M2 12h3" ] [], S.path [ SA.d "M2 13v-2" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M22 12h-3" ] [], S.path [ SA.d "M22 13v-2" ] [], S.path [ SA.d "m4.206 16.5 1.732-1" ] [], S.path [ SA.d "m4.206 7.5 1.732 1" ] [], S.path [ SA.d "M7.05 7.05a7 7 0 009.9 9.9" ] [], S.path [ SA.d "m7.5 19.794 1-1.733" ] [], S.path [ SA.d "M9 12h.01" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.01 10h.01" ] [], S.path [ SA.d "M12 14.991h.01" ] [], S.path [ SA.d "M12 22v-3" ] [], S.path [ SA.d "M12 2v3" ] [], S.path [ SA.d "M13 22h-2" ] [], S.path [ SA.d "M13 2h-2" ] [], S.path [ SA.d "m16.5 19.794-1-1.733" ] [], S.path [ SA.d "m16.5 4.205-1 1.732" ] [], S.path [ SA.d "M18.891 13.235a7 7 0 0 0-8.126-8.126" ] [], S.path [ SA.d "m19.794 7.5-1.732 1" ] [], S.path [ SA.d "M2 12h3" ] [], S.path [ SA.d "M2 13v-2" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "M22 12h-3" ] [], S.path [ SA.d "M22 13v-2" ] [], S.path [ SA.d "m4.206 16.5 1.732-1" ] [], S.path [ SA.d "m4.206 7.5 1.732 1" ] [], S.path [ SA.d "M7.05 7.05a7 7 0 0 0 9.9 9.9" ] [], S.path [ SA.d "m7.5 19.794 1-1.733" ] [], S.path [ SA.d "M9 12h.01" ] [] ]
 
 
 {-| voicemail
@@ -15724,6 +17103,13 @@ virusOffIcon options =
 voicemailIcon : List (S.Attribute msg) -> H.Html msg
 voicemailIcon options =
     S.svg (baseOptions ++ options) [ S.circle [ SA.cx "6", SA.cy "12", SA.r "4" ] [], S.circle [ SA.cx "18", SA.cy "12", SA.r "4" ] [], S.line [ SA.x1 "6", SA.x2 "18", SA.y1 "16", SA.y2 "16" ] [] ]
+
+
+{-| volcano
+-}
+volcanoIcon : List (S.Attribute msg) -> H.Html msg
+volcanoIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 5V2" ] [], S.path [ SA.d "M19 3a3 3 0 0 0-2.83 2" ] [], S.path [ SA.d "M2 22c1.817-2.18 3.378-4.49 4.551-7a24.6 24.6 0 0 0 1.794-5.316.856.856 0 0 1 1.26-.566l.88.472a3 3 0 0 0 3.03 0l.878-.47a.856.856 0 0 1 1.261.565A25 25 0 0 0 17.942 16c1.104 2.127 2.485 4.112 4.058 6" ] [], S.path [ SA.d "M5 3a3 3 0 0 1 2.83 2" ] [], S.path [ SA.d "M6.551 15H9a2 2 0 0 1 2 2v1a2 2 0 0 0 4 0v-1a1 1 0 0 1 1-1h1.942" ] [] ]
 
 
 {-| volleyball
@@ -15772,7 +17158,7 @@ volumeXIcon options =
 -}
 voteIcon : List (S.Attribute msg) -> H.Html msg
 voteIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m9 12 2 2 4-4" ] [], S.path [ SA.d "M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z" ] [], S.path [ SA.d "M22 19H2" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m9 12 2 2 4-4" ] [], S.path [ SA.d "M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5z" ] [], S.path [ SA.d "M22 19H2" ] [] ]
 
 
 {-| wallet
@@ -15831,11 +17217,25 @@ wandSparklesIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72" ] [], S.path [ SA.d "m14 7 3 3" ] [], S.path [ SA.d "M5 6v4" ] [], S.path [ SA.d "M19 14v4" ] [], S.path [ SA.d "M10 2v2" ] [], S.path [ SA.d "M7 8H3" ] [], S.path [ SA.d "M21 16h-4" ] [], S.path [ SA.d "M11 3H9" ] [] ]
 
 
+{-| wardrobe
+-}
+wardrobeIcon : List (S.Attribute msg) -> H.Html msg
+wardrobeIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v14" ] [], S.path [ SA.d "M16 9h.01" ] [], S.path [ SA.d "M20 16H4" ] [], S.path [ SA.d "M20 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18" ] [], S.path [ SA.d "M4 20h16" ] [], S.path [ SA.d "M8 9h.01" ] [] ]
+
+
 {-| warehouse
 -}
 warehouseIcon : List (S.Attribute msg) -> H.Html msg
 warehouseIcon options =
     S.svg (baseOptions ++ options) [ S.path [ SA.d "M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" ] [], S.path [ SA.d "M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" ] [], S.path [ SA.d "M6 13h12" ] [], S.path [ SA.d "M6 17h12" ] [] ]
+
+
+{-| warehouse-waves
+-}
+warehouseWavesIcon : List (S.Attribute msg) -> H.Html msg
+warehouseWavesIcon options =
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 11V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8v3" ] [], S.path [ SA.d "M6 11v-1a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" ] [], S.path [ SA.d "M2 16q2.5 2 5 0t5 0 5 0 5 0" ] [], S.path [ SA.d "M2 21q2.5 2 5 0t5 0 5 0 5 0" ] [] ]
 
 
 {-| washing-machine
@@ -15863,14 +17263,14 @@ wavesIcon options =
 -}
 wavesArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 wavesArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 10L12 2" ] [], S.path [ SA.d "M16 6L12 10L8 6" ] [], S.path [ SA.d "M2 15C2.6 15.5 3.2 16 4.5 16C7 16 7 14 9.5 14C12.1 14 11.9 16 14.5 16C17 16 17 14 19.5 14C20.8 14 21.4 14.5 22 15" ] [], S.path [ SA.d "M2 21C2.6 21.5 3.2 22 4.5 22C7 22 7 20 9.5 20C12.1 20 11.9 22 14.5 22C17 22 17 20 19.5 20C20.8 20 21.4 20.5 22 21" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v6l3-3" ] [], S.path [ SA.d "M2 14c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [], S.path [ SA.d "M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [], S.path [ SA.d "m9 6 3 3" ] [] ]
 
 
 {-| waves-arrow-up
 -}
 wavesArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 wavesArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 2v8" ] [], S.path [ SA.d "M2 15c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [], S.path [ SA.d "M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [], S.path [ SA.d "m8 6 4-4 4 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M12 3v6" ] [], S.path [ SA.d "M2 14c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [], S.path [ SA.d "M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" ] [], S.path [ SA.d "m9 6 3-3 3 3" ] [] ]
 
 
 {-| waves-horizontal
@@ -15947,14 +17347,14 @@ weightTildeIcon options =
 -}
 wheatIcon : List (S.Attribute msg) -> H.Html msg
 wheatIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 22 16 8" ] [], S.path [ SA.d "M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" ] [], S.path [ SA.d "M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" ] [], S.path [ SA.d "M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" ] [], S.path [ SA.d "M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z" ] [], S.path [ SA.d "M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" ] [], S.path [ SA.d "M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" ] [], S.path [ SA.d "M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 22 16 8" ] [], S.path [ SA.d "M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" ] [], S.path [ SA.d "M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" ] [], S.path [ SA.d "M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" ] [], S.path [ SA.d "M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" ] [], S.path [ SA.d "M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" ] [], S.path [ SA.d "M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0" ] [], S.path [ SA.d "M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0" ] [] ]
 
 
 {-| wheat-off
 -}
 wheatOffIcon : List (S.Attribute msg) -> H.Html msg
 wheatOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 22 10-10" ] [], S.path [ SA.d "m16 8-1.17 1.17" ] [], S.path [ SA.d "M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z" ] [], S.path [ SA.d "m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97" ] [], S.path [ SA.d "M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62" ] [], S.path [ SA.d "M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z" ] [], S.path [ SA.d "M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z" ] [], S.path [ SA.d "m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98" ] [], S.path [ SA.d "M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m2 22 10-10" ] [], S.path [ SA.d "m16 8-1.17 1.17" ] [], S.path [ SA.d "M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" ] [], S.path [ SA.d "m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97" ] [], S.path [ SA.d "M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62" ] [], S.path [ SA.d "M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" ] [], S.path [ SA.d "M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" ] [], S.path [ SA.d "m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 1.97-.98" ] [], S.path [ SA.d "M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
 
 
 {-| whistle
@@ -15982,7 +17382,7 @@ wifiIcon options =
 -}
 wifiCogIcon : List (S.Attribute msg) -> H.Html msg
 wifiCogIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "m15.228 16.852-.923-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "M2 8.82a15 15 0 0120 0" ] [], S.path [ SA.d "m20.772 16.852.924-.383" ] [], S.path [ SA.d "m20.772 19.148.924.383" ] [], S.path [ SA.d "M5 12.859a10 10 0 0110.18-2.342" ] [], S.path [ SA.d "M8.5 16.429a5 5 0 011.998-1.2" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "m14.305 19.53.923-.382" ] [], S.path [ SA.d "m15.228 16.852-.923-.383" ] [], S.path [ SA.d "m16.852 15.228-.383-.923" ] [], S.path [ SA.d "m16.852 20.772-.383.924" ] [], S.path [ SA.d "m19.148 15.228.383-.923" ] [], S.path [ SA.d "m19.53 21.696-.382-.924" ] [], S.path [ SA.d "M2 8.82a15 15 0 0 1 20 0" ] [], S.path [ SA.d "m20.772 16.852.924-.383" ] [], S.path [ SA.d "m20.772 19.148.924.383" ] [], S.path [ SA.d "M5 12.859a10 10 0 0 1 10.18-2.342" ] [], S.path [ SA.d "M8.5 16.429a5 5 0 0 1 1.998-1.2" ] [], S.circle [ SA.cx "18", SA.cy "18", SA.r "3" ] [] ]
 
 
 {-| wifi-high
@@ -15996,7 +17396,7 @@ wifiHighIcon options =
 -}
 wifiLockIcon : List (S.Attribute msg) -> H.Html msg
 wifiLockIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 8.82a15 15 0 0120 0" ] [], S.path [ SA.d "M20 16v-2a2 2 0 00-4 0v2" ] [], S.path [ SA.d "M5 12.859a10 10 0 018.436-2.756" ] [], S.path [ SA.d "M8.5 16.429a5 5 0 011.794-1.13" ] [], S.rect [ SA.x "14", SA.y "16", SA.width "8", SA.height "5", SA.rx "1" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M2 8.82a15 15 0 0 1 20 0" ] [], S.path [ SA.d "M20 16v-2a2 2 0 0 0-4 0v2" ] [], S.path [ SA.d "M5 12.859a10 10 0 0 1 8.436-2.756" ] [], S.path [ SA.d "M8.5 16.429a5 5 0 0 1 1.794-1.13" ] [], S.rect [ SA.x "14", SA.y "16", SA.width "8", SA.height "5", SA.rx "1" ] [] ]
 
 
 {-| wifi-low
@@ -16045,28 +17445,28 @@ windIcon options =
 -}
 windArrowDownIcon : List (S.Attribute msg) -> H.Html msg
 windArrowDownIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2v8" ] [], S.path [ SA.d "M12.8 21.6A2 2 0 1 0 14 18H2" ] [], S.path [ SA.d "M17.5 10a2.5 2.5 0 1 1 2 4H2" ] [], S.path [ SA.d "m6 6 4 4 4-4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 3v6" ] [], S.path [ SA.d "M12.8 20.6A2 2 0 1 0 14 17H2" ] [], S.path [ SA.d "M17.5 9a2.5 2.5 0 1 1 2 4H2" ] [], S.path [ SA.d "m8 6 3 3 3-3" ] [] ]
 
 
 {-| wind-arrow-up
 -}
 windArrowUpIcon : List (S.Attribute msg) -> H.Html msg
 windArrowUpIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10 2v8" ] [], S.path [ SA.d "M12.8 21.6A2 2 0 1 0 14 18H2" ] [], S.path [ SA.d "M17.5 10a2.5 2.5 0 1 1 2 4H2" ] [], S.path [ SA.d "m6 6 4 -4 4 4" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 3v6" ] [], S.path [ SA.d "M12.8 20.6A2 2 0 1 0 14 17H2" ] [], S.path [ SA.d "M17.5 9a2.5 2.5 0 1 1 2 4H2" ] [], S.path [ SA.d "m8 6 3-3 3 3" ] [] ]
 
 
 {-| wine
 -}
 wineIcon : List (S.Attribute msg) -> H.Html msg
 wineIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 22h8" ] [], S.path [ SA.d "M7 10h10" ] [], S.path [ SA.d "M12 15v7" ] [], S.path [ SA.d "M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 22h8" ] [], S.path [ SA.d "M7 10h10" ] [], S.path [ SA.d "M12 15v7" ] [], S.path [ SA.d "M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5" ] [] ]
 
 
 {-| wine-off
 -}
 wineOffIcon : List (S.Attribute msg) -> H.Html msg
 wineOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 22h8" ] [], S.path [ SA.d "M7 10h3m7 0h-1.343" ] [], S.path [ SA.d "M12 15v7" ] [], S.path [ SA.d "M7.307 7.307A12.33 12.33 0 0 0 7 10a5 5 0 0 0 7.391 4.391M8.638 2.981C8.75 2.668 8.872 2.34 9 2h6c1.5 4 2 6 2 8 0 .407-.05.809-.145 1.198" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M8 22h8" ] [], S.path [ SA.d "M7 10h3m7 0h-1.343" ] [], S.path [ SA.d "M12 15v7" ] [], S.path [ SA.d "M7.307 7.307A12.3 12.3 0 0 0 7 10a5 5 0 0 0 7.391 4.391M8.638 2.981Q8.807 2.511 9 2h6c1.5 4 2 6 2 8q-.001.613-.145 1.198" ] [], S.line [ SA.x1 "2", SA.x2 "22", SA.y1 "2", SA.y2 "22" ] [] ]
 
 
 {-| workflow
@@ -16143,14 +17543,14 @@ xSquareIcon options =
 -}
 zapIcon : List (S.Attribute msg) -> H.Html msg
 zapIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" ] [] ]
 
 
 {-| zap-off
 -}
 zapOffIcon : List (S.Attribute msg) -> H.Html msg
 zapOffIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.768 5.111 13.44 2.44a1.5 1.5 0 012.474 1.561l-1.633 4.625" ] [], S.path [ SA.d "m18.889 13.232.672-.672A1.5 1.5 0 0018.5 10h-2.844" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "m7.94 7.94-3.5 3.499A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l5.5-5.5" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M10.768 5.111 13.44 2.44a1.5 1.5 0 0 1 2.474 1.561l-1.633 4.625" ] [], S.path [ SA.d "m18.889 13.232.672-.672A1.5 1.5 0 0 0 18.5 10h-2.844" ] [], S.path [ SA.d "m2 2 20 20" ] [], S.path [ SA.d "m7.94 7.94-3.5 3.499A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l5.5-5.5" ] [] ]
 
 
 {-| zodiac-aquarius
@@ -16178,7 +17578,7 @@ zodiacCancerIcon options =
 -}
 zodiacCapricornIcon : List (S.Attribute msg) -> H.Html msg
 zodiacCapricornIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 21a3 3 0 0 0 3-3V6.5a1 1 0 0 0-7 0" ] [], S.path [ SA.d "M7 19V6a3 3 0 0 0-3-3h0" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 21a3 3 0 0 0 3-3V6.5a1 1 0 0 0-7 0" ] [], S.path [ SA.d "M7 19V6a3 3 0 0 0-3-3" ] [], S.circle [ SA.cx "17", SA.cy "17", SA.r "3" ] [] ]
 
 
 {-| zodiac-gemini
@@ -16206,7 +17606,7 @@ zodiacLibraIcon options =
 -}
 zodiacOphiuchusIcon : List (S.Attribute msg) -> H.Html msg
 zodiacOphiuchusIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 10A6.06 6.06 0 0 1 12 10 A6.06 6.06 0 0 0 21 10" ] [], S.path [ SA.d "M6 3v12a6 6 0 0 0 12 0V3" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M3 10a6.06 6.06 0 0 1 9 0 6.06 6.06 0 0 0 9 0" ] [], S.path [ SA.d "M6 3v12a6 6 0 0 0 12 0V3" ] [] ]
 
 
 {-| zodiac-pisces
@@ -16241,7 +17641,7 @@ zodiacTaurusIcon options =
 -}
 zodiacVirgoIcon : List (S.Attribute msg) -> H.Html msg
 zodiacVirgoIcon options =
-    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 5.5a1 1 0 0 1 5 0V16a5 5 0 0 0 5 5" ] [], S.path [ SA.d "M16 11.5a1 1 0 0 1 5 0V16a5 5 0 0 1-5 5" ] [], S.path [ SA.d "M6 19V6a3 3 0 0 0-3-3h0" ] [], S.path [ SA.d "M6 5.5a1 1 0 0 1 5 0V19" ] [] ]
+    S.svg (baseOptions ++ options) [ S.path [ SA.d "M11 5.5a1 1 0 0 1 5 0V16a5 5 0 0 0 5 5" ] [], S.path [ SA.d "M16 11.5a1 1 0 0 1 5 0V16a5 5 0 0 1-5 5" ] [], S.path [ SA.d "M6 19V6a3 3 0 0 0-3-3" ] [], S.path [ SA.d "M6 5.5a1 1 0 0 1 5 0V19" ] [] ]
 
 
 {-| zoom-in
