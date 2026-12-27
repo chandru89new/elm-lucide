@@ -10,7 +10,7 @@ const os = require("node:os");
 const path = require("node:path");
 const zlib = require("node:zlib");
 
-const ROOT = path.join(__dirname);
+const ROOT = path.join(__dirname, "..");
 const BRANCH = "main";
 const GENERATED_FILES = ["README.md", "src/LucideIcons.elm"];
 
