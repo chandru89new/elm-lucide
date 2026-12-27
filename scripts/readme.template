@@ -69,3 +69,5 @@ All svgs generated from this package have an inline style of `width: 1em; height
 ```elm
 a = H.span [Attribute.style "font-size" "14px" ] [ LucideIcon.albumIcon [] ]
 ```
+
+Made by [druchan](https://druchan.com).
