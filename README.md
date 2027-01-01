@@ -1,6 +1,6 @@
 # Lucide Icons in Elm
 
-- This package currently supports **Lucide v1.97.0**.
+- This package currently supports **Lucide v1.98.0**.
 
 ## Install
 
